@@ -56,4 +56,12 @@ Macros
 | Blade Ward   | ❌   | ❌  | ☑️  | ❌  | ❌  | ❌  |
 | Bless   | ❌   | ☑️  | ❌  | ❌  | ❌  | ☑️  |
 | Blight   | ❌   | ❌  | ☑️  | ❌  | ❌  | ❌  |
-| Blade of Disaster   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Blinding Smite   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Blindness/Deafness   | ❌   | ☑️  | ❌  | ☑️  | ❌  | ☑️  |
+| Blink   | ❌   | ❌  | ☑️  | ❌  | ❌  | ❌  |
+| Blur   | ❌   | ❌  | ❌  | ❌  | ❌  | ☑️  |
+| Bones of the Earth   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Booming Blade   | ❌   | ❌  | ❌  | ☑️  | ❌  | ❌  |
+| Borrowed Knowledge   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Branding Smite   | ☑️   | ❌  | ❌  | ☑️  | ❌  | ❌  |
+| Burning Hands   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
