@@ -1,3 +1,5 @@
+Each grouping of options are meant to have only one chosen.  If one has a `//` in front of it, that is the default option and that group can be omitted if thats the option you want.  The copy and paste setup is based on everyone doing `label=` last so only label lacks a comma on purpose, but the final line of your overtime must have no comma.  If you see `##` it implies a number should replace it.  
+```
 turn=start,
 turn=end,
 
@@ -87,3 +89,4 @@ rollMode=selfroll,
 macro="name of world macro",
 
 label=REPLACETHIS
+```
