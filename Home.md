@@ -30,4 +30,7 @@ Macros
 | Antilife Shell   | ❌   | ❌  | ❌  | ❌  | ❌  | ☑️  |
 | Antimagic Field   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
 | Antipathy/Sympathy   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
-| Antipathy/Sympathy   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Arcane Eye   | ❌   | ☑️  | ❌  | ❌  | ❌  | ❌  |
+| Arcane Gate   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Arcane Lock   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Armor of Agathys   | ❌   | ❌  | ☑️  | ☑️  | ❌  | ❌  |
