@@ -34,3 +34,26 @@ Macros
 | Arcane Gate   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
 | Arcane Lock   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
 | Armor of Agathys   | ❌   | ❌  | ☑️  | ☑️  | ❌  | ❌  |
+| Arms of Hadar   | ❌   | ❌  | ☑️  | ❌  | ❌  | ❌  |
+| Ashardalon's Stride   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Astral Projection   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Augury   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Aura of Life   | ❌   | ❌  | ❌  | ☑️  | ❌  | ❌  |
+| Aura of Purity   | ❌   | ❌  | ☑️  | ❌  | ❌  | ❌  |
+| Aura of Vitality   | ☑️   | ❌  | ☑️  | ❌  | ❌  | ❌  |
+| Awaken   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Bane   | ❌   | ☑️  | ❌  | ❌  | ❌  | ☑️  |
+| Banishing Smite   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Banishment   | ☑️   | ☑️  | ❌  | ☑️  | ❌  | ❌  |
+| Barkskin   | ❌   | ☑️  | ❌  | ❌  | ❌  | ☑️  |
+| Beacon of Hope   | ❌   | ☑️  | ☑️  | ❌  | ❌  | ☑️  |
+| Beast Bond   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Beast Sense   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Bestow Curse   | ❌   | ❌  | ☑️  | ❌  | ❌  | ❌  |
+| Arcane Hand   | ❌   | ☑️  | ❌  | ❌  | ❌  | ☑️  |
+| Blade Barrier   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Blade of Disaster   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Blade Ward   | ❌   | ❌  | ☑️  | ❌  | ❌  | ❌  |
+| Bless   | ❌   | ☑️  | ❌  | ❌  | ❌  | ☑️  |
+| Blight   | ❌   | ❌  | ☑️  | ❌  | ❌  | ❌  |
+| Blade of Disaster   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
