@@ -12,8 +12,22 @@ Macros
 
 # Spells
 
-| Spell | MidiQOL | Midi SRD | CPR | DDBI | w15ps | Crymic |
+| Spell | MidiQOL | Midi SRD | CPR | DDBI | w15ps | Dfreds CE |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| Abi-Dalzim's Horrid Wilting   | X   | X   | X   | X   | X   | X   |
-| Absorb Elements   | ✓   | X  | X  | X  | X  | X  |
-
+| Abi-Dalzim's Horrid Wilting   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌ |
+| Absorb Elements   | ☑️  | ❌ | ❌ | ❌  | ❌  |❌  |
+| Acid Splash   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Aganazzar's Scorcher   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Aid   | ❌   | ☑️  | ❌  | ☑️  | ❌  | ☑️  |
+| Air Bubble   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Alarm   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Alter Self   | ❌   | ☑️  | ❌  | ❌  | ❌  | ☑️  |
+| Animal Friendship   | ❌   | ☑️  | ❌  | ❌  | ❌  | ❌  |
+| Animal Messenger   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Animal Shapes   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Animate Dead   | ❌   | ☑️  | ❌  | ❌  | ❌  | ❌  |
+| Animate Objects   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Antilife Shell   | ❌   | ❌  | ❌  | ❌  | ❌  | ☑️  |
+| Antimagic Field   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Antipathy/Sympathy   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
+| Antipathy/Sympathy   | ❌   | ❌  | ❌  | ❌  | ❌  | ❌  |
