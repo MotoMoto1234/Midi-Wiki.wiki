@@ -7,16 +7,17 @@
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	15	|	78	|	56	|	0	|	0	|	0	|
+|	SPELLS	|	15	|	78	|	56	|	57	|	0	|	0	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
-|	Absorb Elements	|	☑	|		|		|		|		|		|
-|	Acid Arrow	|	☑	|		|		|		|		|		|
-|	Acid Splash	|		|		|		|		|		|		|
-|	A's Scorcher	|		|		|		|		|		|		|
-|	Aid	|		|	☑	|		|		|		|		|
+|	Absorb Elements	|	☑	|		|		|	☑	|		|		|
+|	Acid Arrow	|	☑	|		|		|	☑	|		|		|
+|	Acid Splash	|		|		|		|	☑	|		|		|
+|	A's Scorcher	|		|		|		|	☑	|		|		|
+|	Aid	|		|	☑	|		|	☑	|		|		|
+|	Air Bubble	|		|		|		|		|		|		|
 |	Alarm	|		|		|		|		|		|		|
-|	Alter Self	|		|	☑	|		|		|		|		|
-|	Animal Friendship	|		|	☑	|		|		|		|		|
+|	Alter Self	|		|	☑	|		|	☑	|		|		|
+|	Animal Friendship	|		|	☑	|		|	☑	|		|		|
 |	Animal Messenger	|		|		|		|		|		|		|
 |	Animal Shapes	|		|		|		|		|		|		|
 |	Animate Dead	|		|	☑	|		|		|		|		|
@@ -29,36 +30,36 @@
 |	Arcane Hand	|		|	☑	|		|		|		|		|
 |	Arcane Lock	|		|		|		|		|		|		|
 |	A's Magic Aura	|		|		|		|		|		|		|
-|	Armor of Agathys	|		|		|	☑	|		|		|		|
+|	Armor of Agathys	|		|		|	☑	|	☑	|		|		|
 |	Arms of Hadar	|		|		|	☑	|		|		|		|
 |	Astral Projection	|		|		|		|		|		|		|
 |	Augury	|		|		|		|		|		|		|
-|	Aura of Life	|		|		|		|		|		|		|
+|	Aura of Life	|		|		|		|	☑	|		|		|
 |	Aura of Purity	|		|		|	☑	|		|		|		|
 |	Aura of Vitality	|	☑	|		|	☑	|		|		|		|
 |	Awaken	|		|		|		|		|		|		|
-|	Bane	|		|	☑	|		|		|		|		|
+|	Bane	|		|	☑	|		|	☑	|		|		|
 |	Banishing Smite	|		|		|		|		|		|		|
-|	Banishment	|	☑	|	☑	|		|		|		|		|
-|	Barkskin	|		|	☑	|		|		|		|		|
-|	Beacon of Hope	|		|	☑	|	☑	|		|		|		|
+|	Banishment	|	☑	|	☑	|		|	☑	|		|		|
+|	Barkskin	|		|	☑	|		|	☑	|		|		|
+|	Beacon of Hope	|		|	☑	|	☑	|	☑	|		|		|
 |	Beast Bond	|		|		|		|		|		|		|
 |	Beast Sense	|		|		|		|		|		|		|
 |	Bestow Curse	|		|		|	☑	|		|		|		|
 |	B's Hand	|		|		|		|		|		|		|
-|	Black Tentacles	|		|	☑	|		|		|		|		|
+|	Black Tentacles	|		|	☑	|		|	☑	|		|		|
 |	Blade Barrier	|		|		|		|		|		|		|
 |	Blade of Disaster	|		|		|		|		|		|		|
-|	Blade Ward	|		|		|	☑	|		|		|		|
-|	Bless	|		|	☑	|		|		|		|		|
+|	Blade Ward	|		|		|	☑	|	☑	|		|		|
+|	Bless	|		|	☑	|		|	☑	|		|		|
 |	Blight	|		|		|	☑	|		|		|		|
 |	Blinding Smite	|		|		|		|		|		|		|
-|	Blindness/Deafness	|		|	☑	|		|		|		|		|
-|	Blink	|		|		|	☑	|		|		|		|
-|	Blur	|		|		|		|		|		|		|
+|	Blindness/Deafness	|		|	☑	|		|	☑	|		|		|
+|	Blink	|		|		|	☑	|	☑	|		|		|
+|	Blur	|		|		|		|	☑	|		|		|
 |	Bones of the Earth	|		|		|		|		|		|		|
-|	Booming Blade	|		|		|		|		|		|		|
-|	Branding Smite	|	☑	|		|		|		|		|		|
+|	Booming Blade	|		|		|		|	☑	|		|		|
+|	Branding Smite	|	☑	|		|		|	☑	|		|		|
 |	Burning Hands	|		|		|		|		|		|		|
 |	Call Lightning	|		|	☑	|	☑	|		|		|		|
 |	Calm Emotions	|		|		|		|		|		|		|
@@ -67,26 +68,26 @@
 |	Cause Fear	|		|		|		|		|		|		|
 |	Ceremony	|		|		|		|		|		|		|
 |	Chain Lightning	|		|		|	☑	|		|		|		|
-|	Chaos Bolt	|		|		|		|		|		|		|
+|	Chaos Bolt	|		|		|		|	☑	|		|		|
 |	Charm Monster	|		|		|		|		|		|		|
-|	Charm Person	|		|	☑	|	☑	|		|		|		|
-|	Chill Touch	|	☑	|		|	☑	|		|		|		|
-|	Chromatic Orb	|		|		|		|		|		|		|
+|	Charm Person	|		|	☑	|	☑	|	☑	|		|		|
+|	Chill Touch	|	☑	|		|	☑	|	☑	|		|		|
+|	Chromatic Orb	|		|		|		|	☑	|		|		|
 |	Circle of Death	|		|		|		|		|		|		|
 |	Circle of Power	|		|		|		|		|		|		|
 |	Clairvoyance	|		|		|		|		|		|		|
 |	Clone	|		|		|		|		|		|		|
 |	Cloud of Daggers	|		|		|		|		|		|		|
 |	Cloudkill	|		|		|	☑	|		|		|		|
-|	Color Spray	|		|		|		|		|		|		|
-|	Command	|		|	☑	|		|		|		|		|
+|	Color Spray	|		|		|		|	☑	|		|		|
+|	Command	|		|	☑	|		|	☑	|		|		|
 |	Commune	|		|		|		|		|		|		|
 |	Commune with Nature	|		|		|		|		|		|		|
 |	Compelled Duel	|		|		|		|		|		|		|
-|	Comprehend Languages	|		|		|		|		|		|		|
+|	Comprehend Languages	|		|		|		|	☑	|		|		|
 |	Compulsion	|		|		|		|		|		|		|
 |	Cone of Cold	|		|		|		|		|		|		|
-|	Confusion	|		|	☑	|		|		|		|		|
+|	Confusion	|		|	☑	|		|	☑	|		|		|
 |	Conjure Animals	|		|		|		|		|		|		|
 |	Conjure Barrage	|		|		|		|		|		|		|
 |	Conjure Celestial	|		|		|		|		|		|		|
@@ -96,7 +97,7 @@
 |	Conjure Volley	|		|		|		|		|		|		|
 |	Conjure Woodland Beings	|		|		|		|		|		|		|
 |	Contact Other Plane	|		|		|		|		|		|		|
-|	Contagion	|		|	☑	|		|		|		|		|
+|	Contagion	|		|	☑	|		|	☑	|		|		|
 |	Contingency	|		|		|		|		|		|		|
 |	Continual Flame	|		|		|		|		|		|		|
 |	Control Flames	|		|		|		|		|		|		|
@@ -105,24 +106,24 @@
 |	Control Winds	|		|		|		|		|		|		|
 |	Cordon of Arrows	|		|		|		|		|		|		|
 |	Counterspell	|		|		|		|		|		|		|
-|	Create Bonfire	|		|		|		|		|		|		|
+|	Create Bonfire	|		|		|		|	☑	|		|		|
 |	Create Food and Water	|		|		|		|		|		|		|
 |	Create Homunculus	|		|		|		|		|		|		|
 |	Create or Destroy Water	|		|		|		|		|		|		|
 |	Create Undead	|		|	☑	|		|		|		|		|
 |	Creation	|		|		|		|		|		|		|
-|	Crown of Madness	|		|		|	☑	|		|		|		|
-|	Crown of Stars	|		|		|		|		|		|		|
-|	Crusader's Mantle	|		|		|	☑	|		|		|		|
+|	Crown of Madness	|		|		|	☑	|	☑	|		|		|
+|	Crown of Stars	|		|		|		|	☑	|		|		|
+|	Crusader's Mantle	|		|		|	☑	|	☑	|		|		|
 |	Cure Wounds	|		|		|		|		|		|		|
 |	Dancing Lights	|		|		|		|		|		|		|
 |	Danse Macabre	|		|		|		|		|		|		|
 |	Dark Star	|		|		|		|		|		|		|
 |	Darkness	|		|	☑	|	☑	|		|		|		|
-|	Darkvision	|		|	☑	|		|		|		|		|
+|	Darkvision	|		|	☑	|		|	☑	|		|		|
 |	Dawn	|		|		|		|		|		|		|
 |	Daylight	|		|		|		|		|		|		|
-|	Death Ward	|		|		|	☑	|		|		|		|
+|	Death Ward	|		|		|	☑	|	☑	|		|		|
 |	Delayed Blast Fireball	|		|		|		|		|		|		|
 |	Demiplane	|		|		|		|		|		|		|
 |	Destructive Wave	|		|		|		|		|		|		|
@@ -138,11 +139,11 @@
 |	Dissonant Whispers	|		|		|		|		|		|		|
 |	Distort Value	|		|		|		|		|		|		|
 |	Divination	|		|		|		|		|		|		|
-|	Divine Favor	|		|	☑	|		|		|		|		|
-|	Divine Word	|		|	☑	|		|		|		|		|
-|	Dominate Beast	|		|	☑	|		|		|		|		|
-|	Dominate Monster	|		|	☑	|		|		|		|		|
-|	Dominate Person	|		|	☑	|		|		|		|		|
+|	Divine Favor	|		|	☑	|		|	☑	|		|		|
+|	Divine Word	|		|	☑	|		|	☑	|		|		|
+|	Dominate Beast	|		|	☑	|		|	☑	|		|		|
+|	Dominate Monster	|		|	☑	|		|	☑	|		|		|
+|	Dominate Person	|		|	☑	|		|	☑	|		|		|
 |	Dragon's Breath	|		|		|	☑	|		|		|		|
 |	D's Instant Summons	|		|		|		|		|		|		|
 |	Dream	|		|		|		|		|		|		|
@@ -150,34 +151,33 @@
 |	Druid Grove	|		|		|		|		|		|		|
 |	Druidcraft	|		|		|		|		|		|		|
 |	Dust Devil	|		|		|		|		|		|		|
-|	Earth Tremor	|		|		|	☑	|		|		|		|
+|	Earth Tremor	|		|		|	☑	|	☑	|		|		|
 |	Earthbind	|		|		|		|		|		|		|
 |	Earthquake	|		|		|		|		|		|		|
 |	Eldritch Blast	|		|		|		|		|		|		|
 |	Elemental Bane	|		|		|		|		|		|		|
-|	Elemental Weapon	|		|		|		|		|		|		|
+|	Elemental Weapon	|		|		|		|	☑	|		|		|
 |	Encode Thoughts	|		|		|		|		|		|		|
 |	Enemies abound	|		|		|		|		|		|		|
 |	Enervation	|		|		|		|		|		|		|
-|	Enhance Ability	|		|	☑	|		|		|		|		|
-|	Enlarge/Reduce	|		|	☑	|		|		|		|		|
-|	Ensnaring Strike	|		|		|		|		|		|		|
-|	Entangle	|		|	☑	|		|		|		|		|
+|	Enhance Ability	|		|	☑	|		|	☑	|		|		|
+|	Enlarge/Reduce	|		|	☑	|		|	☑	|		|		|
+|	Ensnaring Strike	|		|		|		|	☑	|		|		|
+|	Entangle	|		|	☑	|		|	☑	|		|		|
 |	Enthrall	|		|		|		|		|		|		|
 |	Erupting Earth	|		|		|		|		|		|		|
 |	Etherealness	|		|		|		|		|		|		|
-|	E's Black Tentacles	|		|		|		|		|		|		|
 |	Expeditious Retreat	|		|		|		|		|		|		|
-|	Eyebite	|		|	☑	|		|		|		|		|
+|	Eyebite	|		|	☑	|		|	☑	|		|		|
 |	Fabricate	|		|		|		|		|		|		|
-|	Faerie Fire	|		|	☑	|		|		|		|		|
+|	Faerie Fire	|		|	☑	|		|	☑	|		|		|
 |	Faithful Hound	|		|		|		|		|		|		|
-|	False Life	|		|		|		|		|		|		|
+|	False Life	|		|		|		|	☑	|		|		|
 |	Far Step	|		|		|		|		|		|		|
 |	Fast Friends	|		|		|		|		|		|		|
-|	Fear	|		|	☑	|		|		|		|		|
+|	Fear	|		|	☑	|		|	☑	|		|		|
 |	Feather Fall	|		|		|		|		|		|		|
-|	Feeblemind	|		|	☑	|		|		|		|		|
+|	Feeblemind	|		|	☑	|		|	☑	|		|		|
 |	Feign Death	|		|		|		|		|		|		|
 |	Find Familiar	|		|		|		|		|		|		|
 |	Find Greater Steed	|		|		|		|		|		|		|
@@ -186,17 +186,17 @@
 |	Find Traps	|		|		|		|		|		|		|
 |	Finger of Death	|		|		|		|		|		|		|
 |	Fire Bolt	|		|		|		|		|		|		|
-|	Fire Shield	|		|	☑	|		|		|		|		|
+|	Fire Shield	|		|	☑	|		|	☑	|		|		|
 |	Fire Storm	|		|		|		|		|		|		|
 |	Fireball	|		|		|		|		|		|		|
 |	Flame Arrows	|		|		|		|		|		|		|
-|	Flame Blade	|		|	☑	|		|		|		|		|
+|	Flame Blade	|		|	☑	|		|	☑	|		|		|
 |	Flame Strike	|		|		|		|		|		|		|
 |	Flaming Sphere	|		|		|		|		|		|		|
-|	Flesh to Stone	|		|	☑	|		|		|		|		|
+|	Flesh to Stone	|		|	☑	|		|	☑	|		|		|
 |	Floating Disk	|		|		|		|		|		|		|
 |	Flock of Familiars	|		|		|		|		|		|		|
-|	Fly	|		|	☑	|		|		|		|		|
+|	Fly	|		|	☑	|		|	☑	|		|		|
 |	Fog Cloud	|		|		|		|		|		|		|
 |	Forbiddance	|		|		|		|		|		|		|
 |	Forcecage	|		|		|		|		|		|		|
@@ -205,7 +205,7 @@
 |	Freedom of Movement	|		|		|		|		|		|		|
 |	Freezing Sphere	|		|		|		|		|		|		|
 |	Friends	|		|		|		|		|		|		|
-|	Frostbite	|		|		|		|		|		|		|
+|	Frostbite	|		|		|		|	☑	|		|		|
 |	G's Speedy Courier	|		|		|		|		|		|		|
 |	G's Tower	|		|		|		|		|		|		|
 |	Gaseous Form	|		|		|	☑	|		|		|		|
@@ -527,3 +527,5 @@
 |	Wristpocket	|		|		|		|		|		|		|
 |	Zephyr Strike	|		|		|		|		|		|		|
 |	Zone of Truth	|		|		|	☑	|		|		|		|
+
+
