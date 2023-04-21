@@ -1,5 +1,6 @@
 *DndBeyond Importer has integration with MidiSRD and CPR.  Because of this I cannot confirm if DDBI alone has its own automation premade sometimes.  Instead I will suggest anyone who uses DDBI to also pickup MidiSRD and CPR.  DDBI's checkmarks may be inaccurate if he has a premade of his own but CPR overrode it in my build.  If someone wants to submit a message to me stating X spell is automated in y module, I will gladly adjust the table.  DDBI confirmation is really tedious as it has to be done by hand.  
 
+*When qualifying items as automated for midiqol, I based this off of their target settings being proper, effects not being suspended, and any form of what I consider smart setups of keys, and item details that are different than ddbi's non midi items and dnd5e srd's items.  Some automations will be better than others, I'm not here to grade them, only to flag them as better than dnd5e srd compendiums or manually crafted ones.  
 
 
 
