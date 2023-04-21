@@ -1,3 +1,9 @@
+*DndBeyond Importer has integration with MidiSRD and CPR.  Because of this I cannot confirm if DDBI alone has its own automation premade sometimes.  Instead I will suggest anyone who uses DDBI to also pickup MidiSRD and CPR.  DDBI's checkmarks may be inaccurate if he has a premade of his own but CPR overrode it in my build.  If someone wants to submit a message to me stating X spell is automated in y module, I will gladly adjust the table.  DDBI confirmation is really tedious as it has to be done by hand.  
+
+
+
+
+
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
 |	SPELLS	|	15	|	78	|	56	|	0	|	0	|	0	|
