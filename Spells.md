@@ -1,6 +1,6 @@
 *DndBeyond Importer has integration with MidiSRD and CPR.  Because of this I cannot confirm if DDBI alone has its own automation premade sometimes.  Instead I will suggest anyone who uses DDBI to also pickup MidiSRD and CPR.  DDBI's checkmarks may be inaccurate if he has a premade of his own but CPR overrode it in my build.  If someone wants to submit a message to me stating X spell is automated in y module, I will gladly adjust the table.  DDBI confirmation is really tedious as it has to be done by hand.  
 
-*Deciding the level of automation to qualify for a checkmark here was a tough decision but I decided to lower the bar extremely.  There is also no differentiation of which module has the better automation.   
+*Deciding the level of automation to qualify for a checkmark here was a tough decision but I decided to lower the bar extremely.  There is also no differentiation of which module has the better automation.   To give you an idea on how low, if the item has a blank ae just to signify the duration of the effect and no other keys or anything attached to it, I consider that enough to qualify.  
 
 
 
