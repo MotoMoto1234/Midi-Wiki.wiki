@@ -4,59 +4,62 @@
 
 **If you can't find your spell try searching without the proper noun**
 
+**Many of Dfreds CE's are just empty active effects, and all of them rely on midi to auto apply.  
+
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	15	|	78	|	57	|	128	|	2	|	0	|
+|	SPELLS	|	16	|	79	|	57	|	128	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
-|	Acid Arrow	|	☑	|		|		|	☑	|		|		|
+|	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
 |	Acid Splash	|		|		|		|	☑	|		|		|
-|	A's Scorcher	|		|		|		|	☑	|		|		|
-|	Aid	|		|	☑	|		|	☑	|		|		|
+|	Aganazzar's Scorcher	|		|		|		|	☑	|		|		|
+|	Aid	|		|	☑	|		|	☑	|		|	☑	|
 |	Air Bubble	|		|		|		|		|		|		|
 |	Alarm	|		|		|		|		|		|		|
-|	Alter Self	|		|	☑	|		|	☑	|		|		|
+|	Alter Self	|		|	☑	|		|	☑	|		|	☑	|
 |	Animal Friendship	|		|	☑	|		|	☑	|		|		|
 |	Animal Messenger	|		|		|		|		|		|		|
 |	Animal Shapes	|		|		|		|		|		|		|
 |	Animate Dead	|		|	☑	|		|		|		|		|
 |	Animate Objects	|		|		|		|		|		|		|
-|	Antilife Shell	|		|		|		|		|		|		|
+|	Antilife Shell	|		|		|		|		|		|	☑	|
 |	Antimagic Field	|		|		|		|		|		|		|
 |	Antipathy/Sympathy	|		|		|		|		|		|		|
 |	Arcane Eye	|		|	☑	|		|		|		|		|
 |	Arcane Gate	|		|		|		|		|		|		|
-|	Arcane Hand	|		|	☑	|		|		|		|		|
+|	Arcane Hand	|		|	☑	|		|		|		|	☑	|
 |	Arcane Lock	|		|		|		|		|		|		|
-|	A's Magic Aura	|		|		|		|		|		|		|
+|	Arcanist's Magic Aura	|		|		|		|		|		|		|
 |	Armor of Agathys	|		|		|	☑	|	☑	|		|		|
 |	Arms of Hadar	|		|		|	☑	|		|		|		|
+|	Ashardalon's Stride	|		|		|		|		|		|		|
 |	Astral Projection	|		|		|		|		|		|		|
 |	Augury	|		|		|		|		|		|		|
 |	Aura of Life	|		|		|		|	☑	|		|		|
 |	Aura of Purity	|		|		|	☑	|		|		|		|
 |	Aura of Vitality	|	☑	|		|	☑	|		|		|		|
 |	Awaken	|		|		|		|		|		|		|
-|	Bane	|		|	☑	|		|	☑	|		|		|
+|	Bane	|		|	☑	|		|	☑	|		|	☑	|
 |	Banishing Smite	|		|		|		|		|		|		|
 |	Banishment	|	☑	|	☑	|		|	☑	|		|		|
-|	Barkskin	|		|	☑	|		|	☑	|		|		|
-|	Beacon of Hope	|		|	☑	|	☑	|	☑	|		|		|
+|	Barkskin	|		|	☑	|		|	☑	|		|	☑	|
+|	Beacon of Hope	|		|	☑	|	☑	|	☑	|		|	☑	|
 |	Beast Bond	|		|		|		|		|		|		|
 |	Beast Sense	|		|		|		|		|		|		|
 |	Bestow Curse	|		|		|	☑	|		|		|		|
-|	B's Hand	|		|		|		|		|		|		|
-|	Black Tentacles	|		|	☑	|		|	☑	|		|		|
+|	Bigby's Hand	|		|	☑	|		|		|		|	☑	|
+|	Black Tentacles	|		|	☑	|		|	☑	|		|	☑	|
 |	Blade Barrier	|		|		|		|		|		|		|
 |	Blade of Disaster	|		|		|		|		|		|		|
 |	Blade Ward	|		|		|	☑	|	☑	|		|		|
-|	Bless	|		|	☑	|		|	☑	|		|		|
+|	Bless	|		|	☑	|		|	☑	|		|	☑	|
 |	Blight	|		|		|	☑	|		|		|		|
 |	Blinding Smite	|		|		|		|		|		|		|
-|	Blindness/Deafness	|		|	☑	|		|	☑	|		|		|
+|	Blindness/Deafness	|		|	☑	|		|	☑	|		|	☑	|
 |	Blink	|		|		|	☑	|	☑	|		|		|
-|	Blur	|		|		|		|	☑	|		|		|
+|	Blur	|		|		|		|	☑	|		|	☑	|
 |	Bones of the Earth	|		|		|		|		|		|		|
 |	Booming Blade	|		|		|		|	☑	|		|		|
 |	Branding Smite	|	☑	|		|		|	☑	|		|		|
@@ -70,7 +73,7 @@
 |	Chain Lightning	|		|		|	☑	|		|		|		|
 |	Chaos Bolt	|		|		|		|	☑	|		|		|
 |	Charm Monster	|		|		|		|		|		|		|
-|	Charm Person	|		|	☑	|	☑	|	☑	|		|		|
+|	Charm Person	|		|	☑	|	☑	|	☑	|		|	☑	|
 |	Chill Touch	|	☑	|		|	☑	|	☑	|		|		|
 |	Chromatic Orb	|		|		|		|	☑	|		|		|
 |	Circle of Death	|		|		|		|		|		|		|
@@ -80,11 +83,11 @@
 |	Cloud of Daggers	|		|		|		|		|		|		|
 |	Cloudkill	|		|		|	☑	|		|		|		|
 |	Color Spray	|		|		|		|	☑	|		|		|
-|	Command	|		|	☑	|		|	☑	|		|		|
+|	Command	|		|	☑	|		|	☑	|		|	☑	|
 |	Commune	|		|		|		|		|		|		|
 |	Commune with Nature	|		|		|		|		|		|		|
 |	Compelled Duel	|		|		|		|		|		|		|
-|	Comprehend Languages	|		|		|		|	☑	|		|		|
+|	Comprehend Languages	|		|		|		|	☑	|		|	☑	|
 |	Compulsion	|		|		|		|		|		|		|
 |	Cone of Cold	|		|		|		|		|		|		|
 |	Confusion	|		|	☑	|		|	☑	|		|		|
@@ -97,7 +100,7 @@
 |	Conjure Volley	|		|		|		|		|		|		|
 |	Conjure Woodland Beings	|		|		|		|		|		|		|
 |	Contact Other Plane	|		|		|		|		|		|		|
-|	Contagion	|		|	☑	|		|	☑	|		|		|
+|	Contagion	|		|	☑	|		|	☑	|		|	☑	|
 |	Contingency	|		|		|		|		|		|		|
 |	Continual Flame	|		|		|		|		|		|		|
 |	Control Flames	|		|		|		|		|		|		|
@@ -120,7 +123,7 @@
 |	Danse Macabre	|		|		|		|		|		|		|
 |	Dark Star	|		|		|		|		|		|		|
 |	Darkness	|		|	☑	|	☑	|		|		|		|
-|	Darkvision	|		|	☑	|		|	☑	|		|		|
+|	Darkvision	|		|	☑	|		|	☑	|		|	☑	|
 |	Dawn	|		|		|		|		|		|		|
 |	Daylight	|		|		|		|		|		|		|
 |	Death Ward	|		|		|	☑	|	☑	|		|		|
@@ -132,15 +135,15 @@
 |	Detect Poison and Disease	|		|		|		|		|		|		|
 |	Detect Thoughts	|		|		|	☑	|		|		|		|
 |	Dimension Door	|		|		|		|		|		|		|
-|	Disguise Self	|		|		|		|		|		|		|
+|	Disguise Self	|		|		|		|		|		|	☑	|
 |	Disintegrate	|		|		|		|		|		|		|
 |	Dispel Evil and Good	|		|		|		|		|		|		|
 |	Dispel Magic	|		|		|		|		|		|		|
 |	Dissonant Whispers	|		|		|		|		|		|		|
 |	Distort Value	|		|		|		|		|		|		|
 |	Divination	|		|		|		|		|		|		|
-|	Divine Favor	|		|	☑	|		|	☑	|		|		|
-|	Divine Word	|		|	☑	|		|	☑	|		|		|
+|	Divine Favor	|		|	☑	|		|	☑	|		|	☑	|
+|	Divine Word	|		|	☑	|		|	☑	|		|	☑	|
 |	Dominate Beast	|		|	☑	|		|	☑	|		|		|
 |	Dominate Monster	|		|	☑	|		|	☑	|		|		|
 |	Dominate Person	|		|	☑	|		|	☑	|		|		|
@@ -160,8 +163,8 @@
 |	Encode Thoughts	|		|		|		|		|		|		|
 |	Enemies abound	|		|		|		|		|		|		|
 |	Enervation	|		|		|		|		|		|		|
-|	Enhance Ability	|		|	☑	|		|	☑	|		|		|
-|	Enlarge/Reduce	|		|	☑	|		|	☑	|		|		|
+|	Enhance Ability	|		|	☑	|		|	☑	|		|	☑	|
+|	Enlarge/Reduce	|		|	☑	|		|	☑	|		|	☑	|
 |	Ensnaring Strike	|		|		|		|	☑	|		|		|
 |	Entangle	|		|	☑	|		|	☑	|		|		|
 |	Enthrall	|		|		|		|		|		|		|
@@ -170,23 +173,23 @@
 |	Expeditious Retreat	|		|		|		|		|		|		|
 |	Eyebite	|		|	☑	|		|	☑	|		|		|
 |	Fabricate	|		|		|		|		|		|		|
-|	Faerie Fire	|		|	☑	|		|	☑	|	☑	|		|
+|	Faerie Fire	|		|	☑	|		|	☑	|	☑	|	☑	|
 |	Faithful Hound	|		|		|		|		|		|		|
 |	False Life	|		|		|		|	☑	|		|		|
 |	Far Step	|		|		|		|		|		|		|
 |	Fast Friends	|		|		|		|		|		|		|
 |	Fear	|		|	☑	|		|	☑	|		|		|
 |	Feather Fall	|		|		|		|		|		|		|
-|	Feeblemind	|		|	☑	|		|	☑	|		|		|
+|	Feeblemind	|		|	☑	|		|	☑	|		|	☑	|
 |	Feign Death	|		|		|		|		|		|		|
 |	Find Familiar	|		|		|		|		|		|		|
 |	Find Greater Steed	|		|		|		|		|		|		|
 |	Find Steed	|		|	☑	|		|		|		|		|
-|	Find the Path	|		|		|		|		|		|		|
+|	Find the Path	|		|		|		|		|		|	☑	|
 |	Find Traps	|		|		|		|		|		|		|
 |	Finger of Death	|		|		|		|		|		|		|
 |	Fire Bolt	|		|		|		|		|		|		|
-|	Fire Shield	|		|	☑	|		|	☑	|		|		|
+|	Fire Shield	|		|	☑	|		|	☑	|		|	☑	|
 |	Fire Storm	|		|		|		|		|		|		|
 |	Fireball	|		|		|		|		|		|		|
 |	Flame Arrows	|		|		|		|		|		|		|
@@ -196,13 +199,13 @@
 |	Flesh to Stone	|		|	☑	|		|	☑	|		|		|
 |	Floating Disk	|		|		|		|		|		|		|
 |	Flock of Familiars	|		|		|		|		|		|		|
-|	Fly	|		|	☑	|		|	☑	|		|		|
+|	Fly	|		|	☑	|		|	☑	|		|	☑	|
 |	Fog Cloud	|		|		|		|		|		|		|
 |	Forbiddance	|		|		|		|		|		|		|
 |	Forcecage	|		|		|		|		|		|		|
-|	Foresight	|		|		|		|		|		|		|
+|	Foresight	|		|		|		|		|		|	☑	|
 |	Fortune's Favor	|		|		|		|		|		|		|
-|	Freedom of Movement	|		|		|		|		|		|		|
+|	Freedom of Movement	|		|		|		|		|		|	☑	|
 |	Freezing Sphere	|		|		|		|		|		|		|
 |	Friends	|		|		|		|		|		|		|
 |	Frostbite	|		|		|		|	☑	|		|		|
@@ -214,43 +217,43 @@
 |	Gift of Alacrity	|		|		|		|		|		|		|
 |	Gift of Gab	|		|		|		|		|		|		|
 |	Glibness	|		|		|		|		|		|		|
-|	Globe of Invulnerability	|		|		|		|		|		|		|
+|	Globe of Invulnerability	|		|		|		|		|		|	☑	|
 |	Glyph of Warding	|		|		|		|		|		|		|
 |	Goodberry	|		|		|		|		|		|		|
 |	Grasping Vine	|		|		|		|		|		|		|
 |	Gravity Fissure	|		|		|		|		|		|		|
 |	Gravity Sinkhole	|		|		|		|		|		|		|
 |	Grease	|		|	☑	|		|	☑	|		|		|
-|	Greater Invisibility	|	☑	|	☑	|		|	☑	|		|		|
+|	Greater Invisibility	|	☑	|	☑	|		|	☑	|		|	☑	|
 |	Greater Restoration	|		|		|		|		|		|		|
 |	Green-Flame Blade	|		|		|		|	☑	|		|		|
 |	Guardian of Faith	|		|		|		|		|		|		|
 |	Guardian of Nature	|		|		|		|		|		|		|
 |	Guards and Wards	|		|		|		|		|		|		|
-|	Guidance	|		|		|		|	☑	|		|		|
-|	Guiding Bolt	|		|	☑	|	☑	|	☑	|		|		|
+|	Guidance	|		|		|		|	☑	|		|	☑	|
+|	Guiding Bolt	|		|	☑	|	☑	|	☑	|		|	☑	|
 |	Gust	|		|		|		|		|		|		|
 |	Gust of Wind	|		|		|		|		|		|		|
 |	Hail of Thorns	|		|		|		|	☑	|		|		|
 |	Hallow	|		|		|		|		|		|		|
 |	Hallucinatory Terrain	|		|		|		|		|		|		|
 |	Harm	|		|		|		|		|		|		|
-|	Haste	|		|	☑	|		|	☑	|		|		|
+|	Haste	|		|	☑	|		|	☑	|		|	☑	|
 |	Heal	|		|		|		|		|		|		|
 |	Healing Spirit	|		|		|		|		|		|		|
 |	Healing Word	|		|		|		|		|		|		|
 |	Heat Metal	|		|		|	☑	|		|		|		|
 |	Hellish Rebuke	|		|		|		|	☑	|		|		|
-|	Heroes' Feast	|		|	☑	|		|	☑	|		|		|
-|	Heroism	|		|	☑	|		|	☑	|		|		|
+|	Heroes' Feast	|		|	☑	|		|	☑	|		|	☑	|
+|	Heroism	|		|	☑	|		|	☑	|		|	☑	|
 |	Hex	|		|		|	☑	|		|		|		|
-|	Hideous Laughter	|		|	☑	|		|	☑	|		|		|
-|	Hold Monster	|		|	☑	|		|	☑	|		|		|
-|	Hold Person	|	☑	|	☑	|	☑	|	☑	|		|		|
-|	Holy Aura	|		|	☑	|		|	☑	|		|		|
+|	Hideous Laughter	|		|	☑	|		|	☑	|		|	☑	|
+|	Hold Monster	|		|	☑	|		|	☑	|		|	☑	|
+|	Hold Person	|	☑	|	☑	|	☑	|	☑	|		|	☑	|
+|	Holy Aura	|		|	☑	|		|	☑	|		|	☑	|
 |	Holy Weapon	|		|		|	☑	|		|		|		|
 |	Hunger of Hadar	|		|		|		|		|		|		|
-|	Hunter's Mark	|	☑	|		|	☑	|		|		|		|
+|	Hunter's Mark	|	☑	|		|	☑	|		|		|	☑	|
 |	Hypnotic Pattern	|		|	☑	|	☑	|		|		|		|
 |	Ice Knife	|		|		|		|	☑	|		|		|
 |	Ice Storm	|		|		|		|		|		|		|
@@ -272,11 +275,11 @@
 |	Investiture of Ice	|		|		|		|		|		|		|
 |	Investiture of Stone	|		|		|		|		|		|		|
 |	Investiture of Wind	|		|		|		|		|		|		|
-|	Invisibility	|	☑	|	☑	|		|	☑	|		|		|
+|	Invisibility	|	☑	|	☑	|		|	☑	|		|	☑	|
 |	Invulnerability	|		|		|		|		|		|		|
 |	Jim's Glowing Coin	|		|		|		|		|		|		|
 |	Jim's Magic Missile	|		|		|		|		|		|		|
-|	Jump	|		|		|		|		|		|		|
+|	Jump	|		|		|		|		|		|	☑	|
 |	Knock	|		|		|		|		|		|		|
 |	Legend Lore	|		|		|		|		|		|		|
 |	L's Secret Chest	|		|		|		|		|		|		|
@@ -284,17 +287,17 @@
 |	Lesser Restoration	|		|		|		|		|		|		|
 |	Levitate	|		|	☑	|		|		|		|		|
 |	Life Transference	|		|		|	☑	|		|		|		|
-|	Light	|		|		|		|	☑	|		|		|
+|	Light	|		|		|		|	☑	|		|	☑	|
 |	Lightning Arrow	|		|		|	☑	|	☑	|		|		|
 |	Lightning Bolt	|		|		|		|		|		|		|
 |	Lightning Lure	|		|		|	☑	|		|		|		|
 |	Locate Animals or Plants	|		|		|		|		|		|		|
 |	Locate Creature	|		|		|		|		|		|		|
 |	Locate Object	|		|		|		|		|		|		|
-|	Longstrider	|		|	☑	|		|	☑	|		|		|
+|	Longstrider	|		|	☑	|		|	☑	|		|	☑	|
 |	Maddening Darkness	|		|		|		|		|		|		|
 |	Maelstrom	|		|		|		|		|		|		|
-|	Mage Armor	|		|	☑	|		|	☑	|		|		|
+|	Mage Armor	|		|	☑	|		|	☑	|		|	☑	|
 |	Mage Hand	|		|		|		|		|		|		|
 |	Magic Circle	|		|		|		|		|		|		|
 |	Magic Jar	|		|		|		|		|		|		|
@@ -313,19 +316,19 @@
 |	M's Earthen Grasp	|		|		|		|		|		|		|
 |	Maze	|		|		|		|		|		|		|
 |	Meld into Stone	|		|		|		|		|		|		|
-|	M's Acid Arrow	|		|		|		|	☑	|		|		|
+|	M's Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
 |	M's Minute Meteors	|		|		|		|		|		|		|
 |	Mending	|		|		|		|		|		|		|
 |	Mental Prison	|		|		|		|		|		|		|
 |	Message	|		|		|		|		|		|		|
 |	Meteor Swarm	|		|		|		|		|		|		|
 |	Mighty Fortress	|		|		|		|		|		|		|
-|	Mind Blank	|		|		|		|	☑	|		|		|
+|	Mind Blank	|		|		|		|	☑	|		|	☑	|
 |	Mind Sliver	|		|		|	☑	|	☑	|		|		|
 |	Mind Spike	|		|		|		|		|		|		|
 |	Minor Illusion	|		|		|		|		|		|		|
 |	Mirage Arcane	|		|		|		|		|		|		|
-|	Mirror Image	|		|		|	☑	|	☑	|		|		|
+|	Mirror Image	|		|		|	☑	|	☑	|		|	☑	|
 |	Mislead	|		|		|		|		|		|		|
 |	Misty Step	|		|	☑	|		|	☑	|		|		|
 |	Modify Memory	|		|		|		|		|		|		|
@@ -343,8 +346,8 @@
 |	N's Magic Aura	|		|		|		|		|		|		|
 |	O's Freezing Sphere	|		|		|		|		|		|		|
 |	O's Resilient Sphere	|		|		|		|	☑	|		|		|
-|	O's Irresistible Dance	|		|		|		|	☑	|		|		|
-|	Pass Without Trace	|		|		|	☑	|		|		|		|
+|	O's Irresistible Dance	|		|		|		|	☑	|		|	☑	|
+|	Pass Without Trace	|		|		|	☑	|		|		|	☑	|
 |	Passwall	|		|		|		|		|		|		|
 |	Phantasmal Force	|		|		|		|		|		|		|
 |	Phantasmal Killer	|		|	☑	|		|	☑	|		|		|
@@ -369,9 +372,9 @@
 |	Produce Flame	|		|		|		|		|		|		|
 |	Programmed Illusion	|		|		|		|		|		|		|
 |	Project Image	|		|		|		|		|		|		|
-|	Protection from Energy	|		|	☑	|		|	☑	|		|		|
-|	Protection from Evil and Good	|		|		|	☑	|	☑	|		|		|
-|	Protection from Poison	|		|	☑	|		|	☑	|		|		|
+|	Protection from Energy	|		|	☑	|		|	☑	|		|	☑	|
+|	Protection from Evil and Good	|		|		|	☑	|	☑	|		|	☑	|
+|	Protection from Poison	|		|	☑	|		|	☑	|		|	☑	|
 |	Psychic Scream	|		|		|		|		|		|		|
 |	Pulse Wave	|		|		|		|		|		|		|
 |	Purify Food and Drink	|		|		|		|		|		|		|
@@ -381,14 +384,14 @@
 |	Raulothim's Psychic Lance	|		|		|	☑	|	☑	|		|		|
 |	Ravenous Void	|		|		|		|		|		|		|
 |	Ray of Enfeeblement	|		|	☑	|	☑	|	☑	|		|		|
-|	Ray of Frost	|		|	☑	|		|	☑	|		|		|
+|	Ray of Frost	|		|	☑	|		|	☑	|		|	☑	|
 |	Ray of Sickness	|		|		|		|		|		|		|
 |	Reality Break	|		|		|		|	☑	|		|		|
-|	Regenerate	|		|	☑	|		|	☑	|		|		|
+|	Regenerate	|		|	☑	|		|	☑	|		|	☑	|
 |	Reincarnate	|		|		|		|	☑	|		|		|
 |	Remove Curse	|		|		|		|		|		|		|
-|	Resiliant Sphere	|		|		|		|	☑	|		|		|
-|	Resistance	|		|		|		|	☑	|		|		|
+|	Resiliant Sphere	|		|		|		|	☑	|		|	☑	|
+|	Resistance	|		|		|		|	☑	|		|	☑	|
 |	Resurrection	|		|		|		|		|		|		|
 |	Reverse Gravity	|		|		|		|		|		|		|
 |	Revivify	|		|		|		|		|		|		|
@@ -410,8 +413,8 @@
 |	Shape Water	|		|		|		|		|		|		|
 |	Shapechange	|		|		|		|		|		|		|
 |	Shatter	|		|		|		|		|		|		|
-|	Shield	|		|	☑	|		|	☑	|		|		|
-|	Shield of Faith	|		|	☑	|		|	☑	|		|		|
+|	Shield	|		|	☑	|		|	☑	|		|	☑	|
+|	Shield of Faith	|		|	☑	|		|	☑	|		|	☑	|
 |	Shillelagh	|	☑	|	☑	|		|	☑	|		|		|
 |	Shocking Grasp	|		|		|	☑	|		|		|		|
 |	Sickening Radiance	|		|		|		|		|		|		|
@@ -422,27 +425,27 @@
 |	Skywrite	|		|		|		|		|		|		|
 |	Sleep	|		|		|		|	☑	|		|		|
 |	Sleet Storm	|		|		|		|		|		|		|
-|	Slow	|		|	☑	|		|	☑	|		|		|
+|	Slow	|		|	☑	|		|	☑	|		|	☑	|
 |	Snare	|		|		|		|		|		|		|
 |	S's Snowball Swarm	|		|		|		|		|		|		|
 |	Soul Cage	|		|		|		|		|		|		|
 |	Spare the Dying	|		|		|		|		|		|		|
-|	Speak with Animals	|		|		|		|		|		|		|
-|	Speak with Dead	|		|		|		|		|		|		|
-|	Speak with Plants	|		|		|		|		|		|		|
-|	Spider Climb	|		|	☑	|		|	☑	|		|		|
+|	Speak with Animals	|		|		|		|		|		|	☑	|
+|	Speak with Dead	|		|		|		|		|		|	☑	|
+|	Speak with Plants	|		|		|		|		|		|	☑	|
+|	Spider Climb	|		|	☑	|		|	☑	|		|	☑	|
 |	Spike Growth	|		|		|	☑	|		|		|		|
-|	Spirit Guardians	|	☑	|		|	☑	|		|		|		|
-|	Spiritual Weapon	|		|	☑	|		|	☑	|		|		|
+|	Spirit Guardians	|	☑	|		|	☑	|		|		|	☑	|
+|	Spiritual Weapon	|		|	☑	|		|	☑	|		|	☑	|
 |	Sprit Shroud	|		|		|		|		|		|		|
 |	Staggering Smite	|		|		|		|		|		|		|
 |	Steel Wind Strike	|		|		|		|		|		|		|
 |	Stinking Cloud	|		|		|		|		|		|		|
 |	Stone Shape	|		|		|		|		|		|		|
-|	Stoneskin	|		|	☑	|		|	☑	|		|		|
+|	Stoneskin	|		|	☑	|		|	☑	|		|	☑	|
 |	Storm of Vengeance	|		|		|		|		|		|		|
 |	Storm Sphere	|		|		|	☑	|		|		|		|
-|	Suggestion	|		|		|		|		|		|		|
+|	Suggestion	|		|		|		|		|		|	☑	|
 |	Summon Aberration	|		|		|	☑	|		|		|		|
 |	Summon Beast	|		|		|	☑	|		|		|		|
 |	Summon Celestial	|		|		|	☑	|		|		|		|
@@ -464,7 +467,7 @@
 |	T's Hideous Laughter	|		|		|		|	☑	|		|		|
 |	T's Mind Whip	|		|		|		|		|		|		|
 |	T's Otherworldy Guise	|		|		|		|		|		|		|
-|	Telekinesis	|		|		|		|		|		|		|
+|	Telekinesis	|		|		|		|		|		|	☑	|
 |	Telepathic Bond	|		|		|		|		|		|		|
 |	Telepathy	|		|		|		|		|		|		|
 |	Teleport	|		|		|		|		|		|		|
@@ -493,11 +496,11 @@
 |	True Polymorph	|		|		|		|		|		|		|
 |	True Resurrection	|		|		|		|		|		|		|
 |	True Seeing	|		|		|		|		|		|		|
-|	True Strike	|		|	☑	|		|	☑	|		|		|
+|	True Strike	|		|	☑	|		|	☑	|		|	☑	|
 |	Tsunami	|		|		|		|		|		|		|
 |	Unseen Servant	|		|	☑	|		|		|		|		|
 |	Vampiric Touch	|		|		|	☑	|		|		|		|
-|	Vicious Mockery	|		|	☑	|		|	☑	|		|		|
+|	Vicious Mockery	|		|	☑	|		|	☑	|		|	☑	|
 |	Vitriolic Sphere	|		|		|	☑	|		|		|		|
 |	Wall of Fire	|		|		|		|		|		|		|
 |	Wall of Force	|		|		|		|		|		|		|
@@ -507,10 +510,10 @@
 |	Wall of Stone	|		|		|		|		|		|		|
 |	Wall of Thorns	|		|		|		|		|		|		|
 |	Wall of Water	|		|		|		|		|		|		|
-|	Warding Bond	|	☑	|	☑	|		|	☑	|		|		|
+|	Warding Bond	|	☑	|	☑	|		|	☑	|		|	☑	|
 |	Warding Wind	|		|		|		|		|		|		|
-|	Water Breathing	|		|		|		|		|		|		|
-|	Water Walk	|		|		|		|		|		|		|
+|	Water Breathing	|		|		|		|		|		|	☑	|
+|	Water Walk	|		|		|		|		|		|	☑	|
 |	Watery Sphere	|		|		|		|		|		|		|
 |	Web	|		|	☑	|		|	☑	|		|		|
 |	Weird	|		|		|		|		|		|		|
