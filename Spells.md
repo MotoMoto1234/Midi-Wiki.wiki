@@ -6,6 +6,13 @@
 
 **Many of Dfreds CE's are just empty active effects, and all of them rely on midi to auto apply.  
 
+MidiQOL= The Midi Samples Item compendium that comes with midi
+Midi SRD= https://foundryvtt.com/packages/midi-srd
+CPR= https://foundryvtt.com/packages/chris-premades
+DDBI= https://foundryvtt.com/packages/ddb-importer
+W15ps= https://foundryvtt.com/packages/w15ps-srd
+Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
+
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
