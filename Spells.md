@@ -1,8 +1,8 @@
-*DndBeyond Importer has integration with MidiSRD and CPR.  Because of this I cannot confirm if DDBI alone has its own automation premade sometimes.  Instead I will suggest anyone who uses DDBI to also pickup MidiSRD and CPR.  DDBI's checkmarks may be inaccurate if he has a premade of his own but CPR overrode it in my build.  If someone wants to submit a message to me stating X spell is automated in y module, I will gladly adjust the table.  DDBI confirmation is really tedious as it has to be done by hand.  
+*The am not grading the level of automation.  Some items simply just have a unique target setup for midi, or others just simply have the table to roll in the description to count as automated.   
 
-*Deciding the level of automation to qualify for a checkmark here was a tough decision but I decided to lower the bar extremely.  There is also no differentiation of which module has the better automation.   To give you an idea on how low, if the item has a blank ae just to signify the duration of the effect and no other keys or anything attached to it, I consider that enough to qualify.  In DDBI's Chaos Bolt, he made a table and added a button to the description, I considered that enough to make the cut as well.  
+*Generally speaking, I recommend you install all of these modules.  It was hard to tell what was DDBI and what was from the other modules so it likely has false positives that are actually from CPR or Midi SRD.  
 
-
+**If you can't find your spell try searching without the proper noun**
 
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
