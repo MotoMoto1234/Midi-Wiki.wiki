@@ -1,4 +1,4 @@
-*The am not grading the level of automation.  Some items simply just have a unique target setup for midi, or others just simply have the table to roll in the description to count as automated.   
+*I am not grading the level of automation.  Some items simply just have a unique target setup for midi, or others just simply have the table to roll in the description to count as automated.   
 
 *Generally speaking, I recommend you install all of these modules.  It was hard to tell what was DDBI and what was from the other modules so it likely has false positives that are actually from CPR or Midi SRD.  
 
