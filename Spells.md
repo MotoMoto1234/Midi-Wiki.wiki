@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	16	|	79	|	57	|	128	|	2	|	76	|
+|	SPELLS	|	17	|	79	|	57	|	128	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -373,7 +373,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Power Word Heal	|		|		|		|		|		|		|
 |	Power Word Kill	|		|		|		|		|		|		|
 |	Power Word Pain	|		|		|		|		|		|		|
-|	Power Word Stun	|		|		|		|		|		|		|
+|	Power Word Stun	|	☑	|		|		|		|		|		|
 |	Prayer of Healing	|		|		|		|		|		|		|
 |	Prestidigitation	|		|		|		|		|		|		|
 |	Primal Savagery	|		|		|		|		|		|		|
@@ -541,5 +541,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Wristpocket	|		|		|		|		|		|		|
 |	Zephyr Strike	|		|		|		|	☑	|		|		|
 |	Zone of Truth	|		|		|	☑	|		|		|		|
+
+
 
 
