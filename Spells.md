@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	17	|	79	|	57	|	128	|	2	|	76	|
+|	SPELLS	|	17	|	79	|	58	|	128	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -464,7 +464,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Summon Construct	|		|		|	☑	|		|		|		|
 |	Summon Elemental	|		|		|	☑	|		|		|		|
 |	Summon Fey	|		|		|	☑	|		|		|		|
-|	Summon Fiend	|		|		|		|		|		|		|
+|	Summon Fiend	|		|		|	☑	|		|		|		|
 |	Summon Greater Demon	|		|		|		|		|		|		|
 |	Summon Lesser Demons	|		|		|		|	☑	|		|		|
 |	Summon Shadowspawn	|		|		|		|		|		|		|
