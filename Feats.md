@@ -1,0 +1,115 @@
+A few of these are built into dnd5e's special traits button.  A few more can probably be easily made with an active effect.  The ones listed here are full automations.  
+
+
+
+
+| Feat                              | MidiQOL | MidiSRD | CPR | DDBI | w15ps | Dfreds CE |
+| --------------------------------- | ------- | ------- | --- | ---- | ----- | --------- |
+|                                   |         |         |     |      |       |           |
+| Aberrant Dragonmark               |         |         |     |      |       |           |
+| Actor                             |         |         |     |      |       |           |
+| Adept of the Black Robes          |         |         |     |      |       |           |
+| Adept of the Red Robes            |         |         |     |      |       |           |
+| Adept of the White Robes          |         |         |     |      |       |           |
+| Alert                             |         |         |     | ☑    |       |           |
+| Artificer Initiate                |         |         |     |      |       |           |
+| Athlete                           |         |         |     |      |       |           |
+| Bountiful Luck                    |         |         |     |      |       |           |
+| Charger                           |         |         |     |      |       |           |
+| Chef                              |         |         |     |      |       |           |
+| Crossbow Expert                   |         |         |     | ☑    |       |           |
+| Crusher                           |         |         | ☑   | ☑    |       |           |
+| Defensive Duelist                 |         |         |     | ☑    |       |           |
+| Divinely Favored                  |         |         |     |      |       |           |
+| Dragon Fear                       |         |         |     |      |       |           |
+| Dragon Hide                       |         |         |     |      |       |           |
+| Drow High Magic                   |         |         |     |      |       |           |
+| Dual Wielder                      |         |         |     |      |       |           |
+| Dungeon Delver                    |         |         |     |      |       |           |
+| Durable                           |         |         |     |      |       |           |
+| Dwarven Fortitude                 |         |         |     |      |       |           |
+| Eldritch Adept                    |         |         | ☑   |      |       |           |
+| Elemental Adept (Acid)            |         |         | ☑   |      |       |           |
+| Elemental Adept (Cold)            |         |         | ☑   |      |       |           |
+| Elemental Adept (Fire)            |         |         | ☑   |      |       |           |
+| Elemental Adept (Lightning)       |         |         | ☑   |      |       |           |
+| Elemental Adept (Thunder)         |         |         | ☑   |      |       |           |
+| Elven Accuracy                    |         |         |     |      |       |           |
+| Fade Away                         |         |         |     |      |       |           |
+| Fey Teleportation                 |         |         |     |      |       |           |
+| Fey Touched                       |         |         |     |      |       |           |
+| Fighting Initiate                 |         |         |     |      |       |           |
+| Flames of Phlegethos              |         |         |     |      |       |           |
+| Gift of the Chromatic Dragon      |         |         |     |      |       |           |
+| Gift of the Gem Dragon            |         |         |     |      |       |           |
+| Gift of the Metallic Dragon       |         |         |     |      |       |           |
+| Grappler                          |         |         |     |      |       |           |
+| Great Weapon Master               |         |         |     |      |       | ☑         |
+| Gunner                            |         |         |     |      |       |           |
+| Healer                            |         |         |     |      |       |           |
+| Heavily Armored                   |         |         |     |      |       |           |
+| Heavy Armor Master                |         |         |     | ☑    |       |           |
+| Infernal Constitution             |         |         |     |      |       |           |
+| Initiate of High Sorcery          |         |         |     |      |       |           |
+| Inspiring Leader                  |         |         |     |      |       |           |
+| Keen Mind                         |         |         |     |      |       |           |
+| Knight of the Crown               |         |         |     |      |       |           |
+| Knight of the Rose                |         |         |     |      |       |           |
+| Knight of the Sword               |         |         |     |      |       |           |
+| Lightly Armored                   |         |         |     |      |       |           |
+| Linguist                          |         |         |     |      |       |           |
+| Lucky                             | ☑       |         |     |      |       |           |
+| Mage Slayer                       |         |         |     |      |       |           |
+| Magic Initiate (Bard)             |         |         |     |      |       |           |
+| Magic Initiate (Cleric)           |         |         |     |      |       |           |
+| Magic Initiate (Druid)            |         |         |     |      |       |           |
+| Magic Initiate (Sorcerer)         |         |         |     |      |       |           |
+| Magic Initiate (Warlock)          |         |         |     |      |       |           |
+| Magic Initiate (Wizard)           |         |         |     |      |       |           |
+| Martial Adept                     |         |         |     |      |       |           |
+| Medium Armor Master               |         |         |     |      |       |           |
+| Metamagic Adept                   |         |         |     |      |       |           |
+| Mobile                            |         |         |     |      |       |           |
+| Moderately Armored                |         |         |     |      |       |           |
+| Mounted Combatant                 |         |         |     |      |       |           |
+| Observant                         |         |         |     |      |       |           |
+| Orcish Fury                       |         |         | ☑   |      |       |           |
+| Piercer                           |         |         | ☑   | ☑    |       |           |
+| Poisoner                          |         |         |     |      |       |           |
+| Polearm Master                    |         |         |     |      |       |           |
+| Prodigy                           |         |         |     |      |       |           |
+| Resilient                         |         |         |     |      |       |           |
+| Revenant Blade                    |         |         |     |      |       |           |
+| Ritual Caster (Bard)              |         |         |     |      |       |           |
+| Ritual Caster (Cleric)            |         |         |     |      |       |           |
+| Ritual Caster (Druid)             |         |         |     |      |       |           |
+| Ritual Caster (Sorcerer)          |         |         |     |      |       |           |
+| Ritual Caster (Warlock)           |         |         |     |      |       |           |
+| Ritual Caster (Wizard)            |         |         |     |      |       |           |
+| Savage Attacker                   |         |         |     | ☑    |       |           |
+| Second Chance                     |         |         |     |      |       |           |
+| Sentinel                          |         |         |     |      |       |           |
+| Shadow Touched                    |         |         |     |      |       |           |
+| Sharpshooter                      |         |         |     | ☑    |       | ☑         |
+| Shield Master                     |         |         |     |      |       |           |
+| Skill Expert                      |         |         |     |      |       |           |
+| Skilled                           |         |         |     |      |       |           |
+| Skulker                           |         |         |     |      |       |           |
+| Slasher                           |         |         | ☑   | ☑    |       |           |
+| Spell Sniper                      |         |         |     |      |       |           |
+| Squat Nimbleness                  |         |         |     |      |       |           |
+| Squire of Solamnia                |         |         |     | ☑    |       |           |
+| Strixhaven Initiate (Lorehold)    |         |         |     |      |       |           |
+| Strixhaven Initiate (Prismari)    |         |         |     |      |       |           |
+| Strixhaven Initiate (Quandrix)    |         |         |     |      |       |           |
+| Strixhaven Initiate (Silverquill) |         |         |     |      |       |           |
+| Strixhaven Initiate (Witherbloom) |         |         |     |      |       |           |
+| Strixhaven Mascot                 |         |         |     |      |       |           |
+| Svirfneblin Magic                 |         |         |     |      |       |           |
+| Tavern Brawler                    |         |         |     |      |       |           |
+| Telekinetic                       |         |         |     |      |       |           |
+| Telepathic                        |         |         |     |      |       |           |
+| Tough                             |         |         |     |      |       |           |
+| War Caster                        |         |         |     | ☑    |       |           |
+| Weapon Master                     |         |         |     |      |       |           |
+| Wood Elf Magic                    |         |         |     |      |       |
