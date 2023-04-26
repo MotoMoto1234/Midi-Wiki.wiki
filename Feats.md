@@ -1,5 +1,6 @@
 A few of these are built into dnd5e's special traits button.  A few more can probably be easily made with an active effect.  The ones listed here are full automations.  
 
+**DDBI feats only create properly if you import characters with the feats on them, munching just feats will not give you the automated versions.  
 
 
 
