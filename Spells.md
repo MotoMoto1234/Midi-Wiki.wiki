@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	17	|	79	|	58	|	128	|	2	|	76	|
+|	SPELLS	|	17	|	79	|	58	|	130	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -472,7 +472,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Sunbeam	|		|	☑	|		|	☑	|		|		|
 |	Sunburst	|		|		|		|		|		|		|
 |	Swift Quiver	|		|		|		|		|		|		|
-|	Sword Burst	|		|		|		|		|		|		|
+|	Sword Burst	|		|		|		|	☑	|		|		|
 |	Symbol	|		|		|		|		|		|		|
 |	Synaptic Static	|		|		|		|		|		|		|
 |	T's Caustinc Brew	|		|		|		|	☑	|		|		|
@@ -492,7 +492,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Thaumaturgy	|		|		|		|		|		|		|
 |	Thorn Whip	|		|		|		|		|		|		|
 |	Thunder Step	|		|		|		|		|		|		|
-|	Thunderclap	|		|		|		|		|		|		|
+|	Thunderclap	|		|		|		|	☑	|		|		|
 |	Thunderous Smite	|		|		|		|	☑	|		|		|
 |	Thunderwave	|		|		|		|		|		|		|
 |	Tidal Wave	|		|		|	☑	|	☑	|		|		|
