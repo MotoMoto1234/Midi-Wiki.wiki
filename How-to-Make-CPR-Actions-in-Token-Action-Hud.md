@@ -16,29 +16,34 @@ Optional: Toggle edit unlock CPR's action compendium for a future optional step
 4. Copy and Paste the following code and edit the first line of the code to match the name of the generic action:  
 ```js
 let featureName = 'Dash';
-let featureData = await chrisPremades.helpers.getItemFromCompendium('chris-premades.CPR Actions', featureName, false);
-if (!featureData) return;
-let feature = new CONFIG.Item.documentClass(featureData, {parent: token.actor});
-let targetUuids;
-if (game.user.targets.size === 0) {
-    targetUuids = [token.document.uuid];
-} else {
-    targetUuids = [game.user.targets.first().document.uuid];
-}
-let options = {
-    'showFullCard': false,
-    'createWorkflow': true,
-    'targetUuids': targetUuids,
-    'configureDialog': false,
-    'versatile': false,
-    'consumeResource': false,
-    'consumeSlot': false,
-    'workflowOptions': {
-        'autoRollDamage': 'always',
-        'autoFastDamage': true
+let feature = token.actor.items.getName(featureName);
+if (!feature) {
+    let featureData = await chrisPremades.helpers.getItemFromCompendium('chris-premades.CPR Actions', featureName, false);
+    if (!featureData) return;
+    feature = new CONFIG.Item.documentClass(featureData, {parent: token.actor});
+    let targetUuids;
+    if (game.user.targets.size === 0) {
+        targetUuids = [token.document.uuid];
+    } else {
+        targetUuids = [game.user.targets.first().document.uuid];
     }
-};
-await MidiQOL.completeItemUse(feature, {}, options);
+    let options = {
+        'showFullCard': false,
+        'createWorkflow': true,
+        'targetUuids': targetUuids,
+        'configureDialog': false,
+        'versatile': false,
+        'consumeResource': false,
+        'consumeSlot': false,
+        'workflowOptions': {
+            'autoRollDamage': 'always',
+            'autoFastDamage': true
+        }
+    };
+    await MidiQOL.completeItemUse(feature, {}, options);
+} else {
+    await feature.use();
+}
 ```  
 ![image](https://user-images.githubusercontent.com/116308065/236975246-4da5e5d6-9721-496e-a562-94a9139a355a.png)  
 
