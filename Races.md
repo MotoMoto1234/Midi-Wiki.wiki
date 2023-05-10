@@ -25,7 +25,29 @@
 | Astral Elf             |         |          |     |      |       |          |
 | \-Astral Fire          |         |          |     | ☑    |       |          |
 | \-Darkvision           | ☑       |          |     | ☑    |       | ☑        |
-| \-Fey Ancestry         | ☑       |          | ☑   |      |       |          |
+| \-Fey Ancestry(New)    |         |          | ☑   |      |       |          |
 | \-Keen Senses          |         |          |     | ☑    |       |          |
 | \-Starlight Step       |         |          |     |      |       |          |
-| \-Astral Trance        |         |          |     | ☑    |       |
+| \-Astral Trance        |         |          |     | ☑    |       |          |
+| Autognome              |         |          |     |      |       |          |
+| \-Armored Casing       |         |          |     | ☑    |       |          |
+| \-Built for Success    |         |          |     |      |       |          |
+| \-Healing Machine      |         |          |     |      |       |          |
+| \-Mechanical Nature    |         |          |     | ☑    |       |          |
+| \-Sentry's Rest        |         |          |     |      |       |          |
+| \-Specialized Design   |         |          |     | ☑    |       |          |
+| Bugbear(MotM)          |         |          |     |      |       |          |
+| \-Darkvision           | ☑       |          |     | ☑    |       |          |
+| \-Fey Ancestry         |         |          | ☑   |      |       |          |
+| \-Long-Limbed          |         |          |     |      |       |          |
+| \-Powerful Build       |         |          |     | ☑    |       |          |
+| \-Sneaky               |         |          |     | ☑    |       |          |
+| \-Surprise Attack      |         |          |     |      |       |          |
+| Centaur(MotM)          |         |          |     |      |       |          |
+| \-Charge               |         |          |     | ☑    |       |          |
+| \-Equine Build         |         |          |     | ☑    |       |          |
+| \-Hooves               |         |          |     | ☑    |       |          |
+| \-Natural Affinity     |         |          |     | ☑    |       |          |
+| Changeling(MotM)       |         |          |     |      |       |          |
+| \-Changeling Instincts |         |          |     | ☑    |       |          |
+| \-Shapechanger         |         |          |     |      |       |
