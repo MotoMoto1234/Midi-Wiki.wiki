@@ -1,5 +1,3 @@
-Step 1:
-
 Optional: Toggle edit unlock CPR's action compendium for a future optional step  
 ![image](https://user-images.githubusercontent.com/116308065/236974738-7389f386-e93d-4e11-8432-a7d61139e6da.png)  
 
