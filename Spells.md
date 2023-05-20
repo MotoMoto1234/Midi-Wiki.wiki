@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	17	|	79	|	60	|	130	|	2	|	76	|
+|	SPELLS	|	17	|	79	|	64	|	130	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -246,13 +246,13 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Guiding Bolt	|		|	☑	|	☑	|	☑	|		|	☑	|
 |	Gust	|		|		|		|		|		|		|
 |	Gust of Wind	|		|		|		|		|		|		|
-|	Hail of Thorns	|		|		|		|	☑	|		|		|
+|	Hail of Thorns	|		|		|	☑	|	☑	|		|		|
 |	Hallow	|		|		|		|		|		|		|
 |	Hallucinatory Terrain	|		|		|		|		|		|		|
 |	Harm	|		|		|		|		|		|		|
 |	Haste	|		|	☑	|		|	☑	|		|	☑	|
 |	Heal	|		|		|		|		|		|		|
-|	Healing Spirit	|		|		|		|		|		|		|
+|	Healing Spirit	|		|		|	☑	|		|		|		|
 |	Healing Word	|		|		|		|		|		|		|
 |	Heat Metal	|		|		|	☑	|		|		|		|
 |	Hellish Rebuke	|		|		|		|	☑	|		|		|
@@ -342,7 +342,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Mirage Arcane	|		|		|		|		|		|		|
 |	Mirror Image	|		|		|	☑	|	☑	|		|	☑	|
 |	Mislead	|		|		|		|		|		|		|
-|	Misty Step	|		|	☑	|		|	☑	|		|		|
+|	Misty Step	|		|	☑	|	☑	|	☑	|		|		|
 |	Modify Memory	|		|		|		|		|		|		|
 |	Mold earth	|		|		|		|		|		|		|
 |	Moonbeam	|		|	☑	|		|	☑	|		|		|
@@ -462,6 +462,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Summon Beast	|		|		|	☑	|		|		|		|
 |	Summon Celestial	|		|		|	☑	|		|		|		|
 |	Summon Construct	|		|		|	☑	|		|		|		|
+|	Summon Draconic Spirit	|		|		|	☑	|		|		|		|
 |	Summon Elemental	|		|		|	☑	|		|		|		|
 |	Summon Fey	|		|		|	☑	|		|		|		|
 |	Summon Fiend	|		|		|	☑	|		|		|		|
