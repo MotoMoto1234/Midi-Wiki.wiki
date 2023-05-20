@@ -86,8 +86,8 @@ rollMode=blindroll,
 //rollMode=publicroll,
 rollMode=selfroll,
 
-allowIncapacitated=true,
-//allowIncapacitated=false,
+//allowIncapacitated=true,
+allowIncapacitated=false,
 
 macro="name of world macro",
 
