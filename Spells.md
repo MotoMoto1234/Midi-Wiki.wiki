@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	17	|	79	|	64	|	130	|	2	|	76	|
+|	SPELLS	|	17	|	79	|	65	|	130	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -523,7 +523,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Wall of Stone	|		|		|		|		|		|		|
 |	Wall of Thorns	|		|		|		|		|		|		|
 |	Wall of Water	|		|		|		|		|		|		|
-|	Warding Bond	|	☑	|	☑	|		|	☑	|		|	☑	|
+|	Warding Bond	|	☑	|	☑	|	☑	|	☑	|		|	☑	|
 |	Warding Wind	|		|		|		|		|		|		|
 |	Water Breathing	|		|		|		|		|		|	☑	|
 |	Water Walk	|		|		|		|		|		|	☑	|
