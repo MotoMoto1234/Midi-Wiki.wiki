@@ -17,3 +17,4 @@ Advanced Spell Effects(non beta version)
 Obsidian  
 Heartbeat  
 Simple Calendar version 1.3.75(uninstall/reinstall to get the right version)
+Dice RNG Protector
