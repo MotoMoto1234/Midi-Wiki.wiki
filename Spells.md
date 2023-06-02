@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	17	|	79	|	65	|	130	|	2	|	76	|
+|	SPELLS	|	17	|	79	|	70	|	132	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -41,7 +41,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Antipathy/Sympathy	|		|		|		|		|		|		|
 |	Arcane Eye	|		|	☑	|		|		|		|		|
 |	Arcane Gate	|		|		|		|		|		|		|
-|	Arcane Hand	|		|	☑	|		|		|		|	☑	|
+|	Arcane Hand	|		|	☑	|	☑	|		|		|	☑	|
 |	Arcane Lock	|		|		|		|		|		|		|
 |	Arcanist's Magic Aura	|		|		|		|		|		|		|
 |	Armor of Agathys	|		|		|	☑	|	☑	|		|		|
@@ -61,7 +61,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Beast Bond	|		|		|		|		|		|		|
 |	Beast Sense	|		|		|		|		|		|		|
 |	Bestow Curse	|		|		|	☑	|		|		|		|
-|	Bigby's Hand	|		|	☑	|		|		|		|	☑	|
+|	Bigby's Hand	|		|	☑	|	☑	|		|		|	☑	|
 |	Black Tentacles	|		|	☑	|		|	☑	|		|	☑	|
 |	Blade Barrier	|		|		|		|		|		|		|
 |	Blade of Disaster	|		|		|		|		|		|		|
@@ -132,11 +132,11 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Crusader's Mantle	|		|		|	☑	|	☑	|		|		|
 |	Cure Wounds	|		|		|		|		|		|		|
 |	Dancing Lights	|		|		|		|		|		|		|
-|	Danse Macabre	|		|		|		|		|		|		|
+|	Danse Macabre	|		|		|	☑	|		|		|		|
 |	Dark Star	|		|		|		|		|		|		|
 |	Darkness	|		|	☑	|	☑	|		|		|		|
 |	Darkvision	|		|	☑	|		|	☑	|		|	☑	|
-|	Dawn	|		|		|		|		|		|		|
+|	Dawn	|		|		|	☑	|		|		|		|
 |	Daylight	|		|		|		|		|		|		|
 |	Death Ward	|		|		|	☑	|	☑	|		|		|
 |	Delayed Blast Fireball	|		|		|		|		|		|		|
@@ -212,7 +212,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Floating Disk	|		|		|		|		|		|		|
 |	Flock of Familiars	|		|		|		|		|		|		|
 |	Fly	|		|	☑	|		|	☑	|		|	☑	|
-|	Fog Cloud	|		|		|		|		|		|		|
+|	Fog Cloud	|		|		|	☑	|		|		|		|
 |	Forbiddance	|		|		|		|		|		|		|
 |	Forcecage	|		|		|		|		|		|		|
 |	Foresight	|		|		|		|		|		|	☑	|
@@ -268,7 +268,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Hunter's Mark	|	☑	|		|	☑	|		|		|	☑	|
 |	Hypnotic Pattern	|		|	☑	|	☑	|		|		|		|
 |	Ice Knife	|		|		|		|	☑	|		|		|
-|	Ice Storm	|		|		|		|		|		|		|
+|	Ice Storm	|		|		|		|	☑	|		|		|
 |	Identify	|		|		|		|		|		|		|
 |	Illusory Dragon	|		|		|		|		|		|		|
 |	Illusory Script	|		|		|		|		|		|		|
@@ -387,7 +387,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Protection from Energy	|		|	☑	|		|	☑	|		|	☑	|
 |	Protection from Evil and Good	|		|		|	☑	|	☑	|		|	☑	|
 |	Protection from Poison	|		|	☑	|		|	☑	|		|	☑	|
-|	Psychic Scream	|		|		|		|		|		|		|
+|	Psychic Scream	|		|		|		|	☑	|		|		|
 |	Pulse Wave	|		|		|		|		|		|		|
 |	Purify Food and Drink	|		|		|		|		|		|		|
 |	Pyrotechnics	|		|		|		|		|		|		|
@@ -515,6 +515,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Vampiric Touch	|		|		|	☑	|		|		|		|
 |	Vicious Mockery	|		|	☑	|		|	☑	|		|	☑	|
 |	Vitriolic Sphere	|		|		|	☑	|		|		|		|
+|	Vortex Warp	|		|		|		|		|		|		|
 |	Wall of Fire	|		|		|		|		|		|		|
 |	Wall of Force	|		|		|		|		|		|		|
 |	Wall of Ice	|		|		|		|		|		|		|
