@@ -13,7 +13,7 @@ Max Crit
 Multiattack 5e  
 Effective Transferral  
 Attack Roll Check for Dnd5e  
-Advanced Spell Effects 
+Advanced Spell Effects  
 Obsidian  
 Heartbeat  
 Simple Calendar version 1.3.75(uninstall/reinstall to get the right version)  
