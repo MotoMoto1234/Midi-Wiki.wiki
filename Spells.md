@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	17	|	79	|	70	|	132	|	2	|	76	|
+|	SPELLS	|	17	|	79	|	77	|	132	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -141,7 +141,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Death Ward	|		|		|	☑	|	☑	|		|		|
 |	Delayed Blast Fireball	|		|		|		|		|		|		|
 |	Demiplane	|		|		|		|		|		|		|
-|	Destructive Wave	|		|		|		|		|		|		|
+|	Destructive Wave	|		|		|	☑	|		|		|		|
 |	Detect Evil and Good	|		|		|		|		|		|		|
 |	Detect Magic	|		|		|	☑	|		|		|		|
 |	Detect Poison and Disease	|		|		|		|		|		|		|
@@ -313,7 +313,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Mage Hand	|		|		|		|		|		|		|
 |	Magic Circle	|		|		|		|		|		|		|
 |	Magic Jar	|		|		|		|		|		|		|
-|	Magic Missile	|		|		|		|		|	☑	|		|
+|	Magic Missile	|		|		|	☑	|		|	☑	|		|
 |	Magic Mouth	|		|		|		|		|		|		|
 |	Magic Stone	|		|		|		|		|		|		|
 |	Magic Weapon	|		|	☑	|		|	☑	|		|		|
@@ -345,7 +345,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Misty Step	|		|	☑	|	☑	|	☑	|		|		|
 |	Modify Memory	|		|		|		|		|		|		|
 |	Mold earth	|		|		|		|		|		|		|
-|	Moonbeam	|		|	☑	|		|	☑	|		|		|
+|	Moonbeam	|		|	☑	|	☑	|	☑	|		|		|
 |	M's Faithful Hound	|		|		|		|		|		|		|
 |	M's Magnificent Mansion	|		|		|		|		|		|		|
 |	M's Private Sanctum	|		|		|		|		|		|		|
@@ -410,9 +410,9 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Rope Trick	|		|		|		|		|		|		|
 |	Sacred Flame	|		|		|		|		|		|		|
 |	Sanctuary	|		|		|	☑	|	☑	|		|		|
-|	Sapping Sting	|		|		|		|		|		|		|
+|	Sapping Sting	|		|		|	☑	|		|		|		|
 |	Scatter	|		|		|		|		|		|		|
-|	Scorching Ray	|		|		|		|		|		|		|
+|	Scorching Ray	|		|		|	☑	|		|		|		|
 |	Scrying	|		|		|		|		|		|		|
 |	Searing Smite	|		|		|		|		|		|		|
 |	Secret Chest	|		|		|		|		|		|		|
@@ -429,7 +429,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Shield of Faith	|		|	☑	|		|	☑	|		|	☑	|
 |	Shillelagh	|	☑	|	☑	|		|	☑	|		|		|
 |	Shocking Grasp	|		|		|	☑	|		|		|		|
-|	Sickening Radiance	|		|		|		|		|		|		|
+|	Sickening Radiance	|		|		|	☑	|		|		|		|
 |	Silence	|		|		|		|	☑	|		|		|
 |	Silent Image	|		|		|		|		|		|		|
 |	Simulacrum	|		|		|		|		|		|		|
@@ -491,7 +491,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	T's Transformation	|		|		|		|		|		|		|
 |	Tether Essence	|		|		|		|		|		|		|
 |	Thaumaturgy	|		|		|		|		|		|		|
-|	Thorn Whip	|		|		|		|		|		|		|
+|	Thorn Whip	|		|		|	☑	|		|		|		|
 |	Thunder Step	|		|		|		|		|		|		|
 |	Thunderclap	|		|		|		|	☑	|		|		|
 |	Thunderous Smite	|		|		|		|	☑	|		|		|
