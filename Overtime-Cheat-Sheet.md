@@ -55,7 +55,7 @@ saveRemove=false,
 saveMagic=true,
 //saveMagic=false,
 
-actionSave=true,
+actionSave=true,    //requires turn=end to function
 //actionSave=false,
 
 damageBeforeSave=true,
