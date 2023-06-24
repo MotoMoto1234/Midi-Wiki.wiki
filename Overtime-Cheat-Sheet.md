@@ -7,6 +7,7 @@ rollType=check,
 //rollType=save,
 rollType=skill,
 
+saveAbility=acr|ath,
 saveAbility=dex,
 saveAbility=str,
 saveAbility=con,
