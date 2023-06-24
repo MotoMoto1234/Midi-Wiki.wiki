@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	17	|	79	|	77	|	132	|	2	|	76	|
+|	SPELLS	|	21	|	79	|	78	|	132	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -207,7 +207,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Flame Arrows	|		|		|		|		|		|		|
 |	Flame Blade	|		|	☑	|		|	☑	|		|		|
 |	Flame Strike	|		|		|		|		|		|		|
-|	Flaming Sphere	|		|		|		|		|		|		|
+|	Flaming Sphere	|	☑	|		|		|		|		|		|
 |	Flesh to Stone	|		|	☑	|		|	☑	|		|		|
 |	Floating Disk	|		|		|		|		|		|		|
 |	Flock of Familiars	|		|		|		|		|		|		|
@@ -329,7 +329,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Maze	|		|		|		|		|		|		|
 |	Meld into Stone	|		|		|		|		|		|		|
 |	M's Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
-|	M's Minute Meteors	|		|		|		|		|		|		|
+|	M's Minute Meteors	|	☑	|		|		|		|		|		|
 |	Mending	|		|		|		|		|		|		|
 |	Mental Prison	|		|		|		|		|		|		|
 |	Message	|		|		|		|		|		|		|
@@ -425,7 +425,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Shape Water	|		|		|		|		|		|		|
 |	Shapechange	|		|		|		|		|		|		|
 |	Shatter	|		|		|		|		|		|		|
-|	Shield	|		|	☑	|		|	☑	|		|	☑	|
+|	Shield	|	☑	|	☑	|		|	☑	|		|	☑	|
 |	Shield of Faith	|		|	☑	|		|	☑	|		|	☑	|
 |	Shillelagh	|	☑	|	☑	|		|	☑	|		|		|
 |	Shocking Grasp	|		|		|	☑	|		|		|		|
@@ -448,7 +448,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Spider Climb	|		|	☑	|		|	☑	|		|	☑	|
 |	Spike Growth	|		|		|	☑	|		|		|		|
 |	Spirit Guardians	|	☑	|		|	☑	|		|		|	☑	|
-|	Spiritual Weapon	|		|	☑	|		|	☑	|		|	☑	|
+|	Spiritual Weapon	|	☑	|	☑	|		|	☑	|		|	☑	|
 |	Sprit Shroud	|		|		|		|		|		|		|
 |	Staggering Smite	|		|		|		|		|		|		|
 |	Steel Wind Strike	|		|		|		|		|		|		|
