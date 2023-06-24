@@ -421,7 +421,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Sending	|		|		|		|		|		|		|
 |	Sequester	|		|		|		|		|		|		|
 |	Shadow Blade	|		|		|	☑	|		|		|		|
-|	Shadow of Moil	|		|		|		|		|		|		|
+|	Shadow of Moil	|		|		|	☑	|		|		|		|
 |	Shape Water	|		|		|		|		|		|		|
 |	Shapechange	|		|		|		|		|		|		|
 |	Shatter	|		|		|		|		|		|		|
