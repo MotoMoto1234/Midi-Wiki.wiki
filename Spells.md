@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	21	|	79	|	78	|	132	|	2	|	76	|
+|	SPELLS	|	22	|	79	|	78	|	132	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -134,7 +134,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Dancing Lights	|		|		|		|		|		|		|
 |	Danse Macabre	|		|		|	☑	|		|		|		|
 |	Dark Star	|		|		|		|		|		|		|
-|	Darkness	|		|	☑	|	☑	|		|		|		|
+|	Darkness	|	☑	|	☑	|	☑	|		|		|		|
 |	Darkvision	|		|	☑	|		|	☑	|		|	☑	|
 |	Dawn	|		|		|	☑	|		|		|		|
 |	Daylight	|		|		|		|		|		|		|
