@@ -37,6 +37,14 @@ Item:
           Attribute Key: macro.CE
             Change Mode: Custom
               Effect Value: Invisible
+```
 
-
+School of Enchantment, Wizard
+```
+Item:
+  Hypnotic Gaze
+    Item Details:
+      Limited Uses: Blank of Blank per Blank(its parsed wrong by importer)
+      Resource Consumption: Blank/Blank/Blank(It does not have a resource recovery, its fooling the parser with bad wording)
+```
 
