@@ -51,3 +51,7 @@ target.effects.some(eff=>eff.getFlag("core","statusId") === CONFIG.statusEffects
 target.details.type?.value === "undead" || target.details.race.toLocaleLowerCase().includes("undead")
 //first for NPCs and second for PCs
 ```
+```js
+["fiend", "undead"].includes(raceOrType)
+//true if target is undead or fiend
+```
