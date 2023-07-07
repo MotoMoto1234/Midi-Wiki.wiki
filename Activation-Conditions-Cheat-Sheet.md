@@ -55,3 +55,7 @@ target.details.type?.value === "undead" || target.details.race.toLocaleLowerCase
 ["fiend", "undead"].includes(raceOrType)
 //true if target is undead or fiend
 ```
+```js
+["lg", "med", "sm", "tiny"].includes(target.traits.size)
+//true if large, medium, small, or tiny
+```
