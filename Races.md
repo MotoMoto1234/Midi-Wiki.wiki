@@ -14,8 +14,8 @@
 | \-Darkvision               | ☑       |          |     | ☑    |       | ☑        |
 | \-Healing Hands            |         |          |     | ☑    |       |          |
 | \-Light Bearer             |         |          |     | ☑    |       |          |
-| \-Necrotic Shroud          |         |          |     |      |       |          |
-| \-Radiant Consumption      |         |          |     |      |       |          |
+| \-Necrotic Shroud          |         |          | ☑   |      |       |          |
+| \-Radiant Consumption      |         |          | ☑   |      |       |          |
 | \-Radiant Soul             |         |          | ☑   |      |       |          |
 | Air Genasi                 |         |          |     |      |       |          |
 | \-Darkvision               | ☑       |          |     | ☑    |       | ☑        |
