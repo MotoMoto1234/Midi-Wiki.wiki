@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	78	|	132	|	2	|	76	|
+|	SPELLS	|	22	|	79	|	81	|	132	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -87,7 +87,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Charm Monster	|		|		|		|		|		|		|
 |	Charm Person	|		|	☑	|	☑	|	☑	|		|	☑	|
 |	Chill Touch	|	☑	|		|	☑	|	☑	|		|		|
-|	Chromatic Orb	|		|		|		|	☑	|		|		|
+|	Chromatic Orb	|		|		|	☑	|	☑	|		|		|
 |	Circle of Death	|		|		|		|		|		|		|
 |	Circle of Power	|		|		|		|		|		|		|
 |	Clairvoyance	|		|		|		|		|		|		|
@@ -169,7 +169,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Earth Tremor	|		|		|	☑	|	☑	|		|		|
 |	Earthbind	|		|		|		|		|		|		|
 |	Earthquake	|		|		|		|		|		|		|
-|	Eldritch Blast	|		|		|		|		|		|		|
+|	Eldritch Blast	|		|		|	☑	|		|		|		|
 |	Elemental Bane	|		|		|		|		|		|		|
 |	Elemental Weapon	|		|		|		|	☑	|		|		|
 |	Encode Thoughts	|		|		|		|		|		|		|
@@ -448,7 +448,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Spider Climb	|		|	☑	|		|	☑	|		|	☑	|
 |	Spike Growth	|		|		|	☑	|		|		|		|
 |	Spirit Guardians	|	☑	|		|	☑	|		|		|	☑	|
-|	Spiritual Weapon	|	☑	|	☑	|		|	☑	|		|	☑	|
+|	Spiritual Weapon	|	☑	|	☑	|	☑	|	☑	|		|	☑	|
 |	Sprit Shroud	|		|		|		|		|		|		|
 |	Staggering Smite	|		|		|		|		|		|		|
 |	Steel Wind Strike	|		|		|		|		|		|		|
