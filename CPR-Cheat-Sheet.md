@@ -19,7 +19,7 @@ flags.chris-premades.CR.stunned
 flags.chris-premades.CR.unconscious
 ```
 
-Conditional Vulnerability
+Conditional Vulnerability  
 (Change mode should be Custom, and true/false or 1/0)
 ```
 flags.chris-premades.CV.blinded
