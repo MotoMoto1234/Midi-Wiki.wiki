@@ -29,7 +29,7 @@ A few of these are built into dnd5e's special traits button.  A few more can pro
 | Dungeon Delver                    |         |         |     |      |       |           |
 | Durable                           |         |         |     |      |       |           |
 | Dwarven Fortitude                 |         |         |     |      |       |           |
-| Eldritch Adept                    |         |         | ☑   |      |       |           |
+| Eldritch Adept                    |         |         |     |      |       |           |
 | Elemental Adept (Acid)            |         |         | ☑   |      |       |           |
 | Elemental Adept (Cold)            |         |         | ☑   |      |       |           |
 | Elemental Adept (Fire)            |         |         | ☑   |      |       |           |
@@ -108,7 +108,7 @@ A few of these are built into dnd5e's special traits button.  A few more can pro
 | Strixhaven Mascot                 |         |         |     |      |       |           |
 | Svirfneblin Magic                 |         |         |     |      |       |           |
 | Tavern Brawler                    |         |         |     |      |       |           |
-| Telekinetic                       |         |         |     |      |       |           |
+| Telekinetic                       |         |         | ☑   |      |       |           |
 | Telepathic                        |         |         |     |      |       |           |
 | Tough                             |         |         |     |      |       |           |
 | War Caster                        |         |         |     | ☑    |       |           |
