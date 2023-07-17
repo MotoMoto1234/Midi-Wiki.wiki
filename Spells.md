@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	81	|	132	|	2	|	76	|
+|	SPELLS	|	22	|	79	|	82	|	132	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -239,7 +239,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Greater Invisibility	|	☑	|	☑	|		|	☑	|		|	☑	|
 |	Greater Restoration	|		|		|		|		|		|		|
 |	Green-Flame Blade	|		|		|		|	☑	|		|		|
-|	Guardian of Faith	|		|		|		|		|		|		|
+|	Guardian of Faith	|		|		|	☑	|		|		|		|
 |	Guardian of Nature	|		|		|		|		|		|		|
 |	Guards and Wards	|		|		|		|		|		|		|
 |	Guidance	|		|		|		|	☑	|		|	☑	|
