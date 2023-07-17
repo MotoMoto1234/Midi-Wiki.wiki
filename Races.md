@@ -27,8 +27,8 @@
 | \-Darkvision               | ☑       |          |     | ☑    |       | ☑        |
 | \-Fey Ancestry(New)        |         |          | ☑   |      |       |          |
 | \-Keen Senses              |         |          |     | ☑    |       |          |
-| \-Starlight Step           |         |          |     |      |       |          |
-| \-Astral Trance            |         |          |     | ☑    |       |          |
+| \-Starlight Step           |         |          | ☑   |      |       |          |
+| \-Astral Trance            |         |          | ☑   | ☑    |       |          |
 | Autognome                  |         |          |     |      |       |          |
 | \-Armored Casing           |         |          |     | ☑    |       |          |
 | \-Built for Success        |         |          |     |      |       |          |
