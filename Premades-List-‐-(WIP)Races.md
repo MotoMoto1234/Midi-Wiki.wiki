@@ -72,4 +72,27 @@
 | \-Darkvision(120)          |         |          |     | ☑    |       |          |
 | \-Duergar Magic            |         |          |     | ☑    |       |          |
 | \-Dwarven Resilience       |         |          | ☑   |      |       |          |
-| \-Psionic Fortitude        |         |          |     |      |       |
+| \-Psionic Fortitude        |         |          |     |      |       |          |
+| Dwarf, Hill                |         |          |     |      |       |          |
+| \-Darkvision(60)           | ☑       |          |     | ☑    |       |          |
+| \-Dwarven Resilience       |         |          | ☑   |      |       |          |
+| \-Dwarven Combat Training  |         |          |     | ☑    |       |          |
+| \-Tool Proficiency         |         |          |     | ☑    |       |          |
+| \-Stonecunning             |         |          |     |      |       |          |
+| \-Dwarven Toughness        |         |          |     | ☑    |       |          |
+| Dwarf, Mountain            |         |          |     |      |       |          |
+| \-Darkvision(60)           | ☑       |          |     | ☑    |       |          |
+| \-Dwarven Resilience       |         |          | ☑   |      |       |          |
+| \-Dwarven Combat Training  |         |          |     | ☑    |       |          |
+| \-Tool Proficiency         |         |          |     | ☑    |       |          |
+| \-Stonecunning             |         |          |     |      |       |          |
+| \-Dwarven Armor Training   |         |          |     | ☑    |       |          |
+| Dwarf, Mark of Warding     |         |          |     |      |       |          |
+| \-Darkvision(60)           | ☑       |          |     | ☑    |       |          |
+| \-Dwarven Resilience       |         |          | ☑   |      |       |          |
+| \-Dwarven Combat Training  |         |          |     | ☑    |       |          |
+| \-Tool Proficiency         |         |          |     | ☑    |       |          |
+| \-Stonecunning             |         |          |     |      |       |          |
+| \-Warder's Intuition       |         |          |     |      |       |          |
+| \-Wards and Seals          |         |          |     | ☑    |       |          |
+| \-Spells of the Mark       |         |          |     |      |       |
