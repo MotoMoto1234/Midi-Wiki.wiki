@@ -48,3 +48,9 @@ Item:
       Resource Consumption: Blank/Blank/Blank(It does not have a resource recovery, its fooling the parser with bad wording)
 ```
 
+Stone golem
+Medium needs to be large
+Auto effects: 
+Slow needs to target/range change and an overtime
+Slam needs magic damage checkbox at bottom
+Magic Resistance should be ok as is
