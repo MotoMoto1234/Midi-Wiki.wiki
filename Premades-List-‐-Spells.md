@@ -21,7 +21,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	82	|	132	|	2	|	76	|
+|	SPELLS	|	22	|	79	|	83	|	132	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -492,7 +492,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Tether Essence	|		|		|		|		|		|		|
 |	Thaumaturgy	|		|		|		|		|		|		|
 |	Thorn Whip	|		|		|	☑	|		|		|		|
-|	Thunder Step	|		|		|		|		|		|		|
+|	Thunder Step	|		|		|	☑	|		|		|		|
 |	Thunderclap	|		|		|		|	☑	|		|		|
 |	Thunderous Smite	|		|		|		|	☑	|		|		|
 |	Thunderwave	|		|		|		|		|		|		|
