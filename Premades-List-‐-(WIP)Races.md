@@ -1,5 +1,6 @@
 *Wayfinder's Guide to Eberron is being excluded, too similar to generics.  
 
+*Original versions of reprinted races are being excluded until I'm caught up on everything.  
 
 
 | Race                          | MidiQOL | Midi SRD | CPR | DDBI | w15ps | DfredsCE |
