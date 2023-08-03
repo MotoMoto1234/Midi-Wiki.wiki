@@ -6,6 +6,8 @@
 
 **Many of Dfreds CE's are just empty active effects, and all of them rely on midi to auto apply.  
 
+**Dnd5e Animations should handle 99% of teleportation premades now - https://foundryvtt.com/packages/dnd5e-animations  
+
 MidiQOL= The Midi Samples Item compendium that comes with midi
 
 Midi SRD= https://foundryvtt.com/packages/midi-srd
