@@ -16,6 +16,20 @@ Macropass
         postActiveEffects: Called after applying active effects
         all: Called at each of the above
 ```
+Console commands to get data of things:
+Token:
+```
+_token.actor
+```
+Item:
+```
+_token.actor.items.getName('name of the Item')
+```
+Effect on actor:
+```
+_token.actor.effects.getName('name of the effect')
+```
+
 
 Console commands to get info:  
 
