@@ -36,14 +36,15 @@ MidiQOL.MQOnUseOptions
 DAE.daeSpecialDurations()  
 
 useful Blurb from the readme about macro helpers:
-```
-OnUse/damageBonus macros are passed the following data,
+
+OnUse/damageBonus macros are passed the following data:
 args[0] = macroData (a sanitized version of the workflow that triggered the macro being called). This in artefact of using advanced macros to call the macro (Since the data might be sent to another client for execution -it had to be data only, not objects). This is obsolete and it is recommended (version 10.0.44 and above) that you simply refer to workflow in your macro.
+
 And in preparation for v11 within the macro you can refer to:
+```
 scope.workflow or just workflow, the workflow that triggered the macro to be called
 scope.item or just item, the item that triggered the macro to be called.
 actor, the actor that used the item that triggered the macro to be called.
 token, the token (if any) that used the item that triggered the macro to be called.
 For Actor onUse macros args[0].options.actor and args[0].options.token refer to the actor/token that was targeted by the item roll that triggered the macro being called (similarly scope.options and options are also supported).
-In previous versions of midi (10.0.43 and earlier) you could refer to 'this' which would be the workflow. Such use is deprecated in (10.0.44) and a warrning will be thrown, but still work. From version 11.1.0 the will no longer work.
 ```
