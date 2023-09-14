@@ -23,7 +23,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	83	|	132	|	2	|	76	|
+|	SPELLS	|	22	|	79	|	93	|	134	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -36,7 +36,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Animal Friendship	|		|	☑	|		|	☑	|		|		|
 |	Animal Messenger	|		|		|		|		|		|		|
 |	Animal Shapes	|		|		|		|		|		|		|
-|	Animate Dead	|		|	☑	|		|		|		|		|
+|	Animate Dead	|		|	☑	|	☑	|		|		|		|
 |	Animate Objects	|		|		|		|		|		|		|
 |	Antilife Shell	|		|		|		|		|		|	☑	|
 |	Antimagic Field	|		|		|		|		|		|		|
@@ -105,14 +105,14 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Compulsion	|		|		|		|		|		|		|
 |	Cone of Cold	|		|		|		|		|		|		|
 |	Confusion	|		|	☑	|		|	☑	|		|		|
-|	Conjure Animals	|		|		|		|		|		|		|
+|	Conjure Animals	|		|		|	☑	|		|		|		|
 |	Conjure Barrage	|		|		|		|		|		|		|
-|	Conjure Celestial	|		|		|		|		|		|		|
-|	Conjure Elemental	|		|		|		|		|		|		|
-|	Conjure Fey	|		|		|		|		|		|		|
-|	Conjure Minor Elementals	|		|		|		|		|		|		|
+|	Conjure Celestial	|		|		|	☑	|		|		|		|
+|	Conjure Elemental	|		|		|	☑	|		|		|		|
+|	Conjure Fey	|		|		|	☑	|		|		|		|
+|	Conjure Minor Elementals	|		|		|	☑	|		|		|		|
 |	Conjure Volley	|		|		|		|		|		|		|
-|	Conjure Woodland Beings	|		|		|		|		|		|		|
+|	Conjure Woodland Beings	|		|		|	☑	|		|		|		|
 |	Contact Other Plane	|		|		|		|		|		|		|
 |	Contagion	|		|	☑	|		|	☑	|		|	☑	|
 |	Contingency	|		|		|		|		|		|		|
@@ -133,10 +133,10 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Crown of Stars	|		|		|		|	☑	|		|		|
 |	Crusader's Mantle	|		|		|	☑	|	☑	|		|		|
 |	Cure Wounds	|		|		|		|		|		|		|
-|	Dancing Lights	|		|		|		|		|		|		|
+|	Dancing Lights	|		|		|		|	☑	|		|		|
 |	Danse Macabre	|		|		|	☑	|		|		|		|
 |	Dark Star	|		|		|		|		|		|		|
-|	Darkness	|	☑	|	☑	|	☑	|		|		|		|
+|	Darkness	|		|	☑	|	☑	|		|		|		|
 |	Darkvision	|		|	☑	|		|	☑	|		|	☑	|
 |	Dawn	|		|		|	☑	|		|		|		|
 |	Daylight	|		|		|		|		|		|		|
@@ -196,7 +196,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Feather Fall	|		|		|		|		|		|		|
 |	Feeblemind	|		|	☑	|		|	☑	|		|	☑	|
 |	Feign Death	|		|		|		|		|		|		|
-|	Find Familiar	|		|		|		|		|		|		|
+|	Find Familiar	|		|		|	☑	|		|		|		|
 |	Find Greater Steed	|		|		|		|		|		|		|
 |	Find Steed	|		|	☑	|		|		|		|		|
 |	Find the Path	|		|		|		|		|		|	☑	|
@@ -237,7 +237,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Grasping Vine	|		|		|		|		|		|		|
 |	Gravity Fissure	|		|		|		|		|		|		|
 |	Gravity Sinkhole	|		|		|		|		|		|		|
-|	Grease	|		|	☑	|		|	☑	|		|		|
+|	Grease	|		|	☑	|	☑	|	☑	|		|		|
 |	Greater Invisibility	|	☑	|	☑	|		|	☑	|		|	☑	|
 |	Greater Restoration	|		|		|		|		|		|		|
 |	Green-Flame Blade	|		|		|		|	☑	|		|		|
@@ -378,7 +378,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Power Word Stun	|	☑	|		|		|		|		|		|
 |	Prayer of Healing	|		|		|		|		|		|		|
 |	Prestidigitation	|		|		|		|		|		|		|
-|	Primal Savagery	|		|		|		|		|		|		|
+|	Primal Savagery	|		|		|		|	☑	|		|		|
 |	Primordial Ward	|		|		|		|		|		|		|
 |	Prismatic Spray	|	☑	|		|		|		|		|		|
 |	Prismatic Wall	|		|		|		|		|		|		|
@@ -401,7 +401,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Ray of Frost	|		|	☑	|		|	☑	|		|	☑	|
 |	Ray of Sickness	|		|		|		|		|		|		|
 |	Reality Break	|		|		|		|	☑	|		|		|
-|	Regenerate	|		|	☑	|		|	☑	|		|	☑	|
+|	Regenerate	|	☑	|	☑	|		|	☑	|		|	☑	|
 |	Reincarnate	|		|		|		|	☑	|		|		|
 |	Remove Curse	|		|		|		|		|		|		|
 |	Resiliant Sphere	|		|		|		|	☑	|		|	☑	|
@@ -428,7 +428,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Shapechange	|		|		|		|		|		|		|
 |	Shatter	|		|		|		|		|		|		|
 |	Shield	|	☑	|	☑	|		|	☑	|		|	☑	|
-|	Shield of Faith	|		|	☑	|		|	☑	|		|	☑	|
+|	Shield of Faith	|		|	☑	|	☑	|	☑	|		|	☑	|
 |	Shillelagh	|	☑	|	☑	|		|	☑	|		|		|
 |	Shocking Grasp	|		|		|	☑	|		|		|		|
 |	Sickening Radiance	|		|		|	☑	|		|		|		|
