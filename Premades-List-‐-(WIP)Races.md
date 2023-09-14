@@ -6,6 +6,9 @@
 | Race                          | MidiQOL | Midi SRD | CPR | DDBI | w15ps | DfredsCE |
 | ----------------------------- | ------- | -------- | --- | ---- | ----- | -------- |
 |                               |         |          |     |      |       |          |
+| Generics                      |         |          |     |      |       |          |
+| \-Darkvision                  | ☑       |          |     | ☑    |       | ☑        |
+| \-Darkvision(120)             |         |          |     | ☑    |       |          |
 | Aarakocra                     |         |          |     |      |       |          |
 | \-Flight                      |         |          |     | ☑    |       |          |
 | \-Talons                      |         |          |     | ☑    |       |          |
@@ -142,4 +145,23 @@
 | \-Blessing of the Raven Queen |         |          |     |      |       |          |
 | Fairy                         |         |          |     |      |       |          |
 | \-Fairy Magic                 |         |          |     | ☑    |       |          |
-| \-Flight                      |         |          |     | ☑    |       |
+| \-Flight                      |         |          |     | ☑    |       |          |
+| Firbolg                       |         |          |     |      |       |          |
+| Firbolg Magic                 |         |          |     | ☑    |       |          |
+| Hidden Step                   |         |          |     |      |       |          |
+| Powerful Build                |         |          |     | ☑    |       |          |
+| Fire Genasi                   |         |          |     |      |       |          |
+| Fire Resistance               |         |          |     | ☑    |       |          |
+| Reach to the Blaze            |         |          |     | ☑    |       |          |
+| Giff                          |         |          |     |      |       |          |
+| Astral Spark                  |         |          | ☑   |      |       |          |
+| Firearm Mastery               |         |          |     |      |       |          |
+| Hippo Build                   |         |          |     |      |       |          |
+| Githyanki                     |         |          |     |      |       |          |
+| Astral Knowledge              |         |          |     | ☑    |       |          |
+| Githyanki Psionics            |         |          |     | ☑    |       |          |
+| Psychic Resilience            |         |          |     | ☑    |       |          |
+| Githzerai                     |         |          |     |      |       |          |
+| Githzerai Psionics            |         |          |     | ☑    |       |          |
+| Mental Discipline             |         |          |     |      |       |          |
+| Psychic Resilience            |         |          |     | ☑    |       |
