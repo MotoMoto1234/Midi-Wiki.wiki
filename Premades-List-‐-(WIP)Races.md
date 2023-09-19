@@ -147,21 +147,47 @@
 | \-Fairy Magic                 |         |          |     | ☑    |       |          |
 | \-Flight                      |         |          |     | ☑    |       |          |
 | Firbolg                       |         |          |     |      |       |          |
-| Firbolg Magic                 |         |          |     | ☑    |       |          |
-| Hidden Step                   |         |          |     |      |       |          |
-| Powerful Build                |         |          |     | ☑    |       |          |
+| \-Firbolg Magic               |         |          |     | ☑    |       |          |
+| \-Hidden Step                 |         |          |     |      |       |          |
+| \-Powerful Build              |         |          |     | ☑    |       |          |
 | Fire Genasi                   |         |          |     |      |       |          |
-| Fire Resistance               |         |          |     | ☑    |       |          |
-| Reach to the Blaze            |         |          |     | ☑    |       |          |
+| \-Fire Resistance             |         |          |     | ☑    |       |          |
+| \-Reach to the Blaze          |         |          |     | ☑    |       |          |
 | Giff                          |         |          |     |      |       |          |
-| Astral Spark                  |         |          | ☑   |      |       |          |
-| Firearm Mastery               |         |          |     |      |       |          |
-| Hippo Build                   |         |          |     |      |       |          |
+| \-Astral Spark                |         |          | ☑   |      |       |          |
+| \-Firearm Mastery             |         |          |     |      |       |          |
+| \-Hippo Build                 |         |          |     | ☑    |       |          |
 | Githyanki                     |         |          |     |      |       |          |
-| Astral Knowledge              |         |          |     | ☑    |       |          |
-| Githyanki Psionics            |         |          |     | ☑    |       |          |
-| Psychic Resilience            |         |          |     | ☑    |       |          |
+| \-Astral Knowledge            |         |          |     | ☑    |       |          |
+| \-Githyanki Psionics          |         |          |     | ☑    |       |          |
+| \-Psychic Resilience          |         |          |     | ☑    |       |          |
 | Githzerai                     |         |          |     |      |       |          |
-| Githzerai Psionics            |         |          |     | ☑    |       |          |
-| Mental Discipline             |         |          |     |      |       |          |
-| Psychic Resilience            |         |          |     | ☑    |       |
+| \-Githzerai Psionics          |         |          |     | ☑    |       |          |
+| \-Mental Discipline           |         |          |     |      |       |          |
+| \-Psychic Resilience          |         |          |     | ☑    |       |          |
+| Gnome                         |         |          |     |      |       |          |
+| Gnome, Rock                   |         |          |     |      |       |          |
+| \-Gnome Cunning               |         |          | ☑   |      |       |          |
+| \-Artificer's Lore            |         |          |     |      |       |          |
+| \-Tinker                      |         |          |     | ☑    |       |          |
+| Gnome, Mark of Scribing       |         |          |     |      |       |          |
+| \-Gnome Cunning               |         |          | ☑   |      |       |          |
+| \-Gifted Scribe               |         |          |     |      |       |          |
+| \-Scribe's Insight            |         |          |     | ☑    |       |          |
+| \-Spells of the Mark          |         |          |     |      |       |          |
+| Gnome, Forest                 |         |          |     |      |       |          |
+| \-Gnome Cunning               |         |          | ☑   |      |       |          |
+| \-Natural Illusionist         |         |          |     | ☑    |       |          |
+| \-Speak with Small Beasts     |         |          |     |      |       |          |
+| Goblin                        |         |          |     |      |       |          |
+| \-Fey Ancestry                |         |          | ☑   |      |       |          |
+| \-Fury of the Small           |         |          |     |      |       |          |
+| \-Nimble Escape               |         |          |     | ☑    |       |          |
+| Goliath                       |         |          |     |      |       |          |
+| \-Little Giant                |         |          |     | ☑    |       |          |
+| \-Mountain Born               |         |          |     | ☑    |       |          |
+| \-Stone's Endurance           |         |          |     | ☑    |       |          |
+| Hadozee                       |         |          |     |      |       |          |
+| \-Dexterous Feet              |         |          |     | ☑    |       |          |
+| \-Glide                       |         |          |     | ☑    |       |          |
+| \-Hadozee Dodge               |         |          |     |      |       |
