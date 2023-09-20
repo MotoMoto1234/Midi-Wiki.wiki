@@ -48,3 +48,8 @@ actor, the actor that used the item that triggered the macro to be called.
 token, the token (if any) that used the item that triggered the macro to be called.
 For Actor onUse macros args[0].options.actor and args[0].options.token refer to the actor/token that was targeted by the item roll that triggered the macro being called (similarly scope.options and options are also supported).
 ```
+
+Delete all active combats in a world:
+```js
+Combat.deleteDocuments([],{deleteAll:true})
+```
