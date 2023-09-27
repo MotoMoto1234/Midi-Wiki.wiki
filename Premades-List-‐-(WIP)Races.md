@@ -190,4 +190,52 @@
 | Hadozee                       |         |          |     |      |       |          |
 | \-Dexterous Feet              |         |          |     | ☑    |       |          |
 | \-Glide                       |         |          |     | ☑    |       |          |
-| \-Hadozee Dodge               |         |          |     |      |       |
+| \-Hadozee Dodge               |         |          |     |      |       |          |
+| Half-Elf                      |         |          |     |      |       |          |
+| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
+| \-Skill Versatility           |         |          |     | ☑    |       |          |
+| \-Languages                   |         |          |     | ☑    |       |          |
+| Half-Elf, Mark of Detection   |         |          |     |      |       |          |
+| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
+| \-Languages                   |         |          |     | ☑    |       |          |
+| \-Deductive Intuition         |         |          | ☑   |      |       |          |
+| \-Magical Detection           |         |          |     | ☑    |       |          |
+| Half-Elf, Mark of Storm       |         |          |     |      |       |          |
+| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
+| \-Languages                   |         |          |     | ☑    |       |          |
+| \-Windwright’s Intuition      |         |          |     |      |       |          |
+| \-Storm’s Boon                |         |          |     | ☑    |       |          |
+| \-Headwinds                   |         |          |     | ☑    |       |          |
+| Half-Elf, Aquatic             |         |          |     |      |       |          |
+| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
+| \-Languages                   |         |          |     | ☑    |       |          |
+| \-Aquatic Heritage            |         |          |     | ☑    |       |          |
+| Half-Elf, Drow                |         |          |     |      |       |          |
+| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
+| \-Languages                   |         |          |     | ☑    |       |          |
+| \-Drow Magic                  |         |          |     | ☑    |       |          |
+| Half-Elf, High                |         |          |     |      |       |          |
+| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
+| \-Languages                   |         |          |     | ☑    |       |          |
+| \-High Elf Descent            |         |          |     | ☑    |       |          |
+| Half-Elf, Wood                |         |          |     |      |       |          |
+| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
+| \-Languages                   |         |          |     | ☑    |       |          |
+| \-Wood Elf Descent            |         |          |     | ☑    |       |          |
+| Half-Orc                      |         |          |     |      |       |          |
+| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
+| \-Menacing                    |         |          |     | ☑    |       |          |
+| \-Relentless Endurance        |         |          | ☑   |      |       |          |
+| \-Savage Attacks              |         |          | ☑   |      |       |          |
+| Half-Orc, Mark of Finding     |         |          |     |      |       |          |
+| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
+| \-Languages                   |         |          |     | ☑    |       |          |
+| \-Hunter’s Intuition          |         |          |     |      |       |          |
+| \-Finder’s Magic              |         |          |     | ☑    |       |
