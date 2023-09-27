@@ -23,7 +23,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	93	|	134	|	2	|	76	|
+|	SPELLS	|	22	|	79	|	95	|	134	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -197,8 +197,8 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Feeblemind	|		|	☑	|		|	☑	|		|	☑	|
 |	Feign Death	|		|		|		|		|		|		|
 |	Find Familiar	|		|		|	☑	|		|		|		|
-|	Find Greater Steed	|		|		|		|		|		|		|
-|	Find Steed	|		|	☑	|		|		|		|		|
+|	Find Greater Steed	|		|		|	☑	|		|		|		|
+|	Find Steed	|		|	☑	|	☑	|		|		|		|
 |	Find the Path	|		|		|		|		|		|	☑	|
 |	Find Traps	|		|		|		|		|		|		|
 |	Finger of Death	|		|		|		|		|		|		|
