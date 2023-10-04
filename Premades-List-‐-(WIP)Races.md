@@ -2,6 +2,9 @@
 
 *Original versions of reprinted races are being excluded until I'm caught up on everything.  
 
+Already built into system= `---`
+Not possible to automate= `xxx`
+
 
 | Race                          | MidiQOL | Midi SRD | CPR  | DDBI | w15ps | DfredsCE |
 | ----------------------------- | ------- | -------- | ---- | ---- | ----- | -------- |
