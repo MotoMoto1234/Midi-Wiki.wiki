@@ -23,7 +23,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	95	|	134	|	2	|	76	|
+|	SPELLS	|	22	|	79	|	98	|	135	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -242,7 +242,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Greater Restoration	|		|		|		|		|		|		|
 |	Green-Flame Blade	|		|		|		|	☑	|		|		|
 |	Guardian of Faith	|		|		|	☑	|		|		|		|
-|	Guardian of Nature	|		|		|		|		|		|		|
+|	Guardian of Nature	|		|		|	☑	|		|		|		|
 |	Guards and Wards	|		|		|		|		|		|		|
 |	Guidance	|		|		|		|	☑	|		|	☑	|
 |	Guiding Bolt	|		|	☑	|	☑	|	☑	|		|	☑	|
@@ -282,7 +282,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Infernal Calling	|		|		|		|		|		|		|
 |	Infestation	|		|		|		|		|		|		|
 |	Inflict Wounds	|		|		|		|		|		|		|
-|	Insect Plague	|		|		|		|	☑	|		|		|
+|	Insect Plague	|		|		|	☑	|	☑	|		|		|
 |	Instant Summons	|		|		|		|		|		|		|
 |	Intellect Fortress	|		|		|		|		|		|		|
 |	Investiture of Flame	|		|		|		|		|		|		|
@@ -448,7 +448,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Speak with Dead	|		|		|		|		|		|	☑	|
 |	Speak with Plants	|		|		|		|		|		|	☑	|
 |	Spider Climb	|		|	☑	|		|	☑	|		|	☑	|
-|	Spike Growth	|		|		|	☑	|		|		|		|
+|	Spike Growth	|		|		|	☑	|	☑	|		|		|
 |	Spirit Guardians	|	☑	|		|	☑	|		|		|	☑	|
 |	Spiritual Weapon	|	☑	|	☑	|	☑	|	☑	|		|	☑	|
 |	Sprit Shroud	|		|		|		|		|		|		|
@@ -481,7 +481,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	T's Caustinc Brew	|		|		|		|	☑	|		|		|
 |	T's Hideous Laughter	|		|		|		|	☑	|		|		|
 |	T's Mind Whip	|		|		|		|		|		|		|
-|	T's Otherworldy Guise	|		|		|		|		|		|		|
+|	T's Otherworldy Guise	|		|		|	☑	|		|		|		|
 |	Telekinesis	|		|		|		|		|		|	☑	|
 |	Telepathic Bond	|		|		|		|		|		|		|
 |	Telepathy	|		|		|		|		|		|		|
