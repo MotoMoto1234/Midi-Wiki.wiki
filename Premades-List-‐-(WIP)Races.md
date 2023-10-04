@@ -3,239 +3,282 @@
 *Original versions of reprinted races are being excluded until I'm caught up on everything.  
 
 
-| Race                          | MidiQOL | Midi SRD | CPR | DDBI | w15ps | DfredsCE |
-| ----------------------------- | ------- | -------- | --- | ---- | ----- | -------- |
-|                               |         |          |     |      |       |          |
-| Generics                      |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       | ☑        |
-| \-Darkvision(120)             |         |          |     | ☑    |       |          |
-| Aarakocra                     |         |          |     |      |       |          |
-| \-Flight                      |         |          |     | ☑    |       |          |
-| \-Talons                      |         |          |     | ☑    |       |          |
-| \-Wind Caller                 |         |          |     |      |       |          |
-| Aasimar                       |         |          |     |      |       |          |
-| \-Celestial Resistance        |         |          |     | ☑    |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       | ☑        |
-| \-Healing Hands               |         |          |     | ☑    |       |          |
-| \-Light Bearer                |         |          |     | ☑    |       |          |
-| \-Necrotic Shroud             |         |          | ☑   |      |       |          |
-| \-Radiant Consumption         |         |          | ☑   |      |       |          |
-| \-Radiant Soul                |         |          | ☑   |      |       |          |
-| Air Genasi                    |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       | ☑        |
-| \-Unending Breath             |         |          |     |      |       |          |
-| \-Lightning Resistance        |         |          |     | ☑    |       |          |
-| \-Mingle with the Wind        |         |          |     | ☑    |       |          |
-| Astral Elf                    |         |          |     |      |       |          |
-| \-Astral Fire                 |         |          |     | ☑    |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       | ☑        |
-| \-Fey Ancestry(New)           |         |          | ☑   |      |       |          |
-| \-Keen Senses                 |         |          |     | ☑    |       |          |
-| \-Starlight Step              |         |          | ☑   |      |       |          |
-| \-Astral Trance               |         |          | ☑   | ☑    |       |          |
-| Autognome                     |         |          |     |      |       |          |
-| \-Armored Casing              |         |          |     | ☑    |       |          |
-| \-Built for Success           |         |          |     |      |       |          |
-| \-Healing Machine             |         |          |     |      |       |          |
-| \-Mechanical Nature           |         |          |     | ☑    |       |          |
-| \-Sentry's Rest               |         |          |     |      |       |          |
-| \-Specialized Design          |         |          |     | ☑    |       |          |
-| Bugbear(MotM)                 |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Fey Ancestry                |         |          | ☑   |      |       |          |
-| \-Long-Limbed                 |         |          |     |      |       |          |
-| \-Powerful Build              |         |          |     | ☑    |       |          |
-| \-Sneaky                      |         |          |     | ☑    |       |          |
-| \-Surprise Attack             |         |          |     |      |       |          |
-| Centaur(MotM)                 |         |          |     |      |       |          |
-| \-Charge                      |         |          |     | ☑    |       |          |
-| \-Equine Build                |         |          |     | ☑    |       |          |
-| \-Hooves                      |         |          |     | ☑    |       |          |
-| \-Natural Affinity            |         |          |     | ☑    |       |          |
-| Changeling(MotM)              |         |          |     |      |       |          |
-| \-Changeling Instincts        |         |          |     | ☑    |       |          |
-| \-Shapechanger                |         |          |     |      |       |          |
-| Custom Lineage                |         |          |     |      |       |          |
-| \-Variable Trait              | ☑       |          |     | ☑    |       |          |
-| Deep Gnome                    |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Gift of the Svirfneblin     |         |          |     | ☑    |       |          |
-| \-Gnomish Magic Resistance    |         |          |     |      |       |          |
-| \-Svirfneblin Camouflage      |         |          |     |      |       |          |
-| Dragonborn                    |         |          |     |      |       |          |
-| \-Draconic Ancestry           |         |          |     | ☑    |       |          |
-| \-Breath Weapon               |         |          |     | ☑    |       |          |
-| \-Damage Resistance           |         |          |     | ☑    |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Forceful Presence           |         |          |     |      |       |          |
-| \-Vengeful Assault            |         |          |     | ☑    |       |          |
-| \-Chromatic Warding           |         |          |     |      |       |          |
-| \-Gem Flight                  |         |          |     |      |       |          |
-| \-Metallic Breath Weapon      |         |          |     |      |       |          |
-| Duergar                       |         |          |     |      |       |          |
-| \-Darkvision(120)             |         |          |     | ☑    |       |          |
-| \-Duergar Magic               |         |          |     | ☑    |       |          |
-| \-Dwarven Resilience          |         |          | ☑   |      |       |          |
-| \-Psionic Fortitude           |         |          |     |      |       |          |
-| Dwarf, Hill                   |         |          |     |      |       |          |
-| \-Darkvision(60)              | ☑       |          |     | ☑    |       |          |
-| \-Dwarven Resilience          |         |          | ☑   |      |       |          |
-| \-Dwarven Combat Training     |         |          |     | ☑    |       |          |
-| \-Tool Proficiency            |         |          |     | ☑    |       |          |
-| \-Stonecunning                |         |          |     |      |       |          |
-| \-Dwarven Toughness           |         |          |     | ☑    |       |          |
-| Dwarf, Mountain               |         |          |     |      |       |          |
-| \-Darkvision(60)              | ☑       |          |     | ☑    |       |          |
-| \-Dwarven Resilience          |         |          | ☑   |      |       |          |
-| \-Dwarven Combat Training     |         |          |     | ☑    |       |          |
-| \-Tool Proficiency            |         |          |     | ☑    |       |          |
-| \-Stonecunning                |         |          |     |      |       |          |
-| \-Dwarven Armor Training      |         |          |     | ☑    |       |          |
-| Dwarf, Mark of Warding        |         |          |     |      |       |          |
-| \-Darkvision(60)              | ☑       |          |     | ☑    |       |          |
-| \-Dwarven Resilience          |         |          | ☑   |      |       |          |
-| \-Dwarven Combat Training     |         |          |     | ☑    |       |          |
-| \-Tool Proficiency            |         |          |     | ☑    |       |          |
-| \-Stonecunning                |         |          |     |      |       |          |
-| \-Warder's Intuition          |         |          |     |      |       |          |
-| \-Wards and Seals             |         |          |     | ☑    |       |          |
-| \-Spells of the Mark          |         |          |     |      |       |          |
-| Earth Genasi                  |         |          |     |      |       |          |
-| \-Darkvision(60)              | ☑       |          |     | ☑    |       |          |
-| \-Earth Walk                  |         |          |     |      |       |          |
-| \-Merge with Stone            |         |          |     | ☑    |       |          |
-| Eladrin                       |         |          |     |      |       |          |
-| \-Darkvision(60)              | ☑       |          |     | ☑    |       |          |
-| \-Eladrin Season              |         |          | ☑   | ☑    |       |          |
-| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
-| \-Fey Step                    |         |          | ☑   |      |       |          |
-| \-Keen Senses                 |         |          |     | ☑    |       |          |
-| \-Trance(Eladrin)             |         |          | ☑   | ☑    |       |          |
-| Elf, Generic                  |         |          |     |      |       |          |
-| \-Darkvision(60)              | ☑       |          |     | ☑    |       |          |
-| \-Keen Senses                 |         |          |     | ☑    |       |          |
-| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
-| \-Trance                      |         |          |     | ☑    |       |          |
-| \-Elf Weapon Training         |         |          |     | ☑    |       |          |
-| Elf, High                     |         |          |     |      |       |          |
-| \-Cantrip                     |         |          |     | ☑    |       |          |
-| \-Extra Language              |         |          |     | ☑    |       |          |
-| Elf, Wood                     |         |          |     |      |       |          |
-| \-Fleet of Foot               |         |          |     | ☑    |       |          |
-| \-Mask of the Wild            |         |          |     |      |       |          |
-| Elf, Pallid                   |         |          |     |      |       |          |
-| \-Incisive Sense              |         |          | ☑   | ☑    |       |          |
-| \-Blessing of the Moon Weaver |         |          |     | ☑    |       |          |
-| Elf, Mark of Shadow           |         |          |     |      |       |          |
-| \-Cunning Intuition           |         |          | ☑   |      |       |          |
-| \-Shape Shadows               |         |          |     | ☑    |       |          |
-| \-Spells of the Mark          |         |          |     | ☑    |       |          |
-| Elf, Dark(Drow)               |         |          |     |      |       |          |
-| \-Superior Darkvision         |         |          |     | ☑    |       |          |
-| \-Sunlight Sensitivity        |         |          |     |      |       |          |
-| \-Drow Magic                  |         |          |     | ☑    |       |          |
-| \-Drow Weapon Training        |         |          |     | ☑    |       |          |
-| Elf, Sea                      |         |          |     |      |       |          |
-| \-Sea Elf Training            |         |          |     | ☑    |       |          |
-| \-Child of the Sea            |         |          |     | ☑    |       |          |
-| \-Friend of the Sea           |         |          |     |      |       |          |
-| \-Languages: Aquan            |         |          |     | ☑    |       |          |
-| Elf, Shadar-kai               |         |          |     |      |       |          |
-| \-Necrotic Resistance         |         |          |     | ☑    |       |          |
-| \-Blessing of the Raven Queen |         |          |     |      |       |          |
-| Fairy                         |         |          |     |      |       |          |
-| \-Fairy Magic                 |         |          |     | ☑    |       |          |
-| \-Flight                      |         |          |     | ☑    |       |          |
-| Firbolg                       |         |          |     |      |       |          |
-| \-Firbolg Magic               |         |          |     | ☑    |       |          |
-| \-Hidden Step                 |         |          |     |      |       |          |
-| \-Powerful Build              |         |          |     | ☑    |       |          |
-| Fire Genasi                   |         |          |     |      |       |          |
-| \-Fire Resistance             |         |          |     | ☑    |       |          |
-| \-Reach to the Blaze          |         |          |     | ☑    |       |          |
-| Giff                          |         |          |     |      |       |          |
-| \-Astral Spark                |         |          | ☑   |      |       |          |
-| \-Firearm Mastery             |         |          |     |      |       |          |
-| \-Hippo Build                 |         |          |     | ☑    |       |          |
-| Githyanki                     |         |          |     |      |       |          |
-| \-Astral Knowledge            |         |          |     | ☑    |       |          |
-| \-Githyanki Psionics          |         |          |     | ☑    |       |          |
-| \-Psychic Resilience          |         |          |     | ☑    |       |          |
-| Githzerai                     |         |          |     |      |       |          |
-| \-Githzerai Psionics          |         |          |     | ☑    |       |          |
-| \-Mental Discipline           |         |          |     |      |       |          |
-| \-Psychic Resilience          |         |          |     | ☑    |       |          |
-| Gnome                         |         |          |     |      |       |          |
-| Gnome, Rock                   |         |          |     |      |       |          |
-| \-Gnome Cunning               |         |          | ☑   |      |       |          |
-| \-Artificer's Lore            |         |          |     |      |       |          |
-| \-Tinker                      |         |          |     | ☑    |       |          |
-| Gnome, Mark of Scribing       |         |          |     |      |       |          |
-| \-Gnome Cunning               |         |          | ☑   |      |       |          |
-| \-Gifted Scribe               |         |          |     |      |       |          |
-| \-Scribe's Insight            |         |          |     | ☑    |       |          |
-| \-Spells of the Mark          |         |          |     |      |       |          |
-| Gnome, Forest                 |         |          |     |      |       |          |
-| \-Gnome Cunning               |         |          | ☑   |      |       |          |
-| \-Natural Illusionist         |         |          |     | ☑    |       |          |
-| \-Speak with Small Beasts     |         |          |     |      |       |          |
-| Goblin                        |         |          |     |      |       |          |
-| \-Fey Ancestry                |         |          | ☑   |      |       |          |
-| \-Fury of the Small           |         |          |     |      |       |          |
-| \-Nimble Escape               |         |          |     | ☑    |       |          |
-| Goliath                       |         |          |     |      |       |          |
-| \-Little Giant                |         |          |     | ☑    |       |          |
-| \-Mountain Born               |         |          |     | ☑    |       |          |
-| \-Stone's Endurance           |         |          |     | ☑    |       |          |
-| Hadozee                       |         |          |     |      |       |          |
-| \-Dexterous Feet              |         |          |     | ☑    |       |          |
-| \-Glide                       |         |          |     | ☑    |       |          |
-| \-Hadozee Dodge               |         |          |     |      |       |          |
-| Half-Elf                      |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
-| \-Skill Versatility           |         |          |     | ☑    |       |          |
-| \-Languages                   |         |          |     | ☑    |       |          |
-| Half-Elf, Mark of Detection   |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
-| \-Languages                   |         |          |     | ☑    |       |          |
-| \-Deductive Intuition         |         |          | ☑   |      |       |          |
-| \-Magical Detection           |         |          |     | ☑    |       |          |
-| Half-Elf, Mark of Storm       |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
-| \-Languages                   |         |          |     | ☑    |       |          |
-| \-Windwright’s Intuition      |         |          |     |      |       |          |
-| \-Storm’s Boon                |         |          |     | ☑    |       |          |
-| \-Headwinds                   |         |          |     | ☑    |       |          |
-| Half-Elf, Aquatic             |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
-| \-Languages                   |         |          |     | ☑    |       |          |
-| \-Aquatic Heritage            |         |          |     | ☑    |       |          |
-| Half-Elf, Drow                |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
-| \-Languages                   |         |          |     | ☑    |       |          |
-| \-Drow Magic                  |         |          |     | ☑    |       |          |
-| Half-Elf, High                |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
-| \-Languages                   |         |          |     | ☑    |       |          |
-| \-High Elf Descent            |         |          |     | ☑    |       |          |
-| Half-Elf, Wood                |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Fey Ancestry                | ☑       |          | ☑   |      |       |          |
-| \-Languages                   |         |          |     | ☑    |       |          |
-| \-Wood Elf Descent            |         |          |     | ☑    |       |          |
-| Half-Orc                      |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Menacing                    |         |          |     | ☑    |       |          |
-| \-Relentless Endurance        |         |          | ☑   |      |       |          |
-| \-Savage Attacks              |         |          | ☑   |      |       |          |
-| Half-Orc, Mark of Finding     |         |          |     |      |       |          |
-| \-Darkvision                  | ☑       |          |     | ☑    |       |          |
-| \-Languages                   |         |          |     | ☑    |       |          |
-| \-Hunter’s Intuition          |         |          |     |      |       |          |
-| \-Finder’s Magic              |         |          |     | ☑    |       |
+| Race                          | MidiQOL | Midi SRD | CPR  | DDBI | w15ps | DfredsCE |
+| ----------------------------- | ------- | -------- | ---- | ---- | ----- | -------- |
+|                               |         |          |      |      |       |          |
+| Generics                      |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       | ☑        |
+| \-Darkvision(120)             |         |          |      | ☑    |       |          |
+| Aarakocra                     |         |          |      |      |       |          |
+| \-Flight                      |         |          |      | ☑    |       |          |
+| \-Talons                      |         |          |      | ☑    |       |          |
+| \-Wind Caller                 |         |          |      |      |       |          |
+| Aasimar                       |         |          |      |      |       |          |
+| \-Celestial Resistance        |         |          |      | ☑    |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       | ☑        |
+| \-Healing Hands               |         |          |      | ☑    |       |          |
+| \-Light Bearer                |         |          |      | ☑    |       |          |
+| \-Necrotic Shroud             |         |          | ☑    |      |       |          |
+| \-Radiant Consumption         |         |          | ☑    |      |       |          |
+| \-Radiant Soul                |         |          | ☑    |      |       |          |
+| Air Genasi                    |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       | ☑        |
+| \-Unending Breath             |         |          |      |      |       |          |
+| \-Lightning Resistance        |         |          |      | ☑    |       |          |
+| \-Mingle with the Wind        |         |          |      | ☑    |       |          |
+| Astral Elf                    |         |          |      |      |       |          |
+| \-Astral Fire                 |         |          |      | ☑    |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       | ☑        |
+| \-Fey Ancestry(New)           |         |          | ☑    |      |       |          |
+| \-Keen Senses                 |         |          |      | ☑    |       |          |
+| \-Starlight Step              |         |          | ☑    |      |       |          |
+| \-Astral Trance               |         |          | ☑    | ☑    |       |          |
+| Autognome                     |         |          |      |      |       |          |
+| \-Armored Casing              |         |          |      | ☑    |       |          |
+| \-Built for Success           |         |          |      |      |       |          |
+| \-Healing Machine             |         |          |      |      |       |          |
+| \-Mechanical Nature           |         |          |      | ☑    |       |          |
+| \-Sentry's Rest               |         |          |      |      |       |          |
+| \-Specialized Design          |         |          |      | ☑    |       |          |
+| Bugbear(MotM)                 |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Fey Ancestry                |         |          | ☑    |      |       |          |
+| \-Long-Limbed                 |         |          |      |      |       |          |
+| \-Powerful Build              |         |          |      | ☑    |       |          |
+| \-Sneaky                      |         |          |      | ☑    |       |          |
+| \-Surprise Attack             |         |          |      |      |       |          |
+| Centaur(MotM)                 |         |          |      |      |       |          |
+| \-Charge                      |         |          |      | ☑    |       |          |
+| \-Equine Build                |         |          |      | ☑    |       |          |
+| \-Hooves                      |         |          |      | ☑    |       |          |
+| \-Natural Affinity            |         |          |      | ☑    |       |          |
+| Changeling(MotM)              |         |          |      |      |       |          |
+| \-Changeling Instincts        |         |          |      | ☑    |       |          |
+| \-Shapechanger                |         |          |      |      |       |          |
+| Custom Lineage                |         |          |      |      |       |          |
+| \-Variable Trait              | ☑       |          |      | ☑    |       |          |
+| Deep Gnome                    |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Gift of the Svirfneblin     |         |          |      | ☑    |       |          |
+| \-Gnomish Magic Resistance    |         |          |      |      |       |          |
+| \-Svirfneblin Camouflage      |         |          |      |      |       |          |
+| Dragonborn                    |         |          |      |      |       |          |
+| \-Draconic Ancestry           |         |          |      | ☑    |       |          |
+| \-Breath Weapon               |         |          |      | ☑    |       |          |
+| \-Damage Resistance           |         |          |      | ☑    |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Forceful Presence           |         |          |      |      |       |          |
+| \-Vengeful Assault            |         |          |      | ☑    |       |          |
+| \-Chromatic Warding           |         |          |      |      |       |          |
+| \-Gem Flight                  |         |          |      |      |       |          |
+| \-Metallic Breath Weapon      |         |          |      |      |       |          |
+| Duergar                       |         |          |      |      |       |          |
+| \-Darkvision(120)             |         |          |      | ☑    |       |          |
+| \-Duergar Magic               |         |          |      | ☑    |       |          |
+| \-Dwarven Resilience          |         |          | ☑    |      |       |          |
+| \-Psionic Fortitude           |         |          |      |      |       |          |
+| Dwarf, Hill                   |         |          |      |      |       |          |
+| \-Darkvision(60)              | ☑       |          |      | ☑    |       |          |
+| \-Dwarven Resilience          |         |          | ☑    |      |       |          |
+| \-Dwarven Combat Training     |         |          |      | ☑    |       |          |
+| \-Tool Proficiency            |         |          |      | ☑    |       |          |
+| \-Stonecunning                |         |          |      |      |       |          |
+| \-Dwarven Toughness           |         |          |      | ☑    |       |          |
+| Dwarf, Mountain               |         |          |      |      |       |          |
+| \-Darkvision(60)              | ☑       |          |      | ☑    |       |          |
+| \-Dwarven Resilience          |         |          | ☑    |      |       |          |
+| \-Dwarven Combat Training     |         |          |      | ☑    |       |          |
+| \-Tool Proficiency            |         |          |      | ☑    |       |          |
+| \-Stonecunning                |         |          |      |      |       |          |
+| \-Dwarven Armor Training      |         |          |      | ☑    |       |          |
+| Dwarf, Mark of Warding        |         |          |      |      |       |          |
+| \-Darkvision(60)              | ☑       |          |      | ☑    |       |          |
+| \-Dwarven Resilience          |         |          | ☑    |      |       |          |
+| \-Dwarven Combat Training     |         |          |      | ☑    |       |          |
+| \-Tool Proficiency            |         |          |      | ☑    |       |          |
+| \-Stonecunning                |         |          |      |      |       |          |
+| \-Warder's Intuition          |         |          |      |      |       |          |
+| \-Wards and Seals             |         |          |      | ☑    |       |          |
+| \-Spells of the Mark          |         |          |      |      |       |          |
+| Earth Genasi                  |         |          |      |      |       |          |
+| \-Darkvision(60)              | ☑       |          |      | ☑    |       |          |
+| \-Earth Walk                  |         |          |      |      |       |          |
+| \-Merge with Stone            |         |          |      | ☑    |       |          |
+| Eladrin                       |         |          |      |      |       |          |
+| \-Darkvision(60)              | ☑       |          |      | ☑    |       |          |
+| \-Eladrin Season              |         |          | ☑    | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑    |      |       |          |
+| \-Fey Step                    |         |          | ☑    |      |       |          |
+| \-Keen Senses                 |         |          |      | ☑    |       |          |
+| \-Trance(Eladrin)             |         |          | ☑    | ☑    |       |          |
+| Elf, Generic                  |         |          |      |      |       |          |
+| \-Darkvision(60)              | ☑       |          |      | ☑    |       |          |
+| \-Keen Senses                 |         |          |      | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑    |      |       |          |
+| \-Trance                      |         |          |      | ☑    |       |          |
+| \-Elf Weapon Training         |         |          |      | ☑    |       |          |
+| Elf, High                     |         |          |      |      |       |          |
+| \-Cantrip                     |         |          |      | ☑    |       |          |
+| \-Extra Language              |         |          |      | ☑    |       |          |
+| Elf, Wood                     |         |          |      |      |       |          |
+| \-Fleet of Foot               |         |          |      | ☑    |       |          |
+| \-Mask of the Wild            |         |          |      |      |       |          |
+| Elf, Pallid                   |         |          |      |      |       |          |
+| \-Incisive Sense              |         |          | ☑    | ☑    |       |          |
+| \-Blessing of the Moon Weaver |         |          |      | ☑    |       |          |
+| Elf, Mark of Shadow           |         |          |      |      |       |          |
+| \-Cunning Intuition           |         |          | ☑    |      |       |          |
+| \-Shape Shadows               |         |          |      | ☑    |       |          |
+| \-Spells of the Mark          |         |          |      | ☑    |       |          |
+| Elf, Dark(Drow)               |         |          |      |      |       |          |
+| \-Superior Darkvision         |         |          |      | ☑    |       |          |
+| \-Sunlight Sensitivity        |         |          |      |      |       |          |
+| \-Drow Magic                  |         |          |      | ☑    |       |          |
+| \-Drow Weapon Training        |         |          |      | ☑    |       |          |
+| Elf, Sea                      |         |          |      |      |       |          |
+| \-Sea Elf Training            |         |          |      | ☑    |       |          |
+| \-Child of the Sea            |         |          |      | ☑    |       |          |
+| \-Friend of the Sea           |         |          |      |      |       |          |
+| \-Languages: Aquan            |         |          |      | ☑    |       |          |
+| Elf, Shadar-kai               |         |          |      |      |       |          |
+| \-Necrotic Resistance         |         |          |      | ☑    |       |          |
+| \-Blessing of the Raven Queen |         |          |      |      |       |          |
+| Fairy                         |         |          |      |      |       |          |
+| \-Fairy Magic                 |         |          |      | ☑    |       |          |
+| \-Flight                      |         |          |      | ☑    |       |          |
+| Firbolg                       |         |          |      |      |       |          |
+| \-Firbolg Magic               |         |          |      | ☑    |       |          |
+| \-Hidden Step                 |         |          |      |      |       |          |
+| \-Powerful Build              |         |          |      | ☑    |       |          |
+| Fire Genasi                   |         |          |      |      |       |          |
+| \-Fire Resistance             |         |          |      | ☑    |       |          |
+| \-Reach to the Blaze          |         |          |      | ☑    |       |          |
+| Giff                          |         |          |      |      |       |          |
+| \-Astral Spark                |         |          | ☑    |      |       |          |
+| \-Firearm Mastery             |         |          |      |      |       |          |
+| \-Hippo Build                 |         |          |      | ☑    |       |          |
+| Githyanki                     |         |          |      |      |       |          |
+| \-Astral Knowledge            |         |          |      | ☑    |       |          |
+| \-Githyanki Psionics          |         |          |      | ☑    |       |          |
+| \-Psychic Resilience          |         |          |      | ☑    |       |          |
+| Githzerai                     |         |          |      |      |       |          |
+| \-Githzerai Psionics          |         |          |      | ☑    |       |          |
+| \-Mental Discipline           |         |          |      |      |       |          |
+| \-Psychic Resilience          |         |          |      | ☑    |       |          |
+| Gnome, Rock                   |         |          |      |      |       |          |
+| \-Gnome Cunning               |         |          | ☑    |      |       |          |
+| \-Artificer's Lore            |         |          |      |      |       |          |
+| \-Tinker                      |         |          |      | ☑    |       |          |
+| Gnome, Mark of Scribing       |         |          |      |      |       |          |
+| \-Gnome Cunning               |         |          | ☑    |      |       |          |
+| \-Gifted Scribe               |         |          |      |      |       |          |
+| \-Scribe's Insight            |         |          |      | ☑    |       |          |
+| \-Spells of the Mark          |         |          |      |      |       |          |
+| Gnome, Forest                 |         |          |      |      |       |          |
+| \-Gnome Cunning               |         |          | ☑    |      |       |          |
+| \-Natural Illusionist         |         |          |      | ☑    |       |          |
+| \-Speak with Small Beasts     |         |          |      |      |       |          |
+| Goblin                        |         |          |      |      |       |          |
+| \-Fey Ancestry                |         |          | ☑    |      |       |          |
+| \-Fury of the Small           |         |          |      |      |       |          |
+| \-Nimble Escape               |         |          |      | ☑    |       |          |
+| Goliath                       |         |          |      |      |       |          |
+| \-Little Giant                |         |          |      | ☑    |       |          |
+| \-Mountain Born               |         |          |      | ☑    |       |          |
+| \-Stone's Endurance           |         |          |      | ☑    |       |          |
+| Hadozee                       |         |          |      |      |       |          |
+| \-Dexterous Feet              |         |          |      | ☑    |       |          |
+| \-Glide                       |         |          |      | ☑    |       |          |
+| \-Hadozee Dodge               |         |          |      | ☑    |       |          |
+| Half-Elf                      |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑    |      |       |          |
+| \-Skill Versatility           |         |          |      | ☑    |       |          |
+| \-Languages                   |         |          |      | ☑    |       |          |
+| Half-Elf, Mark of Detection   |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑    |      |       |          |
+| \-Languages                   |         |          |      | ☑    |       |          |
+| \-Deductive Intuition         |         |          | ☑    |      |       |          |
+| \-Magical Detection           |         |          |      | ☑    |       |          |
+| Half-Elf, Mark of Storm       |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑    |      |       |          |
+| \-Languages                   |         |          |      | ☑    |       |          |
+| \-Windwright’s Intuition      |         |          |      |      |       |          |
+| \-Storm’s Boon                |         |          |      | ☑    |       |          |
+| \-Headwinds                   |         |          |      | ☑    |       |          |
+| Half-Elf, Aquatic             |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑    |      |       |          |
+| \-Languages                   |         |          |      | ☑    |       |          |
+| \-Aquatic Heritage            |         |          |      | ☑    |       |          |
+| Half-Elf, Drow                |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑    |      |       |          |
+| \-Languages                   |         |          |      | ☑    |       |          |
+| \-Drow Magic                  |         |          |      | ☑    |       |          |
+| Half-Elf, High                |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑    |      |       |          |
+| \-Languages                   |         |          |      | ☑    |       |          |
+| \-High Elf Descent            |         |          |      | ☑    |       |          |
+| Half-Elf, Wood                |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑    |      |       |          |
+| \-Languages                   |         |          |      | ☑    |       |          |
+| \-Wood Elf Descent            |         |          |      | ☑    |       |          |
+| Half-Orc                      |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Menacing                    |         |          |      | ☑    |       |          |
+| \-Relentless Endurance        |         |          | ☑    |      |       |          |
+| \-Savage Attacks              |         |          | ☑    |      |       |          |
+| Half-Orc, Mark of Finding     |         |          |      |      |       |          |
+| \-Darkvision                  | ☑       |          |      | ☑    |       |          |
+| \-Languages                   |         |          |      | ☑    |       |          |
+| \-Hunter’s Intuition          |         |          |      |      |       |          |
+| \-Finder’s Magic              |         |          |      | ☑    |       |          |
+| Halfling, Lightfoot           |         |          |      |      |       |          |
+| \-Lucky                       | \---    | \---     | \--- | \--- | \---  | \---     |
+| \-Brave                       |         |          |      |      |       |          |
+| \-Halfling Nimbleness         | xxx     | xxx      | xxx  | xxx  | xxx   | xxx      |
+| \-Naturally Stealthy          | xxx     | xxx      | xxx  | xxx  | xxx   | xxx      |
+| Halfling, Stout               |         |          |      | ☑    |       |          |
+| \-Lucky                       | \---    | \---     | \--- | \--- | \---  | \---     |
+| \-Brave                       |         |          |      |      |       |          |
+| \-Halfling Nimbleness         | xxx     | xxx      | xxx  | xxx  | xxx   | xxx      |
+| \-Stout Resilience            |         |          |      |      |       |          |
+| Halfling, Lotusden            |         |          |      |      |       |          |
+| \-Lucky                       | \---    | \---     | \--- | \--- | \---  | \---     |
+| \-Brave                       |         |          |      |      |       |          |
+| \-Halfling Nimbleness         | xxx     | xxx      | xxx  | xxx  | xxx   | xxx      |
+| \-Child of the Wood           |         |          |      | ☑    |       |          |
+| \-Timberwalk                  | xxx     | xxx      | xxx  | xxx  | xxx   | xxx      |
+| Halfling, Mark of Healing     |         |          |      |      |       |          |
+| \-Lucky                       | \---    | \---     | \--- | \--- | \---  | \---     |
+| \-Brave                       |         |          |      |      |       |          |
+| \-Halfling Nimbleness         | xxx     | xxx      | xxx  | xxx  | xxx   | xxx      |
+| \-Medical Intuition           |         |          |      |      |       |          |
+| \-Healing Touch               |         |          |      | ☑    |       |          |
+| Halfling, Mark of Hospitality |         |          |      |      |       |          |
+| \-Lucky                       | \---    | \---     | \--- | \--- | \---  | \---     |
+| \-Brave                       |         |          |      |      |       |          |
+| \-Halfling Nimbleness         | xxx     | xxx      | xxx  | xxx  | xxx   | xxx      |
+| \-Ever Hospitable             |         |          |      |      |       |          |
+| \-Innkeeper's Magic           |         |          |      | ☑    |       |          |
+| Halfling, Ghostwise           |         |          |      |      |       |          |
+| \-Lucky                       | \---    | \---     | \--- | \--- | \---  | \---     |
+| \-Brave                       |         |          |      |      |       |          |
+| \-Halfling Nimbleness         | xxx     | xxx      | xxx  | xxx  | xxx   | xxx      |
+| \-Silent Speech               |         |          |      |      |       |          |
+| Harengon                      |         |          |      |      |       |          |
+| \-Hare-Trigger                |         |          |      | ☑    |       |          |
+| \-Leporine Senses             |         |          |      | ☑    |       |          |
+| \-Lucky Footwork              |         |          | ☑    |      |       |          |
+| \-Rabbit Hop                  |         |          |      |      |       |          |
+| Hobgoblin                     |         |          |      |      |       |          |
+| \-Fey Ancestry                | ☑       |          | ☑    |      |       |          |
+| \-Fey Gift, Hospitality       |         |          |      | ☑    |       |          |
+| \-Fey Gift, Passage           |         |          |      |      |       |          |
+| \-Fey Gift, Spite             |         |          |      |      |       |          |
+| \-Fortune from the Many       |         |          |      |      |       |
