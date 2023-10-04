@@ -91,7 +91,7 @@ A few of these are built into dnd5e's special traits button.  A few more can pro
 | Ritual Caster (Sorcerer)                    |         |         |     |      |       |           |
 | Ritual Caster (Warlock)                     |         |         |     |      |       |           |
 | Ritual Caster (Wizard)                      |         |         |     |      |       |           |
-| Savage Attacker                             |         |         |     | ☑    |       |           |
+| Savage Attacker                             |         |         | ☑   | ☑    |       |           |
 | Second Chance                               |         |         |     |      |       |           |
 | Sentinel                                    |         |         |     |      |       |           |
 | Shadow Touched                              |         |         |     |      |       |           |
