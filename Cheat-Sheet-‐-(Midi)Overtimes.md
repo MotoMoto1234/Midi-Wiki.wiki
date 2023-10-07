@@ -47,6 +47,7 @@ saveDC=@abilities.int.dc,
 saveDC=@abilities.cha.dc,
 saveDC=@abilities.hon.dc,
 saveDC=@abilities.san.dc,
+saveDC=$chris.itemDC,                //Only works if Chris' Premades is enabled, matches the overtime DC to the item's attribute call in its details
 
 saveDamage=halfdamage,
 //saveDamage=nodamage,
