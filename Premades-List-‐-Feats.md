@@ -23,7 +23,7 @@ A few of these are built into dnd5e's special traits button.  A few more can pro
 | Defensive Duelist                           |         |         |     | ☑    |       |           |
 | Divinely Favored                            |         |         |     |      |       |           |
 | Dragon Fear                                 |         |         |     |      |       |           |
-| Dragon Hide                                 |         |         |     |      |       |           |
+| Dragon Hide                                 |         |         | ☑   |      |       |           |
 | Drow High Magic                             |         |         |     |      |       |           |
 | Dual Wielder                                |         |         |     |      |       |           |
 | Dungeon Delver                              |         |         |     |      |       |           |
