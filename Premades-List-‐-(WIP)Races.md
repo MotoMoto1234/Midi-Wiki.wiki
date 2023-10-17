@@ -284,4 +284,32 @@ Not possible to automate= `xxx`
 | \-Fey Gift, Hospitality       |         |          |      | ☑    |       |          |
 | \-Fey Gift, Passage           |         |          |      |      |       |          |
 | \-Fey Gift, Spite             |         |          |      |      |       |          |
-| \-Fortune from the Many       |         |          |      |      |       |
+| \-Fortune from the Many       |         |          |      |      |       |          |
+| Human, Basic N/A              |         |          |      |      |       |          |
+| Human, Variant                |         |          |      |      |       |          |
+| \-Skills                      |         |          |      | ☑    |       |          |
+| \-Feat                        |         |          |      | ☑    |       |          |
+| Human, Mark of Finding        |         |          |      |      |       |          |
+| \-Hunter's Intuition          |         |          |      |      |       |          |
+| \-Finder's Magic              |         |          |      | ☑    |       |          |
+| Human, Mark of Handling       |         |          |      |      |       |          |
+| \-Wild Intuition              |         |          |      |      |       |          |
+| \-Primal Connection           |         |          |      | ☑    |       |          |
+| \-The Biggery They Are        |         |          |      |      |       |          |
+| Human, Mark of Making         |         |          |      |      |       |          |
+| \-Artisan's Intuition         |         |          | ☑    |      |       |          |
+| \-Maker's Gift                |         |          |      | ☑    |       |          |
+| Spellsmith                    |         |          |      | ☑    |       |          |
+| Human, Mark of Passage        |         |          |      |      |       |          |
+| \-Courier's Speed             |         |          |      | ☑    |       |          |
+| \-Intuitive Motion            |         |          |      |      |       |          |
+| \-Magical Passage             |         |          |      | ☑    |       |          |
+| Human, Mark of Sentinel       |         |          |      |      |       |          |
+| \-Sentinel’s Intuition        |         |          |      |      |       |          |
+| \-Guardian's Shield           |         |          |      | ☑    |       |          |
+| \-Vigilant Guardian           |         |          |      |      |       |          |
+| Kalashtar                     |         |          |      |      |       |          |
+| \-Dual Mind                   |         |          | ☑    |      |       |          |
+| \-Mental Discipline           |         |          | ☑    |      |       |          |
+| \-Mind Link                   |         |          |      |      |       |          |
+| \-Severed from Dreams         |         |          |      |      |       |
