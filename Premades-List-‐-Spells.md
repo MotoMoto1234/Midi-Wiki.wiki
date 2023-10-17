@@ -23,7 +23,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	98	|	135	|	2	|	76	|
+|	SPELLS	|	22	|	79	|	109	|	135	|	2	|	76	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|
@@ -77,7 +77,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Bones of the Earth	|		|		|		|		|		|		|
 |	Booming Blade	|		|		|		|	☑	|		|		|
 |	Branding Smite	|	☑	|		|		|	☑	|		|		|
-|	Burning Hands	|		|		|		|		|		|		|
+|	Burning Hands	|		|		|	☑	|		|		|		|
 |	Call Lightning	|		|	☑	|	☑	|		|		|		|
 |	Calm Emotions	|		|		|		|		|		|		|
 |	Catapult	|		|		|		|		|		|		|
@@ -150,7 +150,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Detect Thoughts	|		|		|	☑	|		|		|		|
 |	Dimension Door	|		|		|		|		|		|		|
 |	Disguise Self	|		|		|		|		|		|	☑	|
-|	Disintegrate	|		|		|		|		|		|		|
+|	Disintegrate	|		|		|	☑	|		|		|		|
 |	Dispel Evil and Good	|		|		|		|		|		|		|
 |	Dispel Magic	|		|		|		|		|		|		|
 |	Dissonant Whispers	|		|		|		|		|		|		|
@@ -178,7 +178,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Enemies abound	|		|		|		|		|		|		|
 |	Enervation	|		|		|		|		|		|		|
 |	Enhance Ability	|		|	☑	|		|	☑	|		|	☑	|
-|	Enlarge/Reduce	|		|	☑	|		|	☑	|		|	☑	|
+|	Enlarge/Reduce	|		|	☑	|	☑	|	☑	|		|	☑	|
 |	Ensnaring Strike	|		|		|		|	☑	|		|		|
 |	Entangle	|		|	☑	|		|	☑	|		|		|
 |	Enthrall	|		|		|		|		|		|		|
@@ -187,10 +187,10 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Expeditious Retreat	|		|		|		|		|		|		|
 |	Eyebite	|		|	☑	|		|	☑	|		|		|
 |	Fabricate	|		|		|		|		|		|		|
-|	Faerie Fire	|		|	☑	|		|	☑	|	☑	|	☑	|
+|	Faerie Fire	|		|	☑	|	☑	|	☑	|	☑	|	☑	|
 |	Faithful Hound	|		|		|		|		|		|		|
 |	False Life	|		|		|		|	☑	|		|		|
-|	Far Step	|		|		|		|		|		|		|
+|	Far Step	|		|		|	☑	|		|		|		|
 |	Fast Friends	|		|		|		|		|		|		|
 |	Fear	|		|	☑	|		|	☑	|		|		|
 |	Feather Fall	|		|		|		|		|		|		|
@@ -203,8 +203,8 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Find Traps	|		|		|		|		|		|		|
 |	Finger of Death	|		|		|		|		|		|		|
 |	Fire Bolt	|		|		|		|		|		|		|
-|	Fire Shield	|		|	☑	|		|	☑	|		|	☑	|
-|	Fire Storm	|		|		|		|		|		|		|
+|	Fire Shield	|		|	☑	|	☑	|	☑	|		|	☑	|
+|	Fire Storm	|		|		|	☑	|		|		|		|
 |	Fireball	|		|		|		|		|		|		|
 |	Flame Arrows	|		|		|		|		|		|		|
 |	Flame Blade	|		|	☑	|		|	☑	|		|		|
@@ -213,7 +213,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Flesh to Stone	|		|	☑	|		|	☑	|		|		|
 |	Floating Disk	|		|		|		|		|		|		|
 |	Flock of Familiars	|		|		|		|		|		|		|
-|	Fly	|		|	☑	|		|	☑	|		|	☑	|
+|	Fly	|		|	☑	|	☑	|	☑	|		|	☑	|
 |	Fog Cloud	|		|		|	☑	|		|		|		|
 |	Forbiddance	|		|		|		|		|		|		|
 |	Forcecage	|		|		|		|		|		|		|
@@ -222,7 +222,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Freedom of Movement	|		|		|		|		|		|	☑	|
 |	Freezing Sphere	|		|		|		|		|		|		|
 |	Friends	|		|		|		|		|		|		|
-|	Frostbite	|		|		|		|	☑	|		|		|
+|	Frostbite	|		|		|	☑	|	☑	|		|		|
 |	Gaseous Form	|		|		|	☑	|	☑	|		|		|
 |	Gate	|		|		|		|		|		|		|
 |	Geas	|		|	☑	|		|	☑	|		|		|
@@ -469,7 +469,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Summon Fey	|		|		|	☑	|		|		|		|
 |	Summon Fiend	|		|		|	☑	|		|		|		|
 |	Summon Greater Demon	|		|		|		|		|		|		|
-|	Summon Lesser Demons	|		|		|		|	☑	|		|		|
+|	Summon Lesser Demons	|		|		|	☑	|	☑	|		|		|
 |	Summon Shadowspawn	|		|		|	☑	|		|		|		|
 |	Summon Undead	|		|		|	☑	|		|		|		|
 |	Sunbeam	|		|	☑	|		|	☑	|		|		|
@@ -485,7 +485,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Telekinesis	|		|		|		|		|		|	☑	|
 |	Telepathic Bond	|		|		|		|		|		|		|
 |	Telepathy	|		|		|		|		|		|		|
-|	Teleport	|		|		|		|		|		|		|
+|	Teleport	|		|		|	☑	|		|		|		|
 |	Teleportation Circle	|		|		|		|		|		|		|
 |	Temple of the Gods	|		|		|		|		|		|		|
 |	Temporal Shunt	|		|		|		|		|		|		|
