@@ -18,10 +18,14 @@ DDBI= https://foundryvtt.com/packages/ddb-importer
 
 W15ps= https://foundryvtt.com/packages/w15ps-srd
 
-Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
+Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects  
+
+PISS= https://discord.com/channels/915186263609454632/1107429407804637295  https://discord.gg/Xd4NEvw5d7  
 
 
-|	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|	Posney's Items-'N-Scripts Showcase	|
+
+
+|	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|	---	|
 |	SPELLS	|	22	|	79	|	110	|	135	|	2	|	76	|	31	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|		|
