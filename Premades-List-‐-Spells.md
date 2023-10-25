@@ -23,7 +23,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|	Posney's Items-'N-Scripts Showcase	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	109	|	135	|	2	|	76	|	31	|
+|	SPELLS	|	22	|	79	|	110	|	135	|	2	|	76	|	31	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|		|
@@ -100,7 +100,7 @@ Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects
 |	Command	|		|	☑	|		|	☑	|		|	☑	|		|
 |	Commune	|		|		|		|		|		|		|		|
 |	Commune with Nature	|		|		|		|		|		|		|		|
-|	Compelled Duel	|		|		|		|		|		|		|		|
+|	Compelled Duel	|		|		|	☑	|		|		|		|		|
 |	Comprehend Languages	|		|		|		|	☑	|		|	☑	|		|
 |	Compulsion	|		|		|		|		|		|		|		|
 |	Cone of Cold	|		|		|		|		|		|		|		|
