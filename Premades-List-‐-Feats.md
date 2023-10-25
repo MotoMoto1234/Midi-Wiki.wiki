@@ -2,19 +2,21 @@ A few of these are built into dnd5e's special traits button.  A few more can pro
 
 **DDBI feats only create properly if you import characters with the feats on them, munching just feats will not give you the automated versions.  
 
-Midiqol=Midi Sample items compendium  
+MidiQOL= The Midi Samples Item compendium that comes with midi
 
-Midi SRD=Midi SRD module  
+Midi SRD= https://foundryvtt.com/packages/midi-srd
 
-CPR=Chris' Premades Module  
+CPR= https://foundryvtt.com/packages/chris-premades
 
-DDBI=Dnd Beyond Importer Module  
+DDBI= https://foundryvtt.com/packages/ddb-importer
 
-w15ps=W15ps Module  
+W15ps= https://foundryvtt.com/packages/w15ps-srd
 
-Dfreds CE=Dfreds Convenient Effects Module  
+Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects  
 
-PISS=Posney's Items N Scripts Showcase submissions found on midi's discord
+PISS= https://discord.com/channels/915186263609454632/1107429407804637295  https://discord.gg/Xd4NEvw5d7  
+
+
 
 
 
