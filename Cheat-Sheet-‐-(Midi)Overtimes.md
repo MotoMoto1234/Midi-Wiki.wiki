@@ -93,7 +93,11 @@ rollMode=selfroll,
 //allowIncapacitated=true,
 allowIncapacitated=false,
 
+fastForwardDamage=true,               //if not used, default is module default setting  
+fastForwardDamage=false,              //if not used, default is module default setting  
+
 macro="name of world macro",
 
 label=REPLACETHIS
+name=REPLACETHIS     //Optional replacement, using this will cause a hard requirement of 11.1.8 midiqol.
 ```
