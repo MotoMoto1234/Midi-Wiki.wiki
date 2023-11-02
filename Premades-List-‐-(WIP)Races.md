@@ -346,4 +346,33 @@ PISS= https://discord.com/channels/915186263609454632/1107429407804637295  https
 | \-Bite                            |         |          |      | ☑    |       |          |      |
 | \-Hungry Jaws                     |         |          | ☑    |      |       |          |      |
 | \-Natural Armor                   |         |          |      | ☑    |       |          |      |
-| \-Nature's Intuition              |         |          |      | ☑    |       |          |
+| \-Nature's Intuition              |         |          |      | ☑    |       |          |      |
+| Loxodon                           |         |          |      |      |       |          |      |
+| \-Powerful Build                  |         |          |      | ☑    |       |          |      |
+| \-Loxodon Serenity                |         |          |      |      |       |          |      |
+| \-Natural Armor                   |         |          |      | ☑    |       |          |      |
+| \-Trunk                           |         |          |      |      |       |          |      |
+| \-Keen Smell                      |         |          |      |      |       |          |      |
+| Minotaur                          |         |          |      |      |       |          |      |
+| \-Horns                           |         |          |      | ☑    |       |          |      |
+| \-Goring Rush                     |         |          |      | ☑    |       |          |      |
+| \-Hammering Horns                 |         |          |      |      |       |          |      |
+| \-Labyrinthine Recall             |         |          |      |      |       |          |      |
+| Orc(Not Legacy)                   |         |          |      |      |       |          |      |
+| \-Adrenaline Rush                 |         |          |      |      |       |          |      |
+| \-Powerful Build                  |         |          |      | ☑    |       |          |      |
+| \-Relentless Endurance            |         |          | ☑    |      |       |          |      |
+| Owlin                             |         |          |      |      |       |          |      |
+| \-Flight                          |         |          |      | ☑    |       |          |      |
+| \-Silent Feathers                 |         |          |      | ☑    |       |          |      |
+| Plasmoid                          |         |          |      |      |       |          |      |
+| \-Amorphous                       |         |          |      |      |       |          |      |
+| \-Hold Breath                     |         |          |      |      |       |          |      |
+| \-Natural Resilience              |         |          | ☑    | ☑    |       |          |      |
+| \-Shape Self                      |         |          |      |      |       |          |      |
+| Satyr                             |         |          |      |      |       |          |      |
+| \-Speed                           |         |          |      | ☑    |       |          |      |
+| \-Ram                             |         |          |      | ☑    |       |          |      |
+| \-Magic Resistance                |         |          |      | ☑    |       |          |      |
+| \-Mirthful Leap                   |         |          |      | ☑    |       |          |      |
+| \-Reveler                         |         |          |      | ☑    |       |          |
