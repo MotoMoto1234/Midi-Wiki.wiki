@@ -14,7 +14,7 @@ W15ps= https://foundryvtt.com/packages/w15ps-srd
 
 Dfreds CE= https://foundryvtt.com/packages/dfreds-convenient-effects  
 
-PISS= https://discord.com/channels/915186263609454632/1107429407804637295  https://discord.gg/Xd4NEvw5d7  
+PISS= This isn't a module, its the channel Tposney provides on his module discord community where many users have submitted their own creations for the community to benefit from.  https://discord.com/channels/915186263609454632/1107429407804637295  https://discord.gg/Xd4NEvw5d7  
 
 
 
@@ -45,7 +45,7 @@ PISS= https://discord.com/channels/915186263609454632/1107429407804637295  https
 | Dragon Hide                                 |         |         |     | ☑    |       |           |      |
 | Drow High Magic                             |         |         |     |      |       |           |      |
 | Dual Wielder                                |         |         |     |      |       |           |      |
-| Dungeon Delver                              |         |         |     |      |       |           |      |
+| Dungeon Delver                              |         |         |     |      |       |           | ☑    |
 | Durable                                     |         |         |     |      |       |           |      |
 | Dwarven Fortitude                           |         |         |     |      |       |           |      |
 | Eldritch Adept                              |         |         |     |      |       |           |      |
