@@ -1,4 +1,6 @@
-To find stuff to use select an actors token and type `_token.actor.getRollData()` in the console
+To find stuff to use select an actors token and type `_token.actor.getRollData()` in the console  
+
+
 
 Key or legend:  
 ```
