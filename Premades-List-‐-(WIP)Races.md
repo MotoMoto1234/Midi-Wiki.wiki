@@ -24,7 +24,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Race                              | MidiQOL | Midi SRD | CPR  | DDBI | w15ps | DfredsCE | PISS |
 | --------------------------------- | ------- | -------- | ---- | ---- | ----- | -------- | ---- |
-|                                   |         |          |      |      |       |          |      |
+|                                   | 33      | 0        | 49   | 188  | 0     | 4        | 2    |
 | Generics                          |         |          |      |      |       |          |      |
 | \-Darkvision                      | ☑       |          |      | ☑    |       | ☑        |      |
 | \-Darkvision(120)                 |         |          |      | ☑    |       |          |      |
@@ -83,13 +83,13 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Svirfneblin Camouflage          |         |          |      |      |       |          |      |
 | Dragonborn                        |         |          |      |      |       |          |      |
 | \-Draconic Ancestry               |         |          |      | ☑    |       |          |      |
-| \-Breath Weapon                   |         |          |      | ☑    |       |          |      |
+| \-Breath Weapon                   |         |          | ☑    | ☑    |       |          |      |
 | \-Damage Resistance               |         |          |      | ☑    |       |          |      |
 | \-Darkvision                      | ☑       |          |      | ☑    |       |          |      |
-| \-Forceful Presence               |         |          |      |      |       |          |      |
+| \-Forceful Presence               |         |          | ☑    |      |       |          |      |
 | \-Vengeful Assault                |         |          |      | ☑    |       |          |      |
-| \-Chromatic Warding               |         |          |      |      |       |          |      |
-| \-Gem Flight                      |         |          |      |      |       |          |      |
+| \-Chromatic Warding               |         |          | ☑    |      |       |          |      |
+| \-Gem Flight                      |         |          | ☑    |      |       |          |      |
 | \-Metallic Breath Weapon          |         |          |      |      |       |          |      |
 | Duergar                           |         |          |      |      |       |          |      |
 | \-Darkvision(120)                 |         |          |      | ☑    |       |          |      |
@@ -351,13 +351,13 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Powerful Build                  |         |          |      | ☑    |       |          |      |
 | \-Loxodon Serenity                |         |          |      |      |       |          |      |
 | \-Natural Armor                   |         |          |      | ☑    |       |          |      |
-| \-Trunk                           |         |          |      |      |       |          |      |
+| \-Trunk                           |         |          |      | ☑    |       |          |      |
 | \-Keen Smell                      |         |          |      |      |       |          |      |
 | Minotaur                          |         |          |      |      |       |          |      |
 | \-Horns                           |         |          |      | ☑    |       |          |      |
 | \-Goring Rush                     |         |          |      | ☑    |       |          |      |
 | \-Hammering Horns                 |         |          |      |      |       |          |      |
-| \-Labyrinthine Recall             |         |          |      |      |       |          |      |
+| \-Labyrinthine Recall             |         |          | ☑    |      |       |          |      |
 | Orc(Not Legacy)                   |         |          |      |      |       |          |      |
 | \-Adrenaline Rush                 |         |          |      |      |       |          |      |
 | \-Powerful Build                  |         |          |      | ☑    |       |          |      |
@@ -367,7 +367,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Silent Feathers                 |         |          |      | ☑    |       |          |      |
 | Plasmoid                          |         |          |      |      |       |          |      |
 | \-Amorphous                       |         |          |      |      |       |          |      |
-| \-Hold Breath                     |         |          |      |      |       |          |      |
+| \-Hold Breath                     |         |          |      | ☑    |       |          |      |
 | \-Natural Resilience              |         |          | ☑    | ☑    |       |          |      |
 | \-Shape Self                      |         |          |      |      |       |          |      |
 | Satyr                             |         |          |      |      |       |          |      |
@@ -375,4 +375,50 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Ram                             |         |          |      | ☑    |       |          |      |
 | \-Magic Resistance                |         |          |      | ☑    |       |          |      |
 | \-Mirthful Leap                   |         |          |      | ☑    |       |          |      |
-| \-Reveler                         |         |          |      | ☑    |       |          |
+| \-Reveler                         |         |          |      | ☑    |       |          |      |
+| Shifter                           |         |          |      |      |       |          |      |
+| \-Bestial Instincts               |         |          |      | ☑    |       |          |      |
+| \-Shifting, Beasthide             |         |          |      | ☑    |       |          |      |
+| \-Shifting, Longtooth             |         |          |      | ☑    |       |          |      |
+| \-Shifting, Swiftstride           |         |          |      | ☑    |       |          |      |
+| \-Shifting, Wildhunt              |         |          | ☑    | ☑    |       |          |      |
+| Simic Hybrid                      |         |          |      |      |       |          |      |
+| \-Animal Enhancement              |         |          |      |      |       |          |      |
+| \--Grappling Appendages           |         |          |      | ☑    |       |          |      |
+| \--Manga Glide                    |         |          |      |      |       |          |      |
+| \--Nimble Climber                 |         |          |      | ☑    |       |          |      |
+| \--Carapace                       |         |          |      | ☑    |       |          |      |
+| \--Underwater Adaptation          |         |          |      | ☑    |       |          |      |
+| \--Acid Spit                      |         |          |      | ☑    |       |          |      |
+| Tabaxi                            |         |          |      |      |       |          |      |
+| \-Cat's Claws                     |         |          |      | ☑    |       |          |      |
+| \-Cat's Talents                   |         |          |      | ☑    |       |          |      |
+| \-Feline Agility                  |         |          |      |      |       |          |      |
+| Thri-Kreen                        |         |          |      |      |       |          |      |
+| \-Chameleon Carapace              |         |          |      | ☑    |       |          |      |
+| \-Secondary Arms                  |         |          |      |      |       |          |      |
+| \-Sleepless                       |         |          |      |      |       |          |      |
+| Tiefling                          |         |          |      |      |       |          |      |
+| \-Hellish Resistance              |         |          |      | ☑    |       |          |      |
+| \-Infernal Legacy                 |         |          |      | ☑    |       |          |      |
+| Tiefling, Feral                   |         |          |      |      |       |          |      |
+| \-Hellish Resistance              |         |          |      | ☑    |       |          |      |
+| \-Infernal Legacy                 |         |          |      | ☑    |       |          |      |
+| \-Devil's Tongue                  |         |          |      | ☑    |       |          |      |
+| \-Hellfire                        |         |          |      | ☑    |       |          |      |
+| \-Winged                          |         |          |      | ☑    |       |          |      |
+| Tortle                            |         |          |      |      |       |          |      |
+| \-Claws                           |         |          |      |      |       |          |      |
+| \-Hold Breath                     |         |          |      | ☑    |       |          |      |
+| \-Natural Armor                   |         |          |      | ☑    |       |          |      |
+| \-Nature's Intuition              |         |          |      | ☑    |       |          |      |
+| \-Shell Defense                   |         |          |      |      |       |          |      |
+| Triton                            |         |          |      |      |       |          |      |
+| \-Amphibious                      |         |          |      |      |       |          |      |
+| \-Control Air and Water           |         |          |      | ☑    |       |          |      |
+| \-Emissary of the Sea             |         |          |      |      |       |          |      |
+| \-Guardian of the Depths          |         |          |      | ☑    |       |          |      |
+| Vedalken                          |         |          |      |      |       |          |      |
+| \-Vedalken Dispassion             |         |          |      |      |       |          |      |
+| \-Tireless Precision              |         |          |      | ☑    |       |          |      |
+| \-Partially Amphibious            |         |          |      |      |       |          |
