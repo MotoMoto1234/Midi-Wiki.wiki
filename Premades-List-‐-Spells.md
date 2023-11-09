@@ -27,7 +27,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	w15ps	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	110	|	135	|	2	|	76	|	31	|
+|	SPELLS	|	22	|	79	|	113	|	135	|	2	|	76	|	33	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|		|		|
 |	Acid Arrow	|	☑	|		|		|	☑	|		|	☑	|		|
@@ -55,7 +55,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Ashardalon's Stride	|		|		|		|		|		|		|		|
 |	Astral Projection	|		|		|		|		|		|		|		|
 |	Augury	|		|		|		|		|		|		|		|
-|	Aura of Life	|		|		|		|	☑	|		|		|		|
+|	Aura of Life	|		|		|	☑	|	☑	|		|		|		|
 |	Aura of Purity	|		|		|	☑	|		|		|		|		|
 |	Aura of Vitality	|	☑	|		|	☑	|		|		|		|		|
 |	Awaken	|		|		|		|		|		|		|		|
@@ -98,7 +98,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Circle of Power	|		|		|		|		|		|		|		|
 |	Clairvoyance	|		|		|		|		|		|		|		|
 |	Clone	|		|		|		|		|		|		|		|
-|	Cloud of Daggers	|		|		|		|		|		|		|		|
+|	Cloud of Daggers	|		|		|		|		|		|		|	☑	|
 |	Cloudkill	|		|		|	☑	|		|		|		|		|
 |	Color Spray	|		|		|		|	☑	|		|		|		|
 |	Command	|		|	☑	|		|	☑	|		|	☑	|		|
@@ -271,7 +271,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Hold Person	|	☑	|	☑	|	☑	|	☑	|		|	☑	|		|
 |	Holy Aura	|		|	☑	|		|	☑	|		|	☑	|		|
 |	Holy Weapon	|		|		|	☑	|		|		|		|		|
-|	Hunger of Hadar	|		|		|		|		|		|		|	☑	|
+|	Hunger of Hadar	|		|		|	☑	|		|		|		|	☑	|
 |	Hunter's Mark	|	☑	|		|	☑	|		|		|	☑	|		|
 |	Hypnotic Pattern	|		|	☑	|	☑	|		|		|		|		|
 |	Ice Knife	|		|		|		|	☑	|		|		|		|
@@ -323,7 +323,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Magic Jar	|		|		|		|		|		|		|		|
 |	Magic Missile	|		|		|	☑	|		|	☑	|		|		|
 |	Magic Mouth	|		|		|		|		|		|		|		|
-|	Magic Stone	|		|		|		|		|		|		|		|
+|	Magic Stone	|		|		|		|		|		|		|	☑	|
 |	Magic Weapon	|		|	☑	|		|	☑	|		|		|		|
 |	Magnificent Mansion	|		|		|		|		|		|		|		|
 |	Magnify Gravity	|		|		|		|		|		|		|		|
@@ -503,7 +503,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Thunder Step	|		|		|	☑	|		|		|		|		|
 |	Thunderclap	|		|		|		|	☑	|		|		|		|
 |	Thunderous Smite	|		|		|		|	☑	|		|		|		|
-|	Thunderwave	|		|		|		|		|		|		|		|
+|	Thunderwave	|		|		|	☑	|		|		|		|		|
 |	Tidal Wave	|		|		|	☑	|	☑	|		|		|		|
 |	Time Ravage	|		|		|		|		|		|		|		|
 |	Time Stop	|		|		|		|		|		|		|		|
