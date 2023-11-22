@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	117	|	135	|	76	|	34	|
+|	SPELLS	|	22	|	79	|	119	|	135	|	76	|	35	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|
 |	Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
@@ -40,6 +40,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Animal Shapes	|		|		|		|		|		|		|
 |	Animate Dead	|		|	☑	|	☑	|		|		|		|
 |	Animate Objects	|		|		|		|		|		|		|
+|	Antagonize	|		|		|	☑	|		|		|		|
 |	Antilife Shell	|		|		|		|		|	☑	|		|
 |	Antimagic Field	|		|		|		|		|		|		|
 |	Antipathy/Sympathy	|		|		|		|		|		|		|
@@ -455,10 +456,11 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Spike Growth	|		|		|	☑	|	☑	|		|		|
 |	Spirit Guardians	|	☑	|		|	☑	|		|	☑	|		|
 |	Spiritual Weapon	|	☑	|	☑	|	☑	|	☑	|	☑	|		|
-|	Sprit Shroud	|		|		|		|		|		|		|
+|	Spirit Shroud	|		|		|	☑	|		|		|		|
+|	Spray of Cards	|		|		|		|		|		|		|
 |	Staggering Smite	|		|		|		|		|		|		|
 |	Steel Wind Strike	|		|		|		|		|		|		|
-|	Stinking Cloud	|		|		|		|		|		|		|
+|	Stinking Cloud	|		|		|		|		|		|	☑	|
 |	Stone Shape	|		|		|		|		|		|		|
 |	Stoneskin	|		|	☑	|		|	☑	|	☑	|		|
 |	Storm of Vengeance	|		|		|		|		|		|		|
