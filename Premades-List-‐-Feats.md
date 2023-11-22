@@ -23,7 +23,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Feat                                        | MidiQOL | MidiSRD | CPR | DDBI | Dfreds CE | PISS |
 | ------------------------------------------- | ------- | ------- | --- | ---- | --------- | ---- |
-|                                             | 1       | 0       | 25  | 12   | 2         | 4    |
+|                                             | 1       | 0       | 26  | 12   | 2         | 4    |
 | Aberrant Dragonmark                         |         |         |     |      |           |      |
 | Actor                                       |         |         |     |      |           |      |
 | Adept of the Black Robes                    |         |         |     |      |           |      |
@@ -35,6 +35,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Athlete                                     |         |         |     |      |           |      |
 | Baleful Scion                               |         |         | ☑   |      |           |      |
 | Bountiful Luck                              |         |         |     |      |           |      |
+| Cartomancer                                 |         |         | ☑   |      |           |      |
 | Charger                                     |         |         |     |      |           |      |
 | Chef                                        |         |         |     |      |           |      |
 | Crossbow Expert                             |         |         |     | ☑    |           |      |
