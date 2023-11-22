@@ -49,7 +49,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
 |           |                                            | Armor Modifications                             |         |          |     |      |           |      |
 |           |                                            | Perfected Armor                                 |         |          |     |      |           |      |
-|           | Artillerist                                | Eldritch Cannon                                 |         |          |     |      |           |      |
+|           | Artillerist                                | Eldritch Cannon                                 |         |          |     |      |           | ☑    |
 |           |                                            | Tool Proficiency (Artillerist)                  |         |          |     |      |           |      |
 |           |                                            | Artillerist Spells                              |         |          |     |      |           |      |
 |           |                                            | Arcane Firearm                                  |         |          |     |      |           |      |
@@ -62,21 +62,21 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
 |           |                                            | Arcane Jolt                                     |         |          | ☑   |      |           |      |
 |           |                                            | Improved Defender                               |         |          |     |      |           |      |
-| Barbarian | Class Features                             | Rage                                            | ☑       |          | ☑   |      |           |      |
-|           |                                            | Unarmored Defense (Barbarian)                   |         |          | ☑   |      |           |      |
-|           |                                            | Reckless Attack                                 |         |          |     |      |           |      |
+| Barbarian | Class Features                             | Rage                                            | ☑       | ☑        | ☑   |      | ☑         |      |
+|           |                                            | Unarmored Defense (Barbarian)                   |         | ☑        | ☑   |      |           |      |
+|           |                                            | Reckless Attack                                 |         |          |     |      | ☑         |      |
 |           |                                            | Danger Sense                                    |         |          | ☑   |      |           |      |
 |           |                                            | Primal Path                                     |         |          |     |      |           |      |
 |           |                                            | Primal Knowledge                                |         |          |     |      |           |      |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
-|           |                                            | Fast Movement                                   |         |          |     |      |           |      |
-|           |                                            | Feral Instinct                                  |         |          |     |      |           |      |
+|           |                                            | Fast Movement                                   |         | ☑        |     |      |           |      |
+|           |                                            | Feral Instinct                                  |         | ☑        |     |      |           |      |
 |           |                                            | Instinctive Pounce                              |         |          |     |      |           |      |
-|           |                                            | Brutal Critical                                 |         |          |     |      |           |      |
+|           |                                            | Brutal Critical                                 |         | ☑        |     |      |           |      |
 |           |                                            | Relentless Rage                                 |         |          |     |      |           |      |
 |           |                                            | Persistent Rage                                 |         |          |     |      |           |      |
 |           |                                            | Indomitable Might                               |         |          |     |      |           |      |
-|           |                                            | Primal Champion                                 |         |          |     |      |           |      |
+|           |                                            | Primal Champion                                 |         | ☑        |     |      |           |      |
 |           | Path of the Ancestral Guardian             | Ancestral Protectors                            |         |          | ☑   |      |           |      |
 |           |                                            | Spirit Shield                                   |         |          |     |      |           | ☑    |
 |           |                                            | Consult the Spirits                             |         |          |     |      |           |      |
@@ -114,9 +114,9 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Unstable Backlash                               |         |          |     |      |           |      |
 |           |                                            | Controlled Surge                                |         |          |     |      |           |      |
 | Bard      | Class Features                             | Spellcasting (Bard)                             |         |          |     |      |           |      |
-|           |                                            | Bardic Inspiration                              | ☑       |          | ☑   |      |           |      |
+|           |                                            | Bardic Inspiration                              | ☑       |          | ☑   |      | ☑         |      |
 |           |                                            | Additional Bard Spells                          |         |          |     |      |           |      |
-|           |                                            | Jack of All Trades                              |         |          |     |      |           |      |
+|           |                                            | Jack of All Trades                              |         | ☑        |     |      |           |      |
 |           |                                            | Song of Rest                                    |         |          |     |      |           |      |
 |           |                                            | Magical Inspiration                             |         |          | ☑   |      |           |      |
 |           |                                            | Bard College                                    |         |          |     |      |           |      |
@@ -130,9 +130,9 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Performance of Creation                         |         |          |     |      |           |      |
 |           |                                            | Animating Performance                           |         |          | ☑   |      |           |      |
 |           |                                            | Creative Crescendo                              |         |          |     |      |           |      |
-|           | College of Eloquence                       | Silver Tongue                                   |         |          |     |      |           |      |
-|           |                                            | Unsettling Words                                |         |          |     |      |           |      |
-|           |                                            | Unfailing Inspiration                           |         |          |     |      |           |      |
+|           | College of Eloquence                       | Silver Tongue                                   |         |          |     |      |           | ☑    |
+|           |                                            | Unsettling Words                                |         |          |     |      |           | ☑    |
+|           |                                            | Unfailing Inspiration                           |         |          |     |      |           | ☑    |
 |           |                                            | Universal Speech                                |         |          |     |      |           |      |
 |           |                                            | Infectious Inspiration                          |         |          |     |      |           |      |
 |           | College of Glamour                         | Mantle of Inspiration                           |         |          |     |      |           | ☑    |
@@ -165,7 +165,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Divine Domain                                   |         |          |     |      |           |      |
 |           |                                            | Additional Cleric Spells                        |         |          |     |      |           |      |
 |           |                                            | Channel Divinity (Cleric)                       |         |          |     |      |           |      |
-|           |                                            | Channel Divinity: Turn Undead                   |         |          | ☑   |      |           |      |
+|           |                                            | Channel Divinity: Turn Undead                   |         |          | ☑   |      | ☑         |      |
 |           |                                            | Harness Divine Power                            |         |          | ☑   |      |           |      |
 |           |                                            | Cantrip Versatility                             |         |          |     |      |           |      |
 |           |                                            | Destroy Undead                                  |         |          |     |      |           |      |
@@ -205,7 +205,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Potent Spellcasting (Knowledge Domain)          |         |          | ☑   |      |           |      |
 |           |                                            | Visions of the Past                             |         |          |     |      |           |      |
 |           | Life Domain                                | Bonus Proficiency (Life Domain)                 |         |          |     |      |           |      |
-|           |                                            | Disciple of Life                                |         |          |     |      |           |      |
+|           |                                            | Disciple of Life                                |         | ☑        |     |      |           |      |
 |           |                                            | Domain Spells (Life Domain)                     |         |          |     |      |           |      |
 |           |                                            | Channel Divinity: Preserve Life                 |         |          | ☑   |      |           |      |
 |           |                                            | Blessed Healer                                  | ☑       |          |     |      |           |      |
@@ -267,7 +267,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Channel Divinity: War God’s Blessing            |         |          |     |      |           |      |
 |           |                                            | Divine Strike                                   |         |          | ☑   |      |           |      |
 |           |                                            | Avatar of Battle                                |         |          |     |      |           |      |
-| Druid     | Class Features                             | Druidic                                         |         |          |     |      |           |      |
+| Druid     | Class Features                             | Druidic                                         |         | ☑        |     |      |           |      |
 |           |                                            | Spellcasting (Druid)                            |         |          |     |      |           |      |
 |           |                                            | Additional Druid Spells                         |         |          |     |      |           |      |
 |           |                                            | Wild Shape                                      |         |          | ☑   |      |           |      |
@@ -297,7 +297,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Natural Recovery                                |         |          |     |      |           |      |
 |           |                                            | Circle Spells (Circle of the Land)              |         |          |     |      |           |      |
 |           |                                            | Land’s Stride                                   |         |          |     |      |           |      |
-|           |                                            | Nature’s Ward                                   | ☑       |          |     |      |           |      |
+|           |                                            | Nature’s Ward                                   | ☑       | ☑        |     |      |           |      |
 |           |                                            | Nature’s Sanctuary                              |         |          |     |      |           |      |
 |           | Circle of the Moon                         | Combat Wild Shape                               |         |          |     |      |           |      |
 |           |                                            | Circle Forms                                    |         |          |     |      |           |      |
@@ -305,7 +305,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Elemental Wild Shape                            |         |          |     |      |           |      |
 |           |                                            | Thousand Forms                                  |         |          |     |      |           |      |
 |           | Circle of the Shepard                      | Speech of the Woods                             |         |          |     |      |           |      |
-|           |                                            | Spirit Totem: Bear                              |         |          |     |      |           |      |
+|           |                                            | Spirit Totem: Bear                              |         |          |     |      |           | ☑    |
 |           |                                            | Spirit Totem: Hawk                              |         |          |     |      |           | ☑    |
 |           |                                            | Spirit Totem: Unicorn                           |         |          |     |      |           |      |
 |           |                                            | Mighty Summoner                                 |         |          |     |      |           |      |
@@ -342,10 +342,10 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Hold the Line                                   |         |          |     |      |           |      |
 |           |                                            | Ferocious Charger                               |         |          |     |      |           |      |
 |           |                                            | Vigilant Defender                               |         |          |     |      |           |      |
-|           | Champion                                   | Improved Critical                               |         |          |     |      |           |      |
+|           | Champion                                   | Improved Critical                               |         | ☑        |     |      |           |      |
 |           |                                            | Remarkable Athlete                              |         |          |     |      |           |      |
 |           |                                            | Additional Fighting Style                       |         |          |     |      |           |      |
-|           |                                            | Superior Critical                               |         |          |     |      |           |      |
+|           |                                            | Superior Critical                               |         | ☑        |     |      |           |      |
 |           |                                            | Survivor                                        |         |          |     |      |           |      |
 |           | Echo Knight                                | Manifest Echo                                   |         |          |     |      |           |      |
 |           |                                            | Unleash Incarnation                             |         |          |     |      |           |      |
@@ -360,14 +360,14 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Arcane Charge                                   |         |          |     |      |           |      |
 |           |                                            | Improved War Magic                              |         |          |     |      |           |      |
 |           | Gunslinger                                 | Firearm Proficiency                             |         |          |     |      |           |      |
-|           |                                            | Gunsmith                                        |         |          |     |      |           |      |
-|           |                                            | Adept Marksman                                  |         |          |     |      |           |      |
-|           |                                            | Trick Shots                                     |         |          |     |      |           |      |
-|           |                                            | Quickdraw                                       |         |          |     |      |           |      |
-|           |                                            | Rapid Repair                                    |         |          |     |      |           |      |
-|           |                                            | Lightning Reload                                |         |          |     |      |           |      |
-|           |                                            | Vicious Intent                                  |         |          |     |      |           |      |
-|           |                                            | Hemorrhaging Critical                           |         |          |     |      |           |      |
+|           |                                            | Gunsmith                                        |         |          | ☑   |      |           |      |
+|           |                                            | Adept Marksman                                  |         |          | ☑   |      |           |      |
+|           |                                            | Trick Shots                                     |         |          | ☑   |      |           |      |
+|           |                                            | Quickdraw                                       |         |          | ☑   |      |           |      |
+|           |                                            | Rapid Repair                                    |         |          | ☑   |      |           |      |
+|           |                                            | Lightning Reload                                |         |          | ☑   |      |           |      |
+|           |                                            | Vicious Intent                                  |         |          | ☑   |      |           |      |
+|           |                                            | Hemorrhaging Critical                           |         |          | ☑   |      |           |      |
 |           | Psi Knight                                 | Psionic Power (Psi Warrior)                     |         |          |     |      |           |      |
 |           |                                            | Telekinetic Adept                               |         |          |     |      |           |      |
 |           |                                            | Guarded Mind                                    |         |          |     |      |           |      |
@@ -387,32 +387,34 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Master of Runes                                 |         |          |     |      |           |      |
 |           |                                            | Runic Juggernaut                                |         |          |     |      |           |      |
 |           | Samurai                                    | Bonus Proficiency (Samurai)                     |         |          |     |      |           |      |
-|           |                                            | Fighting Spirit                                 |         |          |     |      |           |      |
+|           |                                            | Fighting Spirit                                 |         |          | ☑   |      |           |      |
 |           |                                            | Elegant Courtier                                |         |          |     |      |           |      |
 |           |                                            | Tireless Spirit                                 |         |          |     |      |           |      |
 |           |                                            | Rapid Strike                                    |         |          |     |      |           |      |
 |           |                                            | Strength before Death                           |         |          |     |      |           |      |
-| Monk      | Class Features                             | Unarmored Defense (Monk)                        |         |          |     |      |           |      |
+| Monk      | Class Features                             | Unarmored Defense (Monk)                        |         | ☑        | ☑   |      |           |      |
 |           |                                            | Martial Arts                                    |         |          |     |      |           |      |
-|           |                                            | Ki                                              |         |          |     |      |           |      |
-|           |                                            | Unarmored Movement                              |         |          |     |      |           |      |
+|           |                                            | Ki                                              |         |          | ☑   |      |           |      |
+|           |                                            | Unarmored Movement                              |         | ☑        |     |      |           |      |
 |           |                                            | Dedicated Weapon                                |         |          |     |      |           |      |
 |           |                                            | Monastic Tradition                              |         |          |     |      |           |      |
-|           |                                            | Deflect Missiles                                | ☑       |          |     |      |           |      |
+|           |                                            | Deflect Missiles                                | ☑       |          |     |      |           | ☑    |
 |           |                                            | Ki-Fueled Attack                                |         |          |     |      |           |      |
-|           |                                            | Slow Fall                                       |         |          |     |      |           |      |
-|           |                                            | Quickened Healing                               |         |          |     |      |           |      |
+|           |                                            | Slow Fall                                       |         |          |     |      |           | ☑    |
+|           |                                            | Quickened Healing                               |         |          | ☑   |      |           |      |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
-|           |                                            | Stunning Strike                                 |         |          |     |      |           |      |
+|           |                                            | Patient Defense                                 |         |          | ☑   |      | ☑         |      |
+|           |                                            | Stunning Strike                                 |         |          | ☑   |      |           |      |
 |           |                                            | Quickened Healing                               |         |          |     |      |           |      |
 |           |                                            | Ki-Empowered Strikes                            |         |          |     |      |           |      |
-|           |                                            | Evasion (Monk)                                  |         |          |     |      |           |      |
-|           |                                            | Stillness of Mind                               |         |          |     |      |           |      |
-|           |                                            | Purity of Body                                  |         |          |     |      |           |      |
+|           |                                            | Evasion (Monk)                                  |         |          | ☑   |      |           |      |
+|           |                                            | Focused AIm                                     |         |          | ☑   |      |           |      |
+|           |                                            | Stillness of Mind                               |         |          | ☑   |      |           |      |
+|           |                                            | Purity of Body                                  |         | ☑        |     |      |           |      |
 |           |                                            | Tongue of the Sun and Moon                      |         |          |     |      |           |      |
-|           |                                            | Diamond Soul                                    |         |          |     |      |           |      |
+|           |                                            | Diamond Soul                                    |         | ☑        |     |      |           |      |
 |           |                                            | Timeless Body (Monk)                            |         |          |     |      |           |      |
-|           |                                            | Empty Body                                      |         |          |     |      |           |      |
+|           |                                            | Empty Body                                      |         | ☑        |     |      | ☑         |      |
 |           |                                            | Perfect Self                                    |         |          |     |      |           |      |
 |           | Way of Mercy                               | Implements of Mercy                             |         |          |     |      |           |      |
 |           |                                            | Hand of Healing                                 |         |          |     |      |           |      |
@@ -420,15 +422,15 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Physician’s Touch                               |         |          |     |      |           |      |
 |           |                                            | Flurry of Healing and Harm                      |         |          |     |      |           |      |
 |           |                                            | Hand of Ultimate Mercy                          |         |          |     |      |           |      |
-|           | Way of the Shadow                          | Shadow Arts                                     |         |          |     |      |           |      |
+|           | Way of the Shadow                          | Shadow Arts                                     |         |          | ☑   |      |           |      |
 |           |                                            | Shadow Step                                     |         |          |     |      |           |      |
 |           |                                            | Cloak of Shadows                                |         |          |     |      |           |      |
 |           |                                            | Opportunist                                     |         |          |     |      |           |      |
-|           | Way of the Ascendant Dragon                | Draconic Disciple                               |         |          |     |      |           |      |
-|           |                                            | Breath of the Dragon                            |         |          |     |      |           |      |
+|           | Way of the Ascendant Dragon                | Draconic Disciple                               |         |          | ☑   |      |           |      |
+|           |                                            | Breath of the Dragon                            |         |          | ☑   |      |           |      |
 |           |                                            | Wings Unfurled                                  |         |          |     |      |           |      |
 |           |                                            | Aspect of the Wyrm                              |         |          |     |      |           |      |
-|           |                                            | Ascendant Aspect                                |         |          |     |      |           |      |
+|           |                                            | Ascendant Aspect                                |         |          | ☑   |      |           |      |
 |           | Way of the Astral Self                     | Arms of the Astral Self                         |         |          |     |      |           |      |
 |           |                                            | Visage of the Astral Self                       |         |          |     |      |           |      |
 |           |                                            | Body of the Astral Self                         |         |          |     |      |           |      |
@@ -445,8 +447,8 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Intoxicated Frenzy                              |         |          |     |      |           |      |
 |           | Way of the Four Elements                   | Disciple of the Elements                        |         |          |     |      |           |      |
 |           |                                            | Elemental Disciplines                           |         |          |     |      |           |      |
-|           | Way of the Kensei                          | Path of the Kensei                              |         |          |     |      |           |      |
-|           |                                            | One with the Blade                              |         |          |     |      |           |      |
+|           | Way of the Kensei                          | Path of the Kensei                              |         |          |     |      |           | ☑    |
+|           |                                            | One with the Blade                              |         |          |     |      |           | ☑    |
 |           |                                            | Kensei Weapon                                   |         |          |     |      |           |      |
 |           |                                            | Sharpen the Blade                               |         |          |     |      |           |      |
 |           |                                            | Unerring Accuracy                               |         |          |     |      |           |      |
@@ -465,16 +467,16 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Paladin   | Class Features                             | Divine Sense                                    |         |          |     |      |           |      |
 |           |                                            | Lay on Hands                                    | ☑       |          |     |      |           |      |
 |           |                                            | Spellcasting (Paladin)                          |         |          |     |      |           |      |
-|           |                                            | Divine Smite                                    | ☑       |          |     |      |           |      |
+|           |                                            | Divine Smite                                    | ☑       |          | ☑   |      |           |      |
 |           |                                            | Additional Paladin Spells                       |         |          |     |      |           |      |
 |           |                                            | Divine Health                                   |         |          |     |      |           |      |
 |           |                                            | Sacred Oath                                     |         |          |     |      |           |      |
 |           |                                            | Channel Divinity (Paladin)                      |         |          |     |      |           |      |
 |           |                                            | Harness Divine Power                            |         |          |     |      |           |      |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
-|           |                                            | Aura of Protection                              | ☑       |          |     |      |           | ☑    |
-|           |                                            | Aura of Courage                                 | ☑       |          |     |      |           | ☑    |
-|           |                                            | Improved Divine Smite                           | ☑       |          |     |      |           |      |
+|           |                                            | Aura of Protection                              | ☑       |          | ☑   |      |           | ☑    |
+|           |                                            | Aura of Courage                                 | ☑       |          | ☑   |      |           | ☑    |
+|           |                                            | Improved Divine Smite                           | ☑       | ☑        |     |      |           |      |
 |           |                                            | Cleansing Touch                                 |         |          |     |      |           |      |
 |           |                                            | Aura Improvements                               |         |          |     |      |           |      |
 |           | Oath of Conquest                           | Channel Divinity: Conquering Presence           |         |          |     |      |           | ☑    |
@@ -483,16 +485,16 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Aura of Conquest                                |         |          |     |      |           | ☑    |
 |           |                                            | Scornful Rebuke                                 |         |          |     |      |           |      |
 |           |                                            | Invincible Conqueror                            |         |          |     |      |           |      |
-|           | Oath of Devotion                           | Channel Divinity: Sacred Weapon                 |         |          |     |      |           |      |
-|           |                                            | Channel Divinity: Turn the Unholy               |         |          |     |      |           |      |
+|           | Oath of Devotion                           | Channel Divinity: Sacred Weapon                 |         |          | ☑   |      | ☑         |      |
+|           |                                            | Channel Divinity: Turn the Unholy               |         |          |     |      | ☑         |      |
 |           |                                            | Oath Spells (Oath of Devotion)                  |         |          |     |      |           |      |
-|           |                                            | Aura of Devotion                                | ☑       |          |     |      |           | ☑    |
-|           |                                            | Purity of Spirit                                |         |          |     |      |           |      |
-|           |                                            | Holy Nimbus                                     |         |          |     |      |           |      |
-|           | Oath of Glory                              | Channel Divinity: Peerless Athlete              |         |          |     |      |           |      |
-|           |                                            | Channel Divinity: Inspiring Smite               |         |          |     |      |           |      |
+|           |                                            | Aura of Devotion                                | ☑       |          | ☑   |      |           | ☑    |
+|           |                                            | Purity of Spirit                                |         |          | ☑   |      |           |      |
+|           |                                            | Holy Nimbus                                     |         |          | ☑   |      |           |      |
+|           | Oath of Glory                              | Channel Divinity: Peerless Athlete              |         |          | ☑   |      |           |      |
+|           |                                            | Channel Divinity: Inspiring Smite               |         |          | ☑   |      |           |      |
 |           |                                            | Oath Spells (Oath of Glory)                     |         |          |     |      |           |      |
-|           |                                            | Aura of Alacrity                                |         |          |     |      |           |      |
+|           |                                            | Aura of Alacrity                                |         |          | ☑   |      |           |      |
 |           |                                            | Glorious Defense                                |         |          |     |      |           |      |
 |           |                                            | Living Legend                                   |         |          |     |      |           |      |
 |           | Oath of Redemption                         | Channel Divinity: Emissary of Peace             |         |          |     |      |           |      |
@@ -504,7 +506,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           | Oath of the Ancients                       | Channel Divinity: Nature's Wrath                |         |          |     |      |           |      |
 |           |                                            | Channel Divinity: Turn the Faithless            |         |          |     |      |           |      |
 |           |                                            | Oath Spells (Oath of the Ancients)              |         |          |     |      |           |      |
-|           |                                            | Aura of Warding                                 |         |          |     |      |           |      |
+|           |                                            | Aura of Warding                                 |         |          | ☑   |      |           |      |
 |           |                                            | Undying Sentinel                                |         |          |     |      |           |      |
 |           |                                            | Elder Champion                                  |         |          |     |      |           |      |
 |           | Oath of the Crown                          | Channel Divinity: Champion Challenge            |         |          |     |      |           |      |
@@ -540,7 +542,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Ranger    | Class Features                             | Favored Enemy                                   |         |          |     |      |           |      |
 |           |                                            | Natural Explorer                                |         |          |     |      |           |      |
 |           |                                            | Deft Explorer                                   |         |          |     |      |           |      |
-|           |                                            | Favored Foe                                     |         |          |     |      |           | ☑    |
+|           |                                            | Favored Foe                                     |         |          | ☑   |      |           | ☑    |
 |           |                                            | Spellcasting (Ranger)                           |         |          |     |      |           |      |
 |           |                                            | Spellcasting Focus                              |         |          |     |      |           |      |
 |           |                                            | Additional Ranger Spells                        |         |          |     |      |           |      |
@@ -554,22 +556,22 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Feral Senses                                    |         |          |     |      |           |      |
 |           |                                            | Foe Slayer                                      |         |          |     |      |           |      |
 |           | Beast Master                               | Ranger’s Companion                              |         |          |     |      |           |      |
-|           |                                            | Primal Companion                                |         |          |     |      |           |      |
+|           |                                            | Primal Companion                                |         |          | ☑   |      |           |      |
 |           |                                            | Exceptional Training                            |         |          |     |      |           |      |
 |           |                                            | Bestial Fury                                    |         |          |     |      |           |      |
 |           |                                            | Share Spells                                    |         |          |     |      |           |      |
 |           | Drakewarden                                | Draconic Gift                                   |         |          |     |      |           |      |
-|           |                                            | Drake Companion                                 |         |          |     |      |           |      |
+|           |                                            | Drake Companion                                 |         |          | ☑   |      |           |      |
 |           |                                            | Bond of Fang and Scale                          |         |          |     |      |           |      |
 |           |                                            | Drake's Breath                                  |         |          |     |      |           |      |
 |           |                                            | Perfected Bond                                  |         |          |     |      |           |      |
-|           | Fey Wanderer                               | Dreadful Strikes                                |         |          |     |      |           |      |
+|           | Fey Wanderer                               | Dreadful Strikes                                |         |          | ☑   |      |           |      |
 |           |                                            | Otherworldly Glamour                            |         |          |     |      |           |      |
 |           |                                            | Fey Wanderer Magic                              |         |          |     |      |           |      |
-|           |                                            | Beguiling Twist                                 |         |          |     |      |           |      |
+|           |                                            | Beguiling Twist                                 |         |          | ☑   |      |           |      |
 |           |                                            | Fey Reinforcements                              |         |          |     |      |           |      |
 |           |                                            | Misty Wanderer                                  |         |          |     |      |           |      |
-|           | Gloom Stalker                              | Dread Ambusher                                  |         |          |     |      |           |      |
+|           | Gloom Stalker                              | Dread Ambusher                                  |         |          | ☑   |      |           |      |
 |           |                                            | Umbral Sight                                    |         |          |     |      |           |      |
 |           |                                            | Gloom Stalker Magic                             |         |          |     |      |           |      |
 |           |                                            | Iron Mind                                       |         |          |     |      |           |      |
@@ -597,13 +599,13 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Mighty Swarm                                    |         |          |     |      |           |      |
 |           |                                            | Swarming Dispersal                              |         |          |     |      |           |      |
 | Rogue     | Class Features                             | Expertise (Rogue)                               |         |          |     |      |           |      |
-|           |                                            | Sneak Attack                                    | ☑       |          |     |      |           |      |
+|           |                                            | Sneak Attack                                    | ☑       |          | ☑   |      |           |      |
 |           |                                            | Thieves’ Cant                                   |         |          |     |      |           |      |
 |           |                                            | Cunning Action                                  |         |          |     |      |           |      |
 |           |                                            | Roguish Archetype                               |         |          |     |      |           |      |
-|           |                                            | Steady Aim                                      |         |          |     |      |           |      |
+|           |                                            | Steady Aim                                      |         |          |     |      |           | ☑    |
 |           |                                            | Uncanny Dodge                                   | ☑       |          |     |      |           |      |
-|           |                                            | Evasion (Rogue)                                 |         |          |     |      |           |      |
+|           |                                            | Evasion (Rogue)                                 |         |          | ☑   |      |           |      |
 |           |                                            | Reliable Talent                                 |         |          |     |      |           |      |
 |           |                                            | Blindsense                                      |         |          |     |      |           |      |
 |           |                                            | Slippery Mind                                   |         |          |     |      |           |      |
@@ -616,10 +618,10 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Death Strike                                    |         |          |     |      |           |      |
 |           | Inquisitive                                | Ear for Deceit                                  |         |          |     |      |           |      |
 |           |                                            | Eye for Detail                                  |         |          |     |      |           |      |
-|           |                                            | Insightful Fighting                             |         |          |     |      |           |      |
+|           |                                            | Insightful Fighting                             |         |          | ☑   |      |           |      |
 |           |                                            | Steady Eye                                      |         |          |     |      |           |      |
 |           |                                            | Unerring Eye                                    |         |          |     |      |           |      |
-|           |                                            | Eye for Weakness                                |         |          |     |      |           |      |
+|           |                                            | Eye for Weakness                                |         |          | ☑   |      |           |      |
 |           | Mastermind                                 | Soul of Deceit                                  |         |          |     |      |           |      |
 |           |                                            | Misdirection                                    |         |          |     |      |           |      |
 |           |                                            | Insightful Manipulator                          |         |          |     |      |           |      |
@@ -641,7 +643,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Psychic Veil                                    |         |          |     |      |           |      |
 |           |                                            | Rend Mind                                       |         |          |     |      |           |      |
 |           | Swashbuckler                               | Fancy Footwork                                  |         |          |     |      |           |      |
-|           |                                            | Rakish Audacity                                 | ☑       |          |     |      |           |      |
+|           |                                            | Rakish Audacity                                 | ☑       |          | ☑   |      |           |      |
 |           |                                            | Panache                                         |         |          |     |      |           |      |
 |           |                                            | Elegant Maneuver                                |         |          |     |      |           |      |
 |           |                                            | Master Duelist                                  |         |          |     |      |           |      |
@@ -653,7 +655,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Sorcerer  | Class Features                             | Spellcasting (Sorcerer)                         |         |          |     |      |           |      |
 |           |                                            | Sorcerous Origin                                |         |          |     |      |           |      |
 |           |                                            | Additional Sorcerer Spells                      |         |          |     |      |           |      |
-|           |                                            | Font of Magic                                   | ☑       |          |     |      |           |      |
+|           |                                            | Font of Magic                                   | ☑       |          | ☑   |      |           |      |
 |           |                                            | Metamagic                                       |         |          |     |      |           |      |
 |           |                                            | Metamagic Options                               |         |          |     |      |           |      |
 |           |                                            | Sorcerous Versatility                           |         |          |     |      |           |      |
@@ -671,23 +673,23 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Trance of Order                                 |         |          |     |      |           |      |
 |           |                                            | Clockwork Cavalcade                             |         |          |     |      |           |      |
 |           | Divine Soul                                | Divine Magic                                    |         |          |     |      |           |      |
-|           |                                            | Favored by the Gods                             |         |          |     |      |           |      |
+|           |                                            | Favored by the Gods                             |         |          | ☑   |      |           |      |
 |           |                                            | Empowered Healing                               |         |          |     |      |           |      |
 |           |                                            | Otherworldly Wings                              |         |          |     |      |           |      |
 |           |                                            | Unearthly Recovery                              |         |          |     |      |           |      |
-|           | Draconic Bloodline                         | Dragon Ancestor                                 |         |          |     |      |           |      |
-|           |                                            | Draconic Resilience                             |         |          |     |      |           |      |
+|           | Draconic Bloodline                         | Dragon Ancestor                                 |         | ☑        |     |      |           |      |
+|           |                                            | Draconic Resilience                             |         | ☑        |     |      |           |      |
 |           |                                            | Elemental Affinity                              |         |          |     |      |           |      |
-|           |                                            | Dragon Wings                                    |         |          |     |      |           |      |
+|           |                                            | Dragon Wings                                    |         | ☑        |     |      |           |      |
 |           |                                            | Draconic Presence                               |         |          |     |      |           |      |
 |           | Shadow Magic                               | Eyes of the Dark                                |         |          |     |      |           |      |
-|           |                                            | Strength of the Grave                           |         |          |     |      |           |      |
+|           |                                            | Strength of the Grave                           |         |          | ☑   |      |           |      |
 |           |                                            | Hound of Ill Omen                               |         |          |     |      |           |      |
 |           |                                            | Shadow Walk                                     |         |          |     |      |           |      |
 |           |                                            | Umbral Form                                     |         |          |     |      |           |      |
 |           | Storm Sorcery                              | Wind Speaker                                    |         |          |     |      |           |      |
 |           |                                            | Tempestuous Magic                               |         |          |     |      |           |      |
-|           |                                            | Heart of the Storm                              |         |          |     |      |           |      |
+|           |                                            | Heart of the Storm                              |         |          | ☑   |      |           |      |
 |           |                                            | Storm Guide                                     |         |          |     |      |           |      |
 |           |                                            | Storm’s Fury                                    |         |          |     |      |           |      |
 |           |                                            | Wind Soul                                       |         |          |     |      |           |      |
@@ -708,20 +710,20 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Mystic Arcanum (8th Level)                      |         |          |     |      |           |      |
 |           |                                            | Mystic Arcanum (9th Level)                      |         |          |     |      |           |      |
 |           |                                            | Eldritch Master                                 |         |          |     |      |           |      |
-|           | The Archfey                                | Fey Presence                                    |         |          |     |      |           |      |
+|           | The Archfey                                | Fey Presence                                    |         |          | ☑   |      |           |      |
 |           |                                            | Otherworldly Patron (The Archfey)               |         |          |     |      |           |      |
 |           |                                            | Expanded Spell List (The Archfey)               |         |          |     |      |           |      |
-|           |                                            | Misty Escape                                    |         |          |     |      |           |      |
+|           |                                            | Misty Escape                                    |         |          | ☑   |      |           |      |
 |           |                                            | Beguiling Defenses                              |         |          |     |      |           |      |
 |           |                                            | Dark Delirium                                   |         |          |     |      |           |      |
 |           | The Celestial                              | Bonus Cantrips (The Celestial)                  |         |          |     |      |           |      |
-|           |                                            | Healing Light                                   |         |          |     |      |           |      |
+|           |                                            | Healing Light                                   |         |          | ☑   |      |           |      |
 |           |                                            | Otherworldly Patron (The Celestial)             |         |          |     |      |           |      |
 |           |                                            | Expanded Spell List (The Celestial)             |         |          |     |      |           |      |
-|           |                                            | Radiant Soul                                    |         |          |     |      |           |      |
+|           |                                            | Radiant Soul                                    |         |          | ☑   |      |           |      |
 |           |                                            | Celestial Resilience                            |         |          |     |      |           |      |
 |           |                                            | Searing Vengeance                               |         |          |     |      |           |      |
-|           | The Fathomless                             | Tentacle of the Deeps                           |         |          |     |      |           |      |
+|           | The Fathomless                             | Tentacle of the Deeps                           |         |          | ☑   |      |           |      |
 |           |                                            | Gift of the Sea                                 |         |          |     |      |           |      |
 |           |                                            | Otherworldly Patron (The Fathomless)            |         |          |     |      |           |      |
 |           |                                            | Expanded Spell List (The Fathomless)            |         |          |     |      |           |      |
@@ -729,17 +731,17 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Guardian Coil                                   |         |          |     |      |           |      |
 |           |                                            | Grasping Tentacles                              |         |          |     |      |           |      |
 |           |                                            | Fathomless Plunge                               |         |          |     |      |           |      |
-|           | The Fiend                                  | Dark One’s Blessing                             |         |          |     |      |           |      |
+|           | The Fiend                                  | Dark One’s Blessing                             |         | ☑        | ☑   |      |           |      |
 |           |                                            | Otherworldly Patron (The Fiend)                 |         |          |     |      |           |      |
 |           |                                            | Expanded Spell List (The Fiend)                 |         |          |     |      |           |      |
-|           |                                            | Dark One’s Own Luck                             |         |          |     |      |           | ☑    |
-|           |                                            | Fiendish Resilience                             |         |          |     |      |           |      |
+|           |                                            | Dark One’s Own Luck                             |         |          | ☑   |      |           | ☑    |
+|           |                                            | Fiendish Resilience                             |         | ☑        |     |      |           |      |
 |           |                                            | Hurl Through Hell                               |         |          |     |      |           |      |
 |           | The Genie                                  | Genie Kind                                      |         |          |     |      |           |      |
-|           |                                            | Genie’s Vessel                                  |         |          |     |      |           |      |
+|           |                                            | Genie’s Vessel                                  |         |          | ☑   |      |           |      |
 |           |                                            | Otherworldly Patron (The Genie)                 |         |          |     |      |           |      |
 |           |                                            | Expanded Spell List (The Genie)                 |         |          |     |      |           |      |
-|           |                                            | Elemental Gift                                  |         |          |     |      |           |      |
+|           |                                            | Elemental Gift                                  |         |          | ☑   |      |           |      |
 |           |                                            | Sanctuary Vessel                                |         |          |     |      |           |      |
 |           |                                            | Limited Wish                                    |         |          |     |      |           |      |
 |           | The Great Old One                          | Awakened Mind                                   |         |          |     |      |           |      |
@@ -748,17 +750,17 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Entropic Ward                                   |         |          |     |      |           |      |
 |           |                                            | Thought Shield                                  |         |          |     |      |           |      |
 |           |                                            | Create Thrall                                   |         |          |     |      |           |      |
-|           | The Hexblade                               | Hexblade’s Curse                                |         |          |     |      |           |      |
+|           | The Hexblade                               | Hexblade’s Curse                                |         |          | ☑   |      |           |      |
 |           |                                            | Hex Warrior                                     |         |          |     |      |           |      |
 |           |                                            | Otherworldly Patron (The Hexblade)              |         |          |     |      |           |      |
 |           |                                            | Expanded Spell List (The Hexblade)              |         |          |     |      |           |      |
 |           |                                            | Accursed Specter                                |         |          |     |      |           |      |
 |           |                                            | Armor of Hexes                                  |         |          |     |      |           |      |
 |           |                                            | Master of Hexes                                 |         |          |     |      |           |      |
-|           | The Undead                                 | Form of Dread                                   |         |          |     |      |           |      |
+|           | The Undead                                 | Form of Dread                                   |         |          | ☑   |      |           |      |
 |           |                                            | Otherworldly Patron (The Undead)                |         |          |     |      |           |      |
 |           |                                            | Expanded Spell List (The Undead)                |         |          |     |      |           |      |
-|           |                                            | Grave Touched                                   |         |          |     |      |           |      |
+|           |                                            | Grave Touched                                   |         |          | ☑   |      |           |      |
 |           |                                            | Necrotic Husk                                   |         |          |     |      |           |      |
 |           |                                            | Spirit Projection                               |         |          |     |      |           |      |
 |           | The Undying                                | Among the Dead                                  |         |          |     |      |           |      |
@@ -789,13 +791,13 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Violent Attraction                              |         |          |     |      |           |      |
 |           |                                            | Event Horizon                                   |         |          |     |      |           |      |
 |           | Order of Scribes                           | Wizardly Quill                                  |         |          |     |      |           |      |
-|           |                                            | Awakened Spellbook                              |         |          |     |      |           |      |
-|           |                                            | Manifest Mind                                   |         |          |     |      |           |      |
+|           |                                            | Awakened Spellbook                              |         |          | ☑   |      |           |      |
+|           |                                            | Manifest Mind                                   |         |          | ☑   |      |           |      |
 |           |                                            | Master Scrivener                                |         |          |     |      |           |      |
 |           |                                            | One with the Word                               |         |          |     |      |           |      |
 |           | School of Abjuration                       | Abjuration Savant                               |         |          |     |      |           |      |
-|           |                                            | Arcane Ward                                     | ☑       |          |     |      |           | ☑    |
-|           |                                            | Projected Ward                                  |         |          |     |      |           |      |
+|           |                                            | Arcane Ward                                     | ☑       |          | ☑   |      |           | ☑    |
+|           |                                            | Projected Ward                                  |         |          | ☑   |      |           |      |
 |           |                                            | Improved Abjuration                             |         |          |     |      |           |      |
 |           |                                            | Spell Resistance                                |         |          |     |      |           |      |
 |           | School of Conjuration                      | Conjuration Savant                              |         |          |     |      |           |      |
@@ -805,7 +807,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Durable Summons                                 |         |          |     |      |           |      |
 |           | School of Divination                       | Divination Savant                               |         |          |     |      |           |      |
 |           |                                            | Portent                                         |         |          |     |      |           |      |
-|           |                                            | Expert Divination                               |         |          |     |      |           |      |
+|           |                                            | Expert Divination                               |         |          | ☑   |      |           |      |
 |           |                                            | The Third Eye                                   |         |          |     |      |           |      |
 |           |                                            | Greater Portent                                 |         |          |     |      |           |      |
 |           | School of Enchantment                      | Enchantment Savant                              |         |          |     |      |           |      |
@@ -814,18 +816,18 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Split Enchantment                               |         |          |     |      |           |      |
 |           |                                            | Alter Memories                                  |         |          |     |      |           |      |
 |           | School of Evocation                        | Evocation Savant                                |         |          |     |      |           |      |
-|           |                                            | Sculpt Spells                                   |         |          |     |      |           |      |
-|           |                                            | Potent Cantrip                                  |         |          |     |      |           |      |
-|           |                                            | Empowered Evocation                             |         |          |     |      |           |      |
-|           |                                            | Overchannel                                     |         |          |     |      |           |      |
+|           |                                            | Sculpt Spells                                   |         |          | ☑   |      |           |      |
+|           |                                            | Potent Cantrip                                  |         |          | ☑   |      |           |      |
+|           |                                            | Empowered Evocation                             |         |          | ☑   |      |           |      |
+|           |                                            | Overchannel                                     |         |          | ☑   |      |           |      |
 |           | School of Illusion                         | Illusion Savant                                 |         |          |     |      |           |      |
 |           |                                            | Improved Minor Illusion                         |         |          |     |      |           |      |
 |           |                                            | Malleable Illusions                             |         |          |     |      |           |      |
 |           |                                            | Illusory Self                                   |         |          |     |      |           |      |
 |           |                                            | Illusory Reality                                |         |          |     |      |           |      |
 |           | School of Necromancy                       | Necromancy Savant                               |         |          |     |      |           |      |
-|           |                                            | Grim Harvest                                    |         |          |     |      |           |      |
-|           |                                            | Undead Thralls                                  |         |          |     |      |           |      |
+|           |                                            | Grim Harvest                                    |         |          | ☑   |      |           |      |
+|           |                                            | Undead Thralls                                  |         |          | ☑   |      |           |      |
 |           |                                            | Inured to Undeath                               |         |          |     |      |           |      |
 |           |                                            | Command Undead                                  |         |          |     |      |           |      |
 |           | School of Transmutation                    | Transmutation Savant                            |         |          |     |      |           |      |
@@ -836,7 +838,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           | School of War Magic                        | Arcane Deflection                               |         |          |     |      |           |      |
 |           |                                            | Tactical Wit                                    |         |          |     |      |           |      |
 |           |                                            | Power Surge                                     |         |          |     |      |           |      |
-|           |                                            | Durable Magic                                   |         |          |     |      |           |      |
+|           |                                            | Durable Magic                                   |         |          | ☑   |      |           |      |
 |           |                                            | Deflecting Shroud                               |         |          |     |      |           |      |
 | Options   | Ki Options - Monk                          | Deflect Missiles                                |         |          |     |      |           |      |
 |           |                                            | Diamond Soul                                    |         |          |     |      |           |      |
@@ -844,11 +846,11 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Ki: Flurry of Blows                             |         |          |     |      |           |      |
 |           |                                            | Quickened Healing                               |         |          |     |      |           |      |
 |           |                                            | Focused Aim                                     |         |          |     |      |           |      |
-|           |                                            | Ki: Patient Defense                             |         |          |     |      |           |      |
+|           |                                            | Ki: Patient Defense                             |         |          |     |      | ☑         |      |
 |           |                                            | Ki: Step of the Wind                            |         |          |     |      |           |      |
 |           |                                            | Stunning Strike                                 |         |          |     |      |           |      |
 |           |                                            | Ki: Deflect Missiles Attack                     |         |          |     |      |           |      |
-|           | Eldritch Invocations - Warlock             | Invocation: Agonizing Blast                     |         |          |     |      |           |      |
+|           | Eldritch Invocations - Warlock             | Invocation: Agonizing Blast                     |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Armor of Shadows                    |         |          |     |      |           |      |
 |           |                                            | Invocation: Ascendant Step                      |         |          |     |      |           |      |
 |           |                                            | Invocation: Aspect of the Moon                  |         |          |     |      |           |      |
@@ -859,13 +861,13 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Invocation: Book of Ancient Secrets             |         |          |     |      |           |      |
 |           |                                            | Invocation: Chains of Carceri                   |         |          |     |      |           |      |
 |           |                                            | Invocation: Cloak of Flies                      |         |          |     |      |           |      |
-|           |                                            | Invocation: Devil's Sight                       |         |          |     |      |           |      |
+|           |                                            | Invocation: Devil's Sight                       |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Dreadful Word                       |         |          |     |      |           |      |
 |           |                                            | Invocation: Eldritch Mind                       |         |          |     |      |           |      |
 |           |                                            | Invocation: Eldritch Sight                      |         |          |     |      |           |      |
-|           |                                            | Invocation: Eldritch Smite                      |         |          |     |      |           |      |
+|           |                                            | Invocation: Eldritch Smite                      |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Eldritch Spear                      |         |          |     |      |           |      |
-|           |                                            | Invocation: Eyes of the Rune Keeper             |         |          |     |      |           |      |
+|           |                                            | Invocation: Eyes of the Rune Keeper             |         | ☑        |     |      |           |      |
 |           |                                            | Invocation: Far Scribe                          |         |          |     |      |           |      |
 |           |                                            | Invocation: Fiendish Vigor                      |         |          |     |      |           |      |
 |           |                                            | Invocation: Gaze of Two Minds                   |         |          |     |      |           |      |
@@ -873,23 +875,23 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Invocation: Gift of the Depths                  |         |          |     |      |           |      |
 |           |                                            | Invocation: Gift of the Ever-Living Ones        |         |          |     |      |           |      |
 |           |                                            | Invocation: Gift of the Protectors              |         |          |     |      |           |      |
-|           |                                            | Invocation: Grasp of Hadar                      |         |          |     |      |           |      |
+|           |                                            | Invocation: Grasp of Hadar                      |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Improved Pact Weapon                |         |          |     |      |           |      |
-|           |                                            | Invocation: Investment of the Chain Master      |         |          |     |      |           |      |
+|           |                                            | Invocation: Investment of the Chain Master      |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Lance of Lethargy                   |         |          |     |      |           |      |
 |           |                                            | Invocation: Lifedrinker                         |         |          |     |      |           |      |
-|           |                                            | Invocation: Maddening Hex                       |         |          |     |      |           |      |
+|           |                                            | Invocation: Maddening Hex                       |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Mask of Many Faces                  |         |          |     |      |           |      |
 |           |                                            | Invocation: Master of Myriad Forms              |         |          |     |      |           |      |
 |           |                                            | Invocation: Minions of Chaos                    |         |          |     |      |           |      |
 |           |                                            | Invocation: Mire the Mind                       |         |          |     |      |           |      |
 |           |                                            | Invocation: Misty Visions                       |         |          |     |      |           |      |
-|           |                                            | Invocation: One with Shadows                    |         |          |     |      |           |      |
+|           |                                            | Invocation: One with Shadows                    |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Otherworldly Leap                   |         |          |     |      |           |      |
 |           |                                            | Invocation: Protection of the Talisman          |         |          |     |      |           |      |
 |           |                                            | Invocation: Rebuke of the Talisman              |         |          |     |      |           |      |
-|           |                                            | Invocation: Relentless Hex                      |         |          |     |      |           |      |
-|           |                                            | Invocation: Repelling Blast                     |         |          |     |      |           |      |
+|           |                                            | Invocation: Relentless Hex                      |         |          | ☑   |      |           |      |
+|           |                                            | Invocation: Repelling Blast                     |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Sculptor of Flesh                   |         |          |     |      |           |      |
 |           |                                            | Invocation: Shroud of Shadow                    |         |          |     |      |           |      |
 |           |                                            | Invocation: Sign of Ill Omen                    |         |          |     |      |           |      |
@@ -982,16 +984,16 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Stone Rune                                      |         |          |     |      |           |      |
 |           |                                            | Hill Rune                                       |         |          |     |      |           |      |
 |           |                                            | Storm Rune                                      |         |          |     |      |           |      |
-|           | Metamagic Options - Sorcerer               | Metamagic: Careful Spell                        |         |          |     |      |           |      |
+|           | Metamagic Options - Sorcerer               | Metamagic: Careful Spell                        |         |          | ☑   |      |           |      |
 |           |                                            | Metamagic: Distant Spell                        |         |          |     |      |           |      |
-|           |                                            | Metamagic: Empowered Spell                      |         |          |     |      |           |      |
+|           |                                            | Metamagic: Empowered Spell                      |         |          | ☑   |      |           |      |
 |           |                                            | Metamagic: Extended Spell                       |         |          |     |      |           |      |
-|           |                                            | Metamagic: Heightened Spell                     |         |          |     |      |           |      |
+|           |                                            | Metamagic: Heightened Spell                     |         |          | ☑   |      |           |      |
 |           |                                            | Metamagic: Quickened Spell                      | ☑       |          |     |      |           |      |
-|           |                                            | Metamagic: Seeking Spell                        |         |          |     |      |           |      |
+|           |                                            | Metamagic: Seeking Spell                        |         |          | ☑   |      |           |      |
 |           |                                            | Metamagic: Subtle Spell                         |         |          |     |      |           |      |
-|           |                                            | Metamagic: Transmuted Spell                     |         |          |     |      |           |      |
-|           |                                            | Metamagic: Twinned Spell                        | ☑       |          |     |      |           |      |
+|           |                                            | Metamagic: Transmuted Spell                     |         |          | ☑   |      |           |      |
+|           |                                            | Metamagic: Twinned Spell                        | ☑       |          | ☑   |      |           |      |
 |           | Pact Boons - Warlock                       | Pact Boon: Pact of the Blade                    |         |          |     |      |           |      |
 |           |                                            | Pact Boon: Pact of the Chain                    |         |          |     |      |           |      |
 |           |                                            | Pact Boon: Pact of the Talisman                 |         |          |     |      |           |      |
@@ -1030,9 +1032,9 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Formulas: Shielded                              |         |          |     |      |           |      |
 |           |                                            | Formulas: Unbreakable                           |         |          |     |      |           |      |
 |           |                                            | Formulas: Vermillion                            |         |          |     |      |           |      |
-|           | Fighting Styles                            | Fighting Style: Archery                         |         |          |     |      |           |      |
+|           | Fighting Styles                            | Fighting Style: Archery                         |         | ☑        |     |      |           |      |
 |           |                                            | Fighting Style: Blind Fighting                  |         |          |     |      |           |      |
-|           |                                            | Fighting Style: Defense                         |         |          |     |      |           |      |
+|           |                                            | Fighting Style: Defense                         |         | ☑        |     |      |           |      |
 |           |                                            | Fighting Style: Dueling                         |         |          |     |      |           |      |
 |           |                                            | Fighting Style: Great Weapon Fighting           |         |          |     |      |           |      |
 |           |                                            | Fighting Style: Interception                    |         |          |     |      |           | ☑    |
@@ -1042,4 +1044,4 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Fighting Style: Two-Weapon Fighting             |         |          |     |      |           |      |
 |           |                                            | Fighting Style: Unarmed Fighting                |         |          |     |      |           |      |
 |           |                                            | Fighting Style: Druidic Warrior                 |         |          |     |      |           |      |
-|           |                                            | Fighting Style: Blessed Warrior                 |         |          |     |      |           |     |
+|           |                                            | Fighting Style: Blessed Warrior                 |         |          |     |      |           |
