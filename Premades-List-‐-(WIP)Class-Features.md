@@ -483,7 +483,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Channel Divinity: Guided Strike                 |         |          |     |      |           |      |
 |           |                                            | Oath Spells (Oath of Conquest)                  |         |          |     |      |           |      |
 |           |                                            | Aura of Conquest                                |         |          |     |      |           | ☑    |
-|           |                                            | Scornful Rebuke                                 |         |          |     |      |           |      |
+|           |                                            | Scornful Rebuke                                 |         |          |     |      |           | ☑    |
 |           |                                            | Invincible Conqueror                            |         |          |     |      |           |      |
 |           | Oath of Devotion                           | Channel Divinity: Sacred Weapon                 |         |          | ☑   |      | ☑         |      |
 |           |                                            | Channel Divinity: Turn the Unholy               |         |          |     |      | ☑         |      |
@@ -540,7 +540,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Supernatural Resistance                         |         |          |     |      |           |      |
 |           |                                            | Dread Lord                                      |         |          |     |      |           |      |
 | Ranger    | Class Features                             | Favored Enemy                                   |         |          |     |      |           |      |
-|           |                                            | Natural Explorer                                |         |          |     |      |           |      |
+|           |                                            | Natural Explorer                                |         |          |     |      |           | ☑    |
 |           |                                            | Deft Explorer                                   |         |          |     |      |           |      |
 |           |                                            | Favored Foe                                     |         |          | ☑   |      |           | ☑    |
 |           |                                            | Spellcasting (Ranger)                           |         |          |     |      |           |      |
@@ -610,7 +610,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Blindsense                                      |         |          |     |      |           |      |
 |           |                                            | Slippery Mind                                   |         |          |     |      |           |      |
 |           |                                            | Elusive                                         |         |          |     |      |           |      |
-|           |                                            | Stroke of Luck                                  |         |          |     |      |           |      |
+|           |                                            | Stroke of Luck                                  |         |          |     |      |           | ☑    |
 |           | Assassin                                   | Assassinate                                     |         |          |     |      |           |      |
 |           |                                            | Bonus Proficiencies (Assassin)                  |         |          |     |      |           |      |
 |           |                                            | Infiltration Expertise                          |         |          |     |      |           |      |
