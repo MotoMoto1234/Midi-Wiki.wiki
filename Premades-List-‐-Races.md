@@ -24,7 +24,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Race                              | MidiQOL | Midi SRD | CPR  | DDBI | DfredsCE | PISS |
 | --------------------------------- | ------- | -------- | ---- | ---- | -------- | ---- |
-|                                   | 33      | 0        | 52   | 197  | 4        | 3    |
+|                                   | 33      | 0        | 54   | 197  | 4        | 4    |
 | Generics                          |         |          |      |      |          |      |
 | \-Darkvision                      | ☑       |          |      | ☑    | ☑        |      |
 | \-Darkvision(120)                 |         |          |      | ☑    |          |      |
@@ -62,7 +62,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Bugbear(MotM)                     |         |          |      |      |          |      |
 | \-Darkvision                      | ☑       |          |      | ☑    |          |      |
 | \-Fey Ancestry                    |         |          | ☑    |      |          |      |
-| \-Long-Limbed                     |         |          |      |      |          |      |
+| \-Long-Limbed                     |         |          |      |      |          | ☑    |
 | \-Powerful Build                  |         |          |      | ☑    |          |      |
 | \-Sneaky                          |         |          |      | ☑    |          |      |
 | \-Surprise Attack                 |         |          |      |      |          |      |
@@ -177,12 +177,12 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Firearm Mastery                 |         |          |      |      |          |      |
 | \-Hippo Build                     |         |          |      | ☑    |          |      |
 | Githyanki                         |         |          |      |      |          |      |
-| \-Astral Knowledge                |         |          |      | ☑    |          |      |
+| \-Astral Knowledge                |         |          | ☑    | ☑    |          |      |
 | \-Githyanki Psionics              |         |          |      | ☑    |          |      |
 | \-Psychic Resilience              |         |          |      | ☑    |          |      |
 | Githzerai                         |         |          |      |      |          |      |
 | \-Githzerai Psionics              |         |          |      | ☑    |          |      |
-| \-Mental Discipline               |         |          |      |      |          |      |
+| \-Mental Discipline               |         |          | ☑    |      |          |      |
 | \-Psychic Resilience              |         |          |      | ☑    |          |      |
 | Gnome, Rock                       |         |          |      |      |          |      |
 | \-Gnome Cunning                   |         |          | ☑    |      |          |      |
