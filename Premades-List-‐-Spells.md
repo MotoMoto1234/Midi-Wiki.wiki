@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	119	|	135	|	76	|	35	|
+|	SPELLS	|	22	|	79	|	123	|	135	|	76	|	36	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|
 |	Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
@@ -274,7 +274,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Hunter's Mark	|	☑	|		|	☑	|		|	☑	|		|
 |	Hypnotic Pattern	|		|	☑	|	☑	|		|		|		|
 |	Ice Knife	|		|		|		|	☑	|		|		|
-|	Ice Storm	|		|		|		|	☑	|		|		|
+|	Ice Storm	|		|		|	☑	|	☑	|		|		|
 |	Id Insinuation	|		|		|		|		|		|	☑	|
 |	Identify	|		|		|		|		|		|	☑	|
 |	Illusory Dragon	|		|		|		|		|		|		|
@@ -348,7 +348,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Minor Illusion	|		|		|		|		|		|		|
 |	Mirage Arcane	|		|		|		|		|		|		|
 |	Mirror Image	|		|		|	☑	|	☑	|	☑	|		|
-|	Mislead	|		|		|		|		|		|		|
+|	Mislead	|		|		|		|		|		|	☑	|
 |	Misty Step	|		|	☑	|	☑	|	☑	|		|		|
 |	Modify Memory	|		|		|		|		|		|		|
 |	Mold earth	|		|		|		|		|		|		|
@@ -414,6 +414,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Resurrection	|		|		|		|		|		|		|
 |	Reverse Gravity	|		|		|		|		|		|		|
 |	Revivify	|		|		|		|		|		|		|
+|	Rime's Binding Ice	|		|		|	☑	|		|		|		|
 |	Rope Trick	|		|		|		|		|		|		|
 |	Sacred Flame	|		|		|		|		|		|		|
 |	Sanctuary	|		|		|	☑	|	☑	|		|		|
@@ -421,7 +422,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Scatter	|		|		|		|		|		|		|
 |	Scorching Ray	|		|		|	☑	|		|		|		|
 |	Scrying	|		|		|		|		|		|		|
-|	Searing Smite	|		|		|		|		|		|		|
+|	Searing Smite	|		|		|	☑	|		|		|		|
 |	Secret Chest	|		|		|		|		|		|		|
 |	See invisibility	|		|		|		|		|		|		|
 |	Seeming	|		|		|		|		|		|		|
@@ -502,7 +503,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Thorn Whip	|		|		|	☑	|		|		|		|
 |	Thunder Step	|		|		|	☑	|		|		|		|
 |	Thunderclap	|		|		|		|	☑	|		|		|
-|	Thunderous Smite	|		|		|		|	☑	|		|		|
+|	Thunderous Smite	|		|		|	☑	|	☑	|		|		|
 |	Thunderwave	|		|		|	☑	|		|		|		|
 |	Tidal Wave	|		|		|	☑	|	☑	|		|		|
 |	Time Ravage	|		|		|		|		|		|		|
