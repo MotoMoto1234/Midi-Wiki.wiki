@@ -609,7 +609,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Reliable Talent                                 |         |          |     |      |           |      |
 |           |                                            | Blindsense                                      |         |          |     |      |           |      |
 |           |                                            | Slippery Mind                                   |         |          |     |      |           |      |
-|           |                                            | Elusive                                         |         |          |     |      |           |      |
+|           |                                            | Elusive                                         |         |          |     |      |           | ☑    |
 |           |                                            | Stroke of Luck                                  |         |          |     |      |           | ☑    |
 |           | Assassin                                   | Assassinate                                     |         |          |     |      |           |      |
 |           |                                            | Bonus Proficiencies (Assassin)                  |         |          |     |      |           |      |
