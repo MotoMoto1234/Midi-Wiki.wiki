@@ -67,3 +67,5 @@ Note: You can't get the filepath without first unlocking the CPR action compendi
 
 10. Right click the newly created category, in that window click the white field and scroll down till you see your "Generic Actions" compendium or whatever you named the compendium in step 6  
 ![image](https://user-images.githubusercontent.com/116308065/236976657-693019f9-efc0-43b9-8135-e4abc3cbcce9.png)  
+
+Addendum:  You also need to set player permissions to the Generic Actions Compendium.  
