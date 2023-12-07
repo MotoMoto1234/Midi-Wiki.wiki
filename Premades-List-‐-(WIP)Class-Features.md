@@ -40,8 +40,8 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Tool Proficiency (Alchemist)                    |         |          |     |      |           |      |
 |           |                                            | Alchemist Spells                                |         |          |     |      |           |      |
 |           |                                            | Alchemical Savant                               |         |          | ☑   |      |           |      |
-|           |                                            | Restorative Reagents                            |         |          |     |      |           |      |
-|           |                                            | Chemical Mastery                                |         |          |     |      |           |      |
+|           |                                            | Restorative Reagents                            |         |          |     | ☑    |           |      |
+|           |                                            | Chemical Mastery                                |         |          |     | ☑    |           |      |
 |           | Armorer                                    | Armor Model                                     |         |          |     |      |           |      |
 |           |                                            | Arcane Armor                                    |         |          | ☑   |      |           |      |
 |           |                                            | Armorer Spells                                  |         |          |     |      |           |      |
@@ -109,10 +109,10 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Zealous Presence                                |         |          | ☑   |      |           |      |
 |           |                                            | Rage beyond Death                               |         |          |     |      |           | ☑    |
 |           | Path of Wild Magic                         | Magic Awareness                                 |         |          |     |      |           |      |
-|           |                                            | Wild Surge                                      |         |          |     |      |           |      |
-|           |                                            | Bolstering Magic                                |         |          |     |      |           |      |
-|           |                                            | Unstable Backlash                               |         |          |     |      |           |      |
-|           |                                            | Controlled Surge                                |         |          |     |      |           |      |
+|           |                                            | Wild Surge                                      |         |          | ☑   |      |           |      |
+|           |                                            | Bolstering Magic                                |         |          | ☑   |      |           |      |
+|           |                                            | Unstable Backlash                               |         |          | ☑   |      |           |      |
+|           |                                            | Controlled Surge                                |         |          | ☑   |      |           |      |
 | Bard      | Class Features                             | Spellcasting (Bard)                             |         |          |     |      |           |      |
 |           |                                            | Bardic Inspiration                              | ☑       |          | ☑   |      | ☑         |      |
 |           |                                            | Additional Bard Spells                          |         |          |     |      |           |      |
