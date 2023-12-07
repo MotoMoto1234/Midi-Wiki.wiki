@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	123	|	135	|	76	|	36	|
+|	SPELLS	|	22	|	79	|	125	|	135	|	76	|	41	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|
 |	Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
@@ -79,6 +79,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Blur	|		|		|		|	☑	|	☑	|		|
 |	Bones of the Earth	|		|		|		|		|		|		|
 |	Booming Blade	|		|		|	☑	|	☑	|		|		|
+|	Borrowed Knowledge	|		|		|	☑	|		|		|	☑	|
 |	Branding Smite	|	☑	|		|		|	☑	|		|		|
 |	Burning Hands	|		|		|	☑	|		|		|		|
 |	Call Lightning	|		|	☑	|	☑	|		|		|		|
@@ -179,7 +180,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Elemental Weapon	|		|		|		|	☑	|		|		|
 |	Encode Thoughts	|		|		|		|		|		|		|
 |	Enemies Abound	|		|		|		|		|		|	☑	|
-|	Enervation	|		|		|		|		|		|		|
+|	Enervation	|		|		|		|		|		|	☑	|
 |	Enhance Ability	|		|	☑	|		|	☑	|	☑	|		|
 |	Enlarge/Reduce	|		|	☑	|	☑	|	☑	|	☑	|		|
 |	Ensnaring Strike	|		|		|		|	☑	|		|		|
@@ -356,7 +357,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	M's Faithful Hound	|		|		|		|		|		|		|
 |	M's Magnificent Mansion	|		|		|		|		|		|		|
 |	M's Private Sanctum	|		|		|		|		|		|		|
-|	M's Sword	|		|		|		|	☑	|		|		|
+|	M's Sword	|		|		|		|	☑	|		|	☑	|
 |	Motivational Speech	|		|		|		|		|		|	☑	|
 |	Move Earth	|		|		|		|		|		|		|
 |	Nathair's Mischief	|		|		|		|	☑	|		|		|
@@ -379,7 +380,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Polymorph	|		|		|		|	☑	|		|		|
 |	Power Word Heal	|		|		|		|		|		|		|
 |	Power Word Kill	|		|		|		|		|		|		|
-|	Power Word Pain	|		|		|		|		|		|		|
+|	Power Word Pain	|		|		|		|		|		|	☑	|
 |	Power Word Stun	|	☑	|		|		|		|		|		|
 |	Prayer of Healing	|		|		|		|		|		|		|
 |	Prestidigitation	|		|		|		|		|		|		|
@@ -419,7 +420,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Sacred Flame	|		|		|		|		|		|		|
 |	Sanctuary	|		|		|	☑	|	☑	|		|		|
 |	Sapping Sting	|		|		|	☑	|		|		|		|
-|	Scatter	|		|		|		|		|		|		|
+|	Scatter	|		|		|		|		|		|	☑	|
 |	Scorching Ray	|		|		|	☑	|		|		|		|
 |	Scrying	|		|		|		|		|		|		|
 |	Searing Smite	|		|		|	☑	|		|		|		|
@@ -441,7 +442,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Silence	|		|		|		|	☑	|		|	☑	|
 |	Silent Image	|		|		|		|		|		|		|
 |	Simulacrum	|		|		|		|		|		|		|
-|	Skill Empowerment	|		|		|		|		|		|		|
+|	Skill Empowerment	|		|		|	☑	|		|		|		|
 |	Skywrite	|		|		|		|		|		|		|
 |	Sleep	|		|		|		|	☑	|		|	☑	|
 |	Sleet Storm	|		|		|		|		|		|		|
