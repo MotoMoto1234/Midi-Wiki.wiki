@@ -48,7 +48,7 @@ target.attributes.hp.value !== target.attributes.hp.max
 //true if current hp is not equal to max hp.
 ```
 ```js
-target.effects.some(eff=>eff.getFlag("core","statusId") === CONFIG.statusEffects.find(eff=>eff.label === CONFIG.DND5E.conditionTypes.blinded).id) 
+target.effects.some(e=>e.name == 'EffectNameHere' && !e.disabled)  
 //true if the target has the Blinded Status Effect, no matter which module you use to set it up. ~ I think it should work :D 
 ```
 ```js
