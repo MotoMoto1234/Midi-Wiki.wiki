@@ -24,7 +24,7 @@ raceOrType.includes("undead")
 Any of the following can have "target." or "source."  
 
 ```js
-!target.effects.some(eff=>eff.label.toLowerCase().includes('blind'))  
+!target.effects.some(eff=>eff.name.toLowerCase().includes('blind'))  
 //true if target does not have an effect with the word blind in it  
 ```
 ```js
@@ -36,7 +36,7 @@ target.attributes.hp.value < attributes.hp.max/2
 //true if current hp is lower than 1/2 max
 ```
 ```js
-effects.some(eff=>eff.label==="Fighting Style: Defense")
+effects.some(eff=>eff.name==="Fighting Style: Defense")
 //this returns true if the actor has an AE named Fighting Style: Defense.
 ```
 ```js
