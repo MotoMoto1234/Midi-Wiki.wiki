@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	125	|	135	|	76	|	43	|
+|	SPELLS	|	22	|	79	|	125	|	136	|	76	|	43	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|
 |	Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
@@ -272,7 +272,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Holy Aura	|		|	☑	|		|	☑	|	☑	|	☑	|
 |	Holy Weapon	|		|		|	☑	|		|		|		|
 |	Hunger of Hadar	|		|		|	☑	|		|		|	☑	|
-|	Hunter's Mark	|	☑	|		|	☑	|		|	☑	|		|
+|	Hunter's Mark	|	☑	|		|	☑	|	☑	|	☑	|		|
 |	Hypnotic Pattern	|		|	☑	|	☑	|		|		|		|
 |	Ice Knife	|		|		|		|	☑	|		|		|
 |	Ice Storm	|		|		|	☑	|	☑	|		|		|
