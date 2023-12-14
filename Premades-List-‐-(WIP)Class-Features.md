@@ -30,7 +30,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Infuse Item                                     |         |          |     |      |           |      |
 |           |                                            | Artificer Specialist                            |         |          |     |      |           |      |
 |           |                                            | Tool Expertise                                  |         |          |     |      |           |      |
-|           |                                            | Flash of Genius                                 |         |          |     |      |           |      |
+|           |                                            | Flash of Genius                                 |         |          |     |      |           | ☑    |
 |           |                                            | Magic Item Adept                                |         |          |     |      |           |      |
 |           |                                            | Spell-Storing Item                              |         |          |     |      |           |      |
 |           |                                            | Magic Item Savant                               |         |          |     |      |           |      |
@@ -42,22 +42,22 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Alchemical Savant                               |         |          | ☑   |      |           |      |
 |           |                                            | Restorative Reagents                            |         |          |     | ☑    |           |      |
 |           |                                            | Chemical Mastery                                |         |          |     | ☑    |           |      |
-|           | Armorer                                    | Armor Model                                     |         |          |     |      |           |      |
+|           | Armorer                                    | Armor Model                                     |         |          |     | ☑    |           |      |
 |           |                                            | Arcane Armor                                    |         |          | ☑   |      |           |      |
-|           |                                            | Armorer Spells                                  |         |          |     |      |           |      |
-|           |                                            | Tools of the Trade                              |         |          |     |      |           |      |
+|           |                                            | Armorer Spells                                  |         |          |     | ☑    |           |      |
+|           |                                            | Tools of the Trade                              |         |          |     | ☑    |           |      |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
 |           |                                            | Armor Modifications                             |         |          |     |      |           |      |
-|           |                                            | Perfected Armor                                 |         |          |     |      |           |      |
-|           | Artillerist                                | Eldritch Cannon                                 |         |          |     |      |           | ☑    |
+|           |                                            | Perfected Armor                                 |         |          |     | ☑    |           |      |
+|           | Artillerist                                | Eldritch Cannon                                 |         |          |     | ☑    |           | ☑    |
 |           |                                            | Tool Proficiency (Artillerist)                  |         |          |     |      |           |      |
-|           |                                            | Artillerist Spells                              |         |          |     |      |           |      |
+|           |                                            | Artillerist Spells                              |         |          |     | ☑    |           |      |
 |           |                                            | Arcane Firearm                                  |         |          |     |      |           |      |
-|           |                                            | Explosive Cannon                                |         |          |     |      |           |      |
+|           |                                            | Explosive Cannon                                |         |          |     | ☑    |           |      |
 |           |                                            | Fortified Position                              |         |          |     |      |           |      |
 |           | Battle Smith                               | Tool Proficiency (Battle Smith)                 |         |          |     |      |           |      |
-|           |                                            | Battle Smith Spells                             |         |          |     |      |           |      |
-|           |                                            | Battle Ready                                    |         |          |     |      |           |      |
+|           |                                            | Battle Smith Spells                             |         |          |     | ☑    |           |      |
+|           |                                            | Battle Ready                                    |         |          |     | ☑    |           |      |
 |           |                                            | Steel Defender                                  |         |          | ☑   |      |           |      |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
 |           |                                            | Arcane Jolt                                     |         |          | ☑   |      |           |      |
@@ -587,7 +587,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Defensive Tactics                               |         |          |     |      |           |      |
 |           |                                            | Multiattack                                     |         |          |     |      |           |      |
 |           |                                            | Superior Hunter’s Defense                       |         |          |     |      |           |      |
-|           | Monster Slayer                             | Hunter’s Sense                                  |         |          |     |      |           |      |
+|           | Monster Slayer                             | Hunter’s Sense                                  |         |          |     |      |           | ☑    |
 |           |                                            | Slayer’s Prey                                   | ☑       |          |     |      |           |      |
 |           |                                            | Monster Slayer Magic                            |         |          |     |      |           |      |
 |           |                                            | Supernatural Defense                            |         |          |     |      |           |      |
@@ -1034,7 +1034,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Formulas: Vermillion                            |         |          |     |      |           |      |
 |           | Fighting Styles                            | Fighting Style: Archery                         |         | ☑        |     |      |           |      |
 |           |                                            | Fighting Style: Blind Fighting                  |         |          |     |      |           |      |
-|           |                                            | Fighting Style: Defense                         |         | ☑        |     |      |           |      |
+|           |                                            | Fighting Style: Defense                         |         | ☑        |     |      |           | ☑    |
 |           |                                            | Fighting Style: Dueling                         |         |          |     |      |           |      |
 |           |                                            | Fighting Style: Great Weapon Fighting           |         |          |     |      |           |      |
 |           |                                            | Fighting Style: Interception                    |         |          |     |      |           | ☑    |
