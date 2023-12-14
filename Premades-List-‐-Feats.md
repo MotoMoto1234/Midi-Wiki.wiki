@@ -23,7 +23,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Feat                                        | MidiQOL | MidiSRD | CPR | DDBI | Dfreds CE | PISS |
 | ------------------------------------------- | ------- | ------- | --- | ---- | --------- | ---- |
-|                                             | 1       | 0       | 26  | 12   | 2         | 4    |
+|                                             | 1       | 0       | 26  | 12   | 2         | 6    |
 | Aberrant Dragonmark                         |         |         |     |      |           |      |
 | Actor                                       |         |         |     |      |           |      |
 | Adept of the Black Robes                    |         |         |     |      |           |      |
@@ -67,12 +67,12 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Gift of the Gem Dragon                      |         |         |     |      |           |      |
 | Gift of the Metallic Dragon                 |         |         |     |      |           |      |
 | Grappler                                    |         |         |     |      |           |      |
-| Great Weapon Master                         |         |         |     |      | ☑         |      |
+| Great Weapon Master                         |         |         |     |      | ☑         | ☑    |
 | Guile of the Cloud Giant: Cloudy Escape     |         |         | ☑   |      |           |      |
 | Gunner                                      |         |         |     |      |           |      |
 | Healer                                      |         |         |     |      |           | ☑    |
 | Heavily Armored                             |         |         |     |      |           |      |
-| Heavy Armor Master                          |         |         |     | ☑    |           |      |
+| Heavy Armor Master                          |         |         |     | ☑    |           | ☑    |
 | Infernal Constitution                       |         |         |     |      |           |      |
 | Initiate of High Sorcery                    |         |         |     |      |           |      |
 | Inspiring Leader                            |         |         |     |      |           |      |
