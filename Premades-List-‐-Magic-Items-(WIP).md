@@ -21,7 +21,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Item Name                                                   | MidiQOL | Midi SRD | CPR | DDBI | Dfreds CE | PISS |
 | ----------------------------------------------------------- | ------- | -------- | --- | ---- | --------- | ---- |
-| Total Counts --->                                           | 0       | 0        | 0   | 0    | 0         | 15   |
+| Total Counts --->                                           | 0       | 0        | 0   | 0    | 0         | 65   |
 | Abracadabrus                                                |         |          |     |      |           |      |
 | Absorbing Tattoo                                            |         |          |     |      |           |      |
 | Absorbing Tattoo, Acid                                      |         |          |     |      |           |      |
@@ -433,50 +433,50 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Concertina                                                  |         |          |     |      |           |      |
 | Conch of Teleportation                                      |         |          |     |      |           |      |
 | Concluder                                                   |         |          |     |      |           |      |
-| Corpse Slayer, Battleaxe                                    |         |          |     |      |           |      |
-| Corpse Slayer, Blowgun                                      |         |          |     |      |           |      |
-| Corpse Slayer, Boomerang                                    |         |          |     |      |           |      |
-| Corpse Slayer, Club                                         |         |          |     |      |           |      |
-| Corpse Slayer, Crossbow, Hand                               |         |          |     |      |           |      |
-| Corpse Slayer, Crossbow, Heavy                              |         |          |     |      |           |      |
-| Corpse Slayer, Crossbow, Light                              |         |          |     |      |           |      |
-| Corpse Slayer, Dagger                                       |         |          |     |      |           |      |
-| Corpse Slayer, Dart                                         |         |          |     |      |           |      |
-| Corpse Slayer, Flail                                        |         |          |     |      |           |      |
-| Corpse Slayer, Glaive                                       |         |          |     |      |           |      |
-| Corpse Slayer, Greataxe                                     |         |          |     |      |           |      |
-| Corpse Slayer, Greatclub                                    |         |          |     |      |           |      |
-| Corpse Slayer, Greatsword                                   |         |          |     |      |           |      |
-| Corpse Slayer, Halberd                                      |         |          |     |      |           |      |
-| Corpse Slayer, Handaxe                                      |         |          |     |      |           |      |
-| Corpse Slayer, Javelin                                      |         |          |     |      |           |      |
-| Corpse Slayer, Lance                                        |         |          |     |      |           |      |
-| Corpse Slayer, Light Hammer                                 |         |          |     |      |           |      |
-| Corpse Slayer, Longbow                                      |         |          |     |      |           |      |
-| Corpse Slayer, Longsword                                    |         |          |     |      |           |      |
-| Corpse Slayer, Mace                                         |         |          |     |      |           |      |
-| Corpse Slayer, Maul                                         |         |          |     |      |           |      |
-| Corpse Slayer, Morningstar                                  |         |          |     |      |           |      |
-| Corpse Slayer, Musket                                       |         |          |     |      |           |      |
-| Corpse Slayer, Net                                          |         |          |     |      |           |      |
-| Corpse Slayer, Pike                                         |         |          |     |      |           |      |
-| Corpse Slayer, Pistol                                       |         |          |     |      |           |      |
-| Corpse Slayer, Quarterstaff                                 |         |          |     |      |           |      |
-| Corpse Slayer, Rapier                                       |         |          |     |      |           |      |
-| Corpse Slayer, Revolver                                     |         |          |     |      |           |      |
-| Corpse Slayer, Rifle, Hunting                               |         |          |     |      |           |      |
-| Corpse Slayer, Scimitar                                     |         |          |     |      |           |      |
-| Corpse Slayer, Shortbow                                     |         |          |     |      |           |      |
-| Corpse Slayer, Shortsword                                   |         |          |     |      |           |      |
-| Corpse Slayer, Shotgun                                      |         |          |     |      |           |      |
-| Corpse Slayer, Sickle                                       |         |          |     |      |           |      |
-| Corpse Slayer, Sling                                        |         |          |     |      |           |      |
-| Corpse Slayer, Spear                                        |         |          |     |      |           |      |
-| Corpse Slayer, Trident                                      |         |          |     |      |           |      |
-| Corpse Slayer, War pick                                     |         |          |     |      |           |      |
-| Corpse Slayer, Warhammer                                    |         |          |     |      |           |      |
-| Corpse Slayer, Whip                                         |         |          |     |      |           |      |
-| Corpse Slayer, Yklwa                                        |         |          |     |      |           |      |
+| Corpse Slayer, Battleaxe                                    |         |          |     |      |           | ☑    |
+| Corpse Slayer, Blowgun                                      |         |          |     |      |           | ☑    |
+| Corpse Slayer, Boomerang                                    |         |          |     |      |           | ☑    |
+| Corpse Slayer, Club                                         |         |          |     |      |           | ☑    |
+| Corpse Slayer, Crossbow, Hand                               |         |          |     |      |           | ☑    |
+| Corpse Slayer, Crossbow, Heavy                              |         |          |     |      |           | ☑    |
+| Corpse Slayer, Crossbow, Light                              |         |          |     |      |           | ☑    |
+| Corpse Slayer, Dagger                                       |         |          |     |      |           | ☑    |
+| Corpse Slayer, Dart                                         |         |          |     |      |           | ☑    |
+| Corpse Slayer, Flail                                        |         |          |     |      |           | ☑    |
+| Corpse Slayer, Glaive                                       |         |          |     |      |           | ☑    |
+| Corpse Slayer, Greataxe                                     |         |          |     |      |           | ☑    |
+| Corpse Slayer, Greatclub                                    |         |          |     |      |           | ☑    |
+| Corpse Slayer, Greatsword                                   |         |          |     |      |           | ☑    |
+| Corpse Slayer, Halberd                                      |         |          |     |      |           | ☑    |
+| Corpse Slayer, Handaxe                                      |         |          |     |      |           | ☑    |
+| Corpse Slayer, Javelin                                      |         |          |     |      |           | ☑    |
+| Corpse Slayer, Lance                                        |         |          |     |      |           | ☑    |
+| Corpse Slayer, Light Hammer                                 |         |          |     |      |           | ☑    |
+| Corpse Slayer, Longbow                                      |         |          |     |      |           | ☑    |
+| Corpse Slayer, Longsword                                    |         |          |     |      |           | ☑    |
+| Corpse Slayer, Mace                                         |         |          |     |      |           | ☑    |
+| Corpse Slayer, Maul                                         |         |          |     |      |           | ☑    |
+| Corpse Slayer, Morningstar                                  |         |          |     |      |           | ☑    |
+| Corpse Slayer, Musket                                       |         |          |     |      |           | ☑    |
+| Corpse Slayer, Net                                          |         |          |     |      |           | ☑    |
+| Corpse Slayer, Pike                                         |         |          |     |      |           | ☑    |
+| Corpse Slayer, Pistol                                       |         |          |     |      |           | ☑    |
+| Corpse Slayer, Quarterstaff                                 |         |          |     |      |           | ☑    |
+| Corpse Slayer, Rapier                                       |         |          |     |      |           | ☑    |
+| Corpse Slayer, Revolver                                     |         |          |     |      |           | ☑    |
+| Corpse Slayer, Rifle, Hunting                               |         |          |     |      |           | ☑    |
+| Corpse Slayer, Scimitar                                     |         |          |     |      |           | ☑    |
+| Corpse Slayer, Shortbow                                     |         |          |     |      |           | ☑    |
+| Corpse Slayer, Shortsword                                   |         |          |     |      |           | ☑    |
+| Corpse Slayer, Shotgun                                      |         |          |     |      |           | ☑    |
+| Corpse Slayer, Sickle                                       |         |          |     |      |           | ☑    |
+| Corpse Slayer, Sling                                        |         |          |     |      |           | ☑    |
+| Corpse Slayer, Spear                                        |         |          |     |      |           | ☑    |
+| Corpse Slayer, Trident                                      |         |          |     |      |           | ☑    |
+| Corpse Slayer, War pick                                     |         |          |     |      |           | ☑    |
+| Corpse Slayer, Warhammer                                    |         |          |     |      |           | ☑    |
+| Corpse Slayer, Whip                                         |         |          |     |      |           | ☑    |
+| Corpse Slayer, Yklwa                                        |         |          |     |      |           | ☑    |
 | Cracked Driftglobe                                          |         |          |     |      |           |      |
 | Crawler Mucus (Contact)                                     |         |          |     |      |           |      |
 | Crook of Rao                                                |         |          |     |      |           |      |
@@ -1167,12 +1167,12 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Nightbringer                                                |         |          |     |      |           |      |
 | Nightbringer (Evil Alignment)                               |         |          |     |      |           |      |
 | Nightfall Pearl                                             |         |          |     |      |           |      |
-| Nine Lives Stealer                                          |         |          |     |      |           |      |
-| Nine Lives Stealer Greatsword                               |         |          |     |      |           |      |
-| Nine Lives Stealer Longsword                                |         |          |     |      |           |      |
-| Nine Lives Stealer Rapier                                   |         |          |     |      |           |      |
-| Nine Lives Stealer Scimitar                                 |         |          |     |      |           |      |
-| Nine Lives Stealer Shortsword                               |         |          |     |      |           |      |
+| Nine Lives Stealer                                          |         |          |     |      |           | ☑    |
+| Nine Lives Stealer Greatsword                               |         |          |     |      |           | ☑    |
+| Nine Lives Stealer Longsword                                |         |          |     |      |           | ☑    |
+| Nine Lives Stealer Rapier                                   |         |          |     |      |           | ☑    |
+| Nine Lives Stealer Scimitar                                 |         |          |     |      |           | ☑    |
+| Nine Lives Stealer Shortsword                               |         |          |     |      |           | ☑    |
 | Nolzur's Marvelous Pigments                                 |         |          |     |      |           |      |
 | Oathbow                                                     |         |          |     |      |           |      |
 | Obsidian Flint Dragon Plate                                 |         |          |     |      |           |      |
@@ -1933,4 +1933,4 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Ythryn Mythallar                                            |         |          |     |      |           |      |
 | Zephyr Armor, Leather                                       |         |          |     |      |           |      |
 | Zephyr Armor, Padded                                        |         |          |     |      |           |      |
-| Zephyr Armor, Studded Leather                               |         |          |     |      |           |      |
+| Zephyr Armor, Studded Leather                               |         |          |     |      |           |
