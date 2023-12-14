@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	125	|	135	|	76	|	41	|
+|	SPELLS	|	22	|	79	|	125	|	135	|	76	|	43	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|
 |	Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
@@ -269,7 +269,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Hideous Laughter	|		|	☑	|		|	☑	|	☑	|		|
 |	Hold Monster	|		|	☑	|		|	☑	|	☑	|		|
 |	Hold Person	|	☑	|	☑	|	☑	|	☑	|	☑	|		|
-|	Holy Aura	|		|	☑	|		|	☑	|	☑	|		|
+|	Holy Aura	|		|	☑	|		|	☑	|	☑	|	☑	|
 |	Holy Weapon	|		|		|	☑	|		|		|		|
 |	Hunger of Hadar	|		|		|	☑	|		|		|	☑	|
 |	Hunter's Mark	|	☑	|		|	☑	|		|	☑	|		|
@@ -280,7 +280,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Identify	|		|		|		|		|		|	☑	|
 |	Illusory Dragon	|		|		|		|		|		|		|
 |	Illusory Script	|		|		|		|		|		|		|
-|	Immolation	|		|		|		|		|		|		|
+|	Immolation	|		|		|		|		|		|	☑	|
 |	Immovable Object	|		|		|		|		|		|		|
 |	Imprisonment	|		|		|		|		|		|		|
 |	Incendiary Cloud	|		|		|		|	☑	|		|		|
