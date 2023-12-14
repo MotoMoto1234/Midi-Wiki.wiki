@@ -24,7 +24,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Race                              | MidiQOL | Midi SRD | CPR  | DDBI | DfredsCE | PISS |
 | --------------------------------- | ------- | -------- | ---- | ---- | -------- | ---- |
-|                                   | 33      | 0        | 54   | 197  | 4        | 4    |
+|                                   | 33      | 0        | 54   | 197  | 4        | 11   |
 | Generics                          |         |          |      |      |          |      |
 | \-Darkvision                      | ☑       |          |      | ☑    | ☑        |      |
 | \-Darkvision(120)                 |         |          |      | ☑    |          |      |
@@ -199,7 +199,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Speak with Small Beasts         |         |          |      |      |          |      |
 | Goblin                            |         |          |      |      |          |      |
 | \-Fey Ancestry                    |         |          | ☑    |      |          |      |
-| \-Fury of the Small               |         |          |      |      |          |      |
+| \-Fury of the Small               |         |          |      |      |          | ☑    |
 | \-Nimble Escape                   |         |          |      | ☑    |          |      |
 | Goliath                           |         |          |      |      |          |      |
 | \-Little Giant                    |         |          |      | ☑    |          |      |
@@ -259,35 +259,35 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Finder’s Magic                  |         |          |      | ☑    |          |      |
 | Halfling, Lightfoot               |         |          |      |      |          |      |
 | \-Lucky                           | \---    | \---     | \--- | \--- | \---     |      |
-| \-Brave                           |         |          |      |      |          |      |
+| \-Brave                           |         |          |      |      |          | ☑    |
 | \-Halfling Nimbleness             | xxx     | xxx      | xxx  | xxx  | xxx      |      |
 | \-Naturally Stealthy              | xxx     | xxx      | xxx  | xxx  | xxx      |      |
 | Halfling, Stout                   |         |          |      | ☑    |          |      |
 | \-Lucky                           | \---    | \---     | \--- | \--- | \---     |      |
-| \-Brave                           |         |          |      |      |          |      |
+| \-Brave                           |         |          |      |      |          | ☑    |
 | \-Halfling Nimbleness             | xxx     | xxx      | xxx  | xxx  | xxx      |      |
 | \-Stout Resilience                |         |          |      |      |          |      |
 | Halfling, Lotusden                |         |          |      |      |          |      |
 | \-Lucky                           | \---    | \---     | \--- | \--- | \---     |      |
-| \-Brave                           |         |          |      |      |          |      |
+| \-Brave                           |         |          |      |      |          | ☑    |
 | \-Halfling Nimbleness             | xxx     | xxx      | xxx  | xxx  | xxx      |      |
 | \-Child of the Wood               |         |          |      | ☑    |          |      |
 | \-Timberwalk                      | xxx     | xxx      | xxx  | xxx  | xxx      |      |
 | Halfling, Mark of Healing         |         |          |      |      |          |      |
 | \-Lucky                           | \---    | \---     | \--- | \--- | \---     |      |
-| \-Brave                           |         |          |      |      |          |      |
+| \-Brave                           |         |          |      |      |          | ☑    |
 | \-Halfling Nimbleness             | xxx     | xxx      | xxx  | xxx  | xxx      |      |
 | \-Medical Intuition               |         |          |      |      |          |      |
 | \-Healing Touch                   |         |          |      | ☑    |          |      |
 | Halfling, Mark of Hospitality     |         |          |      |      |          |      |
 | \-Lucky                           | \---    | \---     | \--- | \--- | \---     |      |
-| \-Brave                           |         |          |      |      |          |      |
+| \-Brave                           |         |          |      |      |          | ☑    |
 | \-Halfling Nimbleness             | xxx     | xxx      | xxx  | xxx  | xxx      |      |
 | \-Ever Hospitable                 |         |          |      |      |          |      |
 | \-Innkeeper's Magic               |         |          |      | ☑    |          |      |
 | Halfling, Ghostwise               |         |          |      |      |          |      |
 | \-Lucky                           | \---    | \---     | \--- | \--- | \---     |      |
-| \-Brave                           |         |          |      |      |          |      |
+| \-Brave                           |         |          |      |      |          | ☑    |
 | \-Halfling Nimbleness             | xxx     | xxx      | xxx  | xxx  | xxx      |      |
 | \-Silent Speech                   |         |          |      |      |          |      |
 | Harengon                          |         |          |      |      |          |      |
