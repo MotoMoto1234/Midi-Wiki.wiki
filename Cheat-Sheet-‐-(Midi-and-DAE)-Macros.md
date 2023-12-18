@@ -31,7 +31,13 @@ _token.actor.effects.getName('name of the effect')
 ```
 Console commands to get info:  
 
-MidiQOL.MQOnUseOptions  
+```
+MidiQOL.Workflow.stateHooks
+```
+
+```
+MidiQOL.Workflow.stateTable, MidiQOL.DamageOnlyWorkflow.stateTable
+```
 
 DAE.daeSpecialDurations()  
 
