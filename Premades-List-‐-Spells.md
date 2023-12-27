@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	125	|	136	|	76	|	43	|
+|	SPELLS	|	22	|	79	|	125	|	136	|	76	|	45	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|
 |	Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
@@ -108,7 +108,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Comprehend Languages	|		|		|		|	☑	|	☑	|		|
 |	Compulsion	|		|		|		|		|		|		|
 |	Cone of Cold	|		|		|		|		|		|		|
-|	Confusion	|		|	☑	|		|	☑	|		|		|
+|	Confusion	|		|	☑	|		|	☑	|		|	☑	|
 |	Conjure Animals	|		|		|	☑	|		|		|		|
 |	Conjure Barrage	|		|		|		|		|		|		|
 |	Conjure Celestial	|		|		|	☑	|		|		|		|
@@ -445,7 +445,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Skill Empowerment	|		|		|	☑	|		|		|		|
 |	Skywrite	|		|		|		|		|		|		|
 |	Sleep	|		|		|		|	☑	|		|	☑	|
-|	Sleet Storm	|		|		|		|		|		|		|
+|	Sleet Storm	|		|		|		|		|		|	☑	|
 |	Slow	|		|	☑	|		|	☑	|	☑	|		|
 |	Snare	|		|		|		|		|		|	☑	|
 |	S's Snowball Swarm	|		|		|		|		|		|		|
