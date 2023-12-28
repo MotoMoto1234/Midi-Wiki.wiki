@@ -21,7 +21,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Item Name                                                   | MidiQOL | Midi SRD | CPR | DDBI | Dfreds CE | PISS |
 | ----------------------------------------------------------- | ------- | -------- | --- | ---- | --------- | ---- |
-| Total Counts --->                                           | 0       | 0        | 0   | 0    | 0         | 65   |
+| Total Counts --->                                           | 0       | 0        | 0   | 0    | 0         | 66   |
 | Abracadabrus                                                |         |          |     |      |           |      |
 | Absorbing Tattoo                                            |         |          |     |      |           |      |
 | Absorbing Tattoo, Acid                                      |         |          |     |      |           |      |
@@ -1829,7 +1829,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Wand of the War Mage, +3                                    |         |          |     |      |           |      |
 | Wand of Viscid Globs                                        |         |          |     |      |           |      |
 | Wand of Web                                                 |         |          |     |      |           |      |
-| Wand of Winter                                              |         |          |     |      |           |      |
+| Wand of Winter                                              |         |          |     |      |           | ☑    |
 | Wand of Wonder                                              |         |          |     |      |           |      |
 | Wand Sheath                                                 |         |          |     |      |           |      |
 | War Horn of Valor                                           |         |          |     |      |           |      |
