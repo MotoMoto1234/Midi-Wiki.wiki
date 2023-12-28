@@ -62,44 +62,52 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
 |           |                                            | Arcane Jolt                                     |         |          | ☑   |      |           |      |
 |           |                                            | Improved Defender                               |         |          |     |      |           |      |
-| Barbarian | Class Features                             | Rage                                            | ☑       | ☑        | ☑   |      | ☑         |      |
-|           |                                            | Unarmored Defense (Barbarian)                   |         | ☑        | ☑   |      |           |      |
-|           |                                            | Reckless Attack                                 |         |          |     |      | ☑         |      |
+| Barbarian | Class Features                             | Rage                                            | ☑       | ☑        | ☑   | ☑    | ☑         |      |
+|           |                                            | Unarmored Defense (Barbarian)                   |         | ☑        | ☑   | ☑    |           |      |
+|           |                                            | Reckless Attack                                 |         |          |     | ☑    | ☑         |      |
 |           |                                            | Danger Sense                                    |         |          | ☑   |      |           |      |
 |           |                                            | Primal Path                                     |         |          |     |      |           |      |
-|           |                                            | Primal Knowledge                                |         |          |     |      |           |      |
+|           |                                            | Primal Knowledge                                |         |          |     | ☑    |           |      |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
-|           |                                            | Fast Movement                                   |         | ☑        |     |      |           |      |
-|           |                                            | Feral Instinct                                  |         | ☑        |     |      |           |      |
+|           |                                            | Fast Movement                                   |         | ☑        |     | ☑    |           |      |
+|           |                                            | Feral Instinct                                  |         | ☑        |     | ☑    |           |      |
 |           |                                            | Instinctive Pounce                              |         |          |     |      |           |      |
-|           |                                            | Brutal Critical                                 |         | ☑        |     |      |           |      |
+|           |                                            | Brutal Critical                                 |         | ☑        |     | ☑    |           |      |
 |           |                                            | Relentless Rage                                 |         |          |     |      |           |      |
 |           |                                            | Persistent Rage                                 |         |          |     |      |           |      |
 |           |                                            | Indomitable Might                               |         |          |     |      |           |      |
-|           |                                            | Primal Champion                                 |         | ☑        |     |      |           |      |
-|           | Path of the Ancestral Guardian             | Ancestral Protectors                            |         |          | ☑   |      |           |      |
-|           |                                            | Spirit Shield                                   |         |          |     |      |           | ☑    |
-|           |                                            | Consult the Spirits                             |         |          |     |      |           |      |
+|           |                                            | Primal Champion                                 |         | ☑        |     | ☑    |           |      |
+|           | Path of the Ancestral Guardian             | Ancestral Protectors                            |         |          | ☑   | ☑    |           |      |
+|           |                                            | Spirit Shield                                   |         |          |     | ☑    |           | ☑    |
+|           |                                            | Consult the Spirits                             |         |          |     | ☑    |           |      |
 |           |                                            | Vengeful Ancestors                              |         |          |     |      |           | ☑    |
 |           | Path of the Battlerager                    | Battlerager Armor                               |         |          |     |      |           |      |
 |           |                                            | Restriction: Dwarves Only                       |         |          |     |      |           |      |
 |           |                                            | Reckless Abandon                                |         |          |     |      |           |      |
-|           |                                            | Battlerager Charge                              |         |          |     |      |           |      |
+|           |                                            | Battlerager Charge                              |         |          |     | ☑    |           |      |
 |           |                                            | Spiked Retribution                              |         |          |     |      |           |      |
-|           | Path of the Beast                          | Form of the Beast                               |         |          | ☑   |      |           | ☑    |
-|           |                                            | Bestial Soul                                    |         |          | ☑   |      |           | ☑    |
+|           | Path of the Beast                          | Form of the Beast                               |         |          | ☑   | ☑    |           | ☑    |
+|           |                                            | Bestial Soul                                    |         |          | ☑   | ☑    |           | ☑    |
 |           |                                            | Infectious Fury                                 |         |          | ☑   |      |           | ☑    |
 |           |                                            | Call the Hunt                                   |         |          | ☑   |      |           | ☑    |
 |           | Path of the Berserker                      | Frenzy                                          |         |          |     |      |           |      |
 |           |                                            | Mindless Rage                                   |         |          |     |      |           |      |
 |           |                                            | Intimidating Presence                           |         |          |     |      |           |      |
-|           |                                            | Retaliation                                     |         |          |     |      |           |      |
+|           |                                            | Retaliation                                     |         |          |     | ☑    |           |      |
+|           | Path of the Giant                          | Giant Power                                     |         |          |     |      |           |      |
+|           |                                            | Giant's Havoc                                   |         |          |     |      |           |      |
+|           |                                            | Elemental Cleaver                               |         |          |     |      |           |      |
+|           |                                            | Mighty Impel                                    |         |          |     |      |           |      |
 |           | Path of the Storm Herald                   | Storm Aura                                      |         |          |     |      |           |      |
 |           |                                            | Storm Soul                                      |         |          |     |      |           |      |
 |           |                                            | Shielding Storm                                 |         |          |     |      |           |      |
 |           |                                            | Raging Storm                                    |         |          |     |      |           |      |
 |           | Path of the Totem Warrior                  | Spirit Seeker                                   |         |          |     |      |           |      |
-|           |                                            | Totem Spirit                                    |         |          | ☑   |      |           |      |
+|           |                                            | Totem Spirit: Bear                              |         |          |     |      |           |      |
+|           |                                            | Totem Spirit: Eagle                             |         |          |     |      |           |      |
+|           |                                            | Totem Spirit: Elk                               |         |          |     |      |           |      |
+|           |                                            | Totem Spirit: Tiger                             |         |          |     |      |           |      |
+|           |                                            | Totem Spirit: Wolf                              |         |          |     |      |           |      |
 |           |                                            | Aspect of the Beast                             |         |          |     |      |           |      |
 |           |                                            | Spirit Walker                                   |         |          |     |      |           |      |
 |           |                                            | Totemic Attunement                              |         |          |     |      |           |      |
@@ -415,7 +423,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Diamond Soul                                    |         | ☑        |     |      |           |      |
 |           |                                            | Timeless Body (Monk)                            |         |          |     |      |           |      |
 |           |                                            | Empty Body                                      |         | ☑        |     |      | ☑         |      |
-|           |                                            | Perfect Self                                    |         |          |     |      |           |      |
+|           |                                            | Perfect Self                                    |         |          |     |      |           | ☑    |
 |           | Way of Mercy                               | Implements of Mercy                             |         |          |     |      |           |      |
 |           |                                            | Hand of Healing                                 |         |          |     |      |           |      |
 |           |                                            | Hand of Harm                                    |         |          |     |      |           |      |
@@ -848,7 +856,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Focused Aim                                     |         |          |     |      |           |      |
 |           |                                            | Ki: Patient Defense                             |         |          |     |      | ☑         |      |
 |           |                                            | Ki: Step of the Wind                            |         |          |     |      |           |      |
-|           |                                            | Stunning Strike                                 |         |          |     |      |           |      |
+|           |                                            | Stunning Strike                                 |         |          | ☑   |      |           |      |
 |           |                                            | Ki: Deflect Missiles Attack                     |         |          |     |      |           |      |
 |           | Eldritch Invocations - Warlock             | Invocation: Agonizing Blast                     |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Armor of Shadows                    |         |          |     |      |           |      |
