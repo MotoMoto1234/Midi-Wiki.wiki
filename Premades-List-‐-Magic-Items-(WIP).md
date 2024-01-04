@@ -21,7 +21,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Item Name                                                   | MidiQOL | Midi SRD | CPR | DDBI | Dfreds CE | PISS |
 | ----------------------------------------------------------- | ------- | -------- | --- | ---- | --------- | ---- |
-| Total Counts --->                                           | 0       | 0        | 0   | 0    | 0         | 66   |
+| Total Counts --->                                           | 0       | 0        | 0   | 0    | 0         | 71   |
 | Abracadabrus                                                |         |          |     |      |           |      |
 | Absorbing Tattoo                                            |         |          |     |      |           |      |
 | Absorbing Tattoo, Acid                                      |         |          |     |      |           |      |
@@ -1280,12 +1280,12 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Potion of Gaseous Form                                      |         |          |     |      |           |      |
 | Potion of Giant Size                                        |         |          |     |      |           |      |
 | Potion of Growth                                            |         |          |     |      |           |      |
-| Potion of Healing                                           |         |          |     |      |           |      |
-| Potion of Healing (Greater)                                 |         |          |     |      |           |      |
+| Potion of Healing                                           |         |          |     |      |           | ☑    |
+| Potion of Healing (Greater)                                 |         |          |     |      |           | ☑    |
 | Potion of Healing (Greater)(1)                              |         |          |     |      |           |      |
-| Potion of Healing (Normal)                                  |         |          |     |      |           |      |
-| Potion of Healing (Superior)                                |         |          |     |      |           |      |
-| Potion of Healing (Supreme)                                 |         |          |     |      |           |      |
+| Potion of Healing (Normal)                                  |         |          |     |      |           | ☑    |
+| Potion of Healing (Superior)                                |         |          |     |      |           | ☑    |
+| Potion of Healing (Supreme)                                 |         |          |     |      |           | ☑    |
 | Potion of Heroism                                           |         |          |     |      |           |      |
 | Potion of Hill Giant Strength                               |         |          |     |      |           |      |
 | Potion of Invisibility                                      |         |          |     |      |           |      |
