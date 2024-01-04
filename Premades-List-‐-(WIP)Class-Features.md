@@ -92,16 +92,18 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Call the Hunt                                   |         |          | ☑   |      |           | ☑    |
 |           | Path of the Berserker                      | Frenzy                                          |         |          |     |      |           |      |
 |           |                                            | Mindless Rage                                   |         |          |     |      |           |      |
-|           |                                            | Intimidating Presence                           |         |          |     |      |           |      |
+|           |                                            | Intimidating Presence                           |         |          |     |      |           | ☑    |
 |           |                                            | Retaliation                                     |         |          |     | ☑    |           |      |
-|           | Path of the Giant                          | Giant Power                                     |         |          |     |      |           |      |
-|           |                                            | Giant's Havoc                                   |         |          |     |      |           |      |
-|           |                                            | Elemental Cleaver                               |         |          |     |      |           |      |
-|           |                                            | Mighty Impel                                    |         |          |     |      |           |      |
-|           | Path of the Storm Herald                   | Storm Aura                                      |         |          |     |      |           |      |
-|           |                                            | Storm Soul                                      |         |          |     |      |           |      |
-|           |                                            | Shielding Storm                                 |         |          |     |      |           |      |
-|           |                                            | Raging Storm                                    |         |          |     |      |           |      |
+|           | Path of the Giant                          | Giant Power                                     |         |          |     | ☑    |           |      |
+|           |                                            | Giant's Havoc                                   |         |          | ☑   |      |           |      |
+|           |                                            | Elemental Cleaver                               |         |          | ☑   |      |           |      |
+|           |                                            | Mighty Impel                                    |         |          | ☑   |      |           |      |
+|           |                                            | Demiurgic Collosus                              |         |          | ☑   |      |           |      |
+|           | Path of the Storm Herald                   | Storm Aura                                      |         |          |     |      |           | ☑    |
+|           |
+|           |                                            | Storm Soul                                      |         |          |     |      |           | ☑    |
+|           |                                            | Shielding Storm                                 |         |          |     |      |           | ☑    |
+|           |                                            | Raging Storm                                    |         |          |     |      |           | ☑    |
 |           | Path of the Totem Warrior                  | Spirit Seeker                                   |         |          |     |      |           |      |
 |           |                                            | Totem Spirit: Bear                              |         |          |     |      |           |      |
 |           |                                            | Totem Spirit: Eagle                             |         |          |     |      |           |      |
@@ -544,7 +546,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           | Oathbreaker                                | Channel Divinity: Control Undead                |         |          |     |      |           |      |
 |           |                                            | Channel Divinity: Dreadful Aspect               |         |          |     |      |           |      |
 |           |                                            | Oathbreaker Spells                              |         |          |     |      |           |      |
-|           |                                            | Aura of Hate                                    |         |          |     |      |           |      |
+|           |                                            | Aura of Hate                                    |         |          |     | ☑    |           |      |
 |           |                                            | Supernatural Resistance                         |         |          |     |      |           |      |
 |           |                                            | Dread Lord                                      |         |          |     |      |           |      |
 | Ranger    | Class Features                             | Favored Enemy                                   |         |          |     |      |           |      |
@@ -667,7 +669,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Metamagic                                       |         |          |     |      |           |      |
 |           |                                            | Metamagic Options                               |         |          |     |      |           |      |
 |           |                                            | Sorcerous Versatility                           |         |          |     |      |           |      |
-|           |                                            | Magical Guidance                                |         |          |     |      |           |      |
+|           |                                            | Magical Guidance                                |         |          |     |      |           | ☑    |
 |           |                                            | Sorcerous Restoration                           |         |          |     |      |           |      |
 |           | Aberrant Mind                              | Psionic Spells                                  |         |          |     |      |           |      |
 |           |                                            | Telepathic Speech                               |         |          |     |      |           |      |
@@ -814,10 +816,10 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Focused Conjuration                             |         |          |     |      |           |      |
 |           |                                            | Durable Summons                                 |         |          |     |      |           |      |
 |           | School of Divination                       | Divination Savant                               |         |          |     |      |           |      |
-|           |                                            | Portent                                         |         |          |     |      |           |      |
+|           |                                            | Portent                                         |         |          |     |      |           | ☑    |
 |           |                                            | Expert Divination                               |         |          | ☑   |      |           |      |
 |           |                                            | The Third Eye                                   |         |          |     |      |           |      |
-|           |                                            | Greater Portent                                 |         |          |     |      |           |      |
+|           |                                            | Greater Portent                                 |         |          |     |      |           | ☑    |
 |           | School of Enchantment                      | Enchantment Savant                              |         |          |     |      |           |      |
 |           |                                            | Hypnotic Gaze                                   |         |          |     |      |           | ☑    |
 |           |                                            | Instinctive Charm                               |         |          |     |      |           |      |
