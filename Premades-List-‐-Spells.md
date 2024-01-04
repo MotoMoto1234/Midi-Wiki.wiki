@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	125	|	136	|	76	|	45	|
+|	SPELLS	|	22	|	79	|	125	|	139	|	76	|	45	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|
 |	Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
@@ -82,7 +82,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Borrowed Knowledge	|		|		|	☑	|		|		|	☑	|
 |	Branding Smite	|	☑	|		|		|	☑	|		|		|
 |	Burning Hands	|		|		|	☑	|		|		|		|
-|	Call Lightning	|		|	☑	|	☑	|		|		|		|
+|	Call Lightning	|		|	☑	|	☑	|	☑	|		|		|
 |	Calm Emotions	|		|		|		|		|		|		|
 |	Catapult	|		|		|		|		|		|		|
 |	Catnap	|		|		|		|		|		|		|
@@ -425,7 +425,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Scrying	|		|		|		|		|		|		|
 |	Searing Smite	|		|		|	☑	|		|		|		|
 |	Secret Chest	|		|		|		|		|		|		|
-|	See invisibility	|		|		|		|		|		|		|
+|	See invisibility	|		|		|		|	☑	|		|		|
 |	Seeming	|		|		|		|		|		|		|
 |	Sending	|		|		|		|		|		|		|
 |	Sequester	|		|		|		|		|		|		|
@@ -456,7 +456,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Speak with Plants	|		|		|		|		|	☑	|		|
 |	Spider Climb	|		|	☑	|		|	☑	|	☑	|		|
 |	Spike Growth	|		|		|	☑	|	☑	|		|		|
-|	Spirit Guardians	|	☑	|		|	☑	|		|	☑	|		|
+|	Spirit Guardians	|	☑	|		|	☑	|	☑	|	☑	|		|
 |	Spiritual Weapon	|	☑	|	☑	|	☑	|	☑	|	☑	|		|
 |	Spirit Shroud	|		|		|	☑	|		|		|		|
 |	Spray of Cards	|		|		|		|		|		|		|
