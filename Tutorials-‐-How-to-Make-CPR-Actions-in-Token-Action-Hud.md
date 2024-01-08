@@ -69,3 +69,4 @@ Note: You can't get the filepath without first unlocking the CPR action compendi
 ![image](https://user-images.githubusercontent.com/116308065/236976657-693019f9-efc0-43b9-8135-e4abc3cbcce9.png)  
 
 Addendum:  You also need to set player permissions to the Generic Actions Compendium.  
+Also you may need to restart your client for changes to take effect with token action hud.  
