@@ -6,6 +6,7 @@ Key or legend:
 ```
 &&  //this means AND  
 ||  //this means OR  
+??  //If the first is null, undefined, or false, and the second is true  
 !  //this means NOT or opposite  
 =  //this is usually in macros not activation conditions cause it means something is assigned  
 ==  //this means EQUAL TO  
