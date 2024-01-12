@@ -63,3 +63,6 @@ target.details.type?.value === "undead" || target.details.race.toLocaleLowerCase
 ["lg", "med", "sm", "tiny"].includes(target.traits.size)
 //true if large, medium, small, or tiny
 ```
+```js
+workflow.actor.items.getName('Spellcasting')
+```
