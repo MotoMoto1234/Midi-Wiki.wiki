@@ -64,5 +64,6 @@ target.details.type?.value === "undead" || target.details.race.toLocaleLowerCase
 //true if large, medium, small, or tiny
 ```
 ```js
-workflow.actor.items.getName('Spellcasting')
+workflow.actor.items.getName('Longsword')
+//true if this item is present
 ```
