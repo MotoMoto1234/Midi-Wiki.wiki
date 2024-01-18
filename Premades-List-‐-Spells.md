@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	125	|	139	|	76	|	45	|
+|	SPELLS	|	22	|	79	|	129	|	139	|	76	|	45	|
 |	A's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|
 |	Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
@@ -177,7 +177,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Earthquake	|		|		|		|		|		|		|
 |	Eldritch Blast	|		|		|	☑	|		|		|		|
 |	Elemental Bane	|		|		|		|		|		|		|
-|	Elemental Weapon	|		|		|		|	☑	|		|		|
+|	Elemental Weapon	|		|		|	☑	|	☑	|		|		|
 |	Encode Thoughts	|		|		|		|		|		|		|
 |	Enemies Abound	|		|		|		|		|		|	☑	|
 |	Enervation	|		|		|		|		|		|	☑	|
@@ -291,9 +291,9 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Insect Plague	|		|		|	☑	|	☑	|		|		|
 |	Instant Summons	|		|		|		|		|		|		|
 |	Intellect Fortress	|		|		|		|		|		|		|
-|	Investiture of Flame	|		|		|		|		|		|		|
-|	Investiture of Ice	|		|		|		|		|		|		|
-|	Investiture of Stone	|		|		|		|		|		|		|
+|	Investiture of Flame	|		|		|	☑	|		|		|		|
+|	Investiture of Ice	|		|		|	☑	|		|		|		|
+|	Investiture of Stone	|		|		|	☑	|		|		|		|
 |	Investiture of Wind	|		|		|		|		|		|		|
 |	Invisibility	|	☑	|	☑	|		|	☑	|	☑	|	☑	|
 |	Invulnerability	|		|		|		|		|		|		|
