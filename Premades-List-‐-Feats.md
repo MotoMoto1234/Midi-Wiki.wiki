@@ -23,7 +23,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Feat                                        | MidiQOL | MidiSRD | CPR | DDBI | Dfreds CE | PISS |
 | ------------------------------------------- | ------- | ------- | --- | ---- | --------- | ---- |
-|                                             | 1       | 0       | 26  | 13   | 2         | 6    |
+|                                             | 1       | 0       | 26  | 14   | 2         | 7    |
 | Aberrant Dragonmark                         |         |         |     |      |           |      |
 | Actor                                       |         |         |     |      |           |      |
 | Adept of the Black Robes                    |         |         |     |      |           |      |
@@ -91,7 +91,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Magic Initiate (Sorcerer)                   |         |         |     |      |           |      |
 | Magic Initiate (Warlock)                    |         |         |     |      |           |      |
 | Magic Initiate (Wizard)                     |         |         |     |      |           |      |
-| Martial Adept                               |         |         |     |      |           |      |
+| Martial Adept                               |         |         |     | ☑    |           |      |
 | Medium Armor Master                         |         |         |     |      |           |      |
 | Metamagic Adept                             |         |         |     |      |           |      |
 | Mobile                                      |         |         |     |      |           |      |
@@ -101,7 +101,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Orcish Fury                                 |         |         | ☑   |      |           |      |
 | Piercer                                     |         |         | ☑   | ☑    |           |      |
 | Planar Wanderer                             |         |         | ☑   |      |           |      |
-| Poisoner                                    |         |         |     |      |           |      |
+| Poisoner                                    |         |         |     |      |           | ☑    |
 | Polearm Master                              |         |         |     |      |           |      |
 | Prodigy                                     |         |         |     |      |           |      |
 | Resilient                                   |         |         |     |      |           |      |
