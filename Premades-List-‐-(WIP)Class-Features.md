@@ -47,7 +47,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Armorer Spells                                  |         |          |     | ☑    |           |      |
 |           |                                            | Tools of the Trade                              |         |          |     | ☑    |           |      |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
-|           |                                            | Armor Modifications                             |         |          |     |      |           |      |
+|           |                                            | Armor Modifications                             |         |          | ☑   |      |           |      |
 |           |                                            | Perfected Armor                                 |         |          |     | ☑    |           |      |
 |           | Artillerist                                | Eldritch Cannon                                 |         |          |     | ☑    |           | ☑    |
 |           |                                            | Tool Proficiency (Artillerist)                  |         |          |     |      |           |      |
@@ -74,7 +74,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Instinctive Pounce                              |         |          |     |      |           |      |
 |           |                                            | Brutal Critical                                 |         | ☑        |     | ☑    |           |      |
 |           |                                            | Relentless Rage                                 |         |          |     |      |           |      |
-|           |                                            | Persistent Rage                                 |         |          |     |      |           |      |
+|           |                                            | Persistent Rage                                 |         |          | ☑   |      |           |      |
 |           |                                            | Indomitable Might                               |         |          |     |      |           |      |
 |           |                                            | Primal Champion                                 |         | ☑        |     | ☑    |           |      |
 |           | Path of the Ancestral Guardian             | Ancestral Protectors                            |         |          | ☑   | ☑    |           |      |
@@ -92,7 +92,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Call the Hunt                                   |         |          | ☑   |      |           | ☑    |
 |           | Path of the Berserker                      | Frenzy                                          |         |          |     |      |           |      |
 |           |                                            | Mindless Rage                                   |         |          |     |      |           |      |
-|           |                                            | Intimidating Presence                           |         |          |     |      |           | ☑    |
+|           |                                            | Intimidating Presence                           |         |          |     | ☑    |           | ☑    |
 |           |                                            | Retaliation                                     |         |          |     | ☑    |           |      |
 |           | Path of the Giant                          | Giant Power                                     |         |          |     | ☑    |           |      |
 |           |                                            | Giant's Havoc                                   |         |          | ☑   |      |           |      |
@@ -100,7 +100,6 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Mighty Impel                                    |         |          | ☑   |      |           |      |
 |           |                                            | Demiurgic Collosus                              |         |          | ☑   |      |           |      |
 |           | Path of the Storm Herald                   | Storm Aura                                      |         |          |     |      |           | ☑    |
-|           |
 |           |                                            | Storm Soul                                      |         |          |     |      |           | ☑    |
 |           |                                            | Shielding Storm                                 |         |          |     |      |           | ☑    |
 |           |                                            | Raging Storm                                    |         |          |     |      |           | ☑    |
@@ -303,6 +302,11 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Cosmic Omen                                     |         |          |     |      |           |      |
 |           |                                            | Twinkling Constellations                        |         |          | ☑   |      |           |      |
 |           |                                            | Full of Stars                                   |         |          |     |      |           |      |
+|           | Circle of the Blighted                     | Defile Ground                                   |         |          |     |      |           | ☑    |
+|           |                                            | Blighted Shape                                  |         |          |     |      |           |      |
+|           |                                            | Call of the Shadowseeds                         |         |          |     |      |           |      |
+|           |                                            | Foul Conjuration                                |         |          |     |      |           |      |
+|           |                                            | Incarnation of Corruption                       |         |          |     |      |           |      |
 |           | Circle of the Land                         | Bonus Cantrip (Circle of the Land)              |         |          |     |      |           |      |
 |           |                                            | Natural Recovery                                |         |          |     |      |           |      |
 |           |                                            | Circle Spells (Circle of the Land)              |         |          |     |      |           |      |
@@ -593,7 +597,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Ethereal Step                                   |         |          |     |      |           |      |
 |           |                                            | Distant Strike                                  |         |          |     |      |           |      |
 |           |                                            | Spectral Defense                                |         |          |     |      |           |      |
-|           | Hunter                                     | Hunter’s Prey                                   |         |          |     |      |           |      |
+|           | Hunter                                     | Hunter’s Prey                                   |         |          |     |      |           | ☑    |
 |           |                                            | Defensive Tactics                               |         |          |     |      |           |      |
 |           |                                            | Multiattack                                     |         |          |     |      |           |      |
 |           |                                            | Superior Hunter’s Defense                       |         |          |     |      |           |      |
@@ -761,7 +765,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Thought Shield                                  |         |          |     |      |           |      |
 |           |                                            | Create Thrall                                   |         |          |     |      |           |      |
 |           | The Hexblade                               | Hexblade’s Curse                                |         |          | ☑   |      |           |      |
-|           |                                            | Hex Warrior                                     |         |          |     |      |           |      |
+|           |                                            | Hex Warrior                                     |         |          | ☑   |      |           |      |
 |           |                                            | Otherworldly Patron (The Hexblade)              |         |          |     |      |           |      |
 |           |                                            | Expanded Spell List (The Hexblade)              |         |          |     |      |           |      |
 |           |                                            | Accursed Specter                                |         |          |     |      |           |      |
@@ -787,10 +791,10 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Spell Mastery                                   |         |          |     |      |           |      |
 |           |                                            | Signature Spells                                |         |          |     |      |           |      |
 |           | Bladesinger                                | Training in War and Song                        |         |          |     |      |           |      |
-|           |                                            | Bladesong                                       |         |          |     |      |           |      |
+|           |                                            | Bladesong                                       |         |          | ☑   |      |           |      |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |
-|           |                                            | Song of Defense                                 |         |          |     |      |           |      |
-|           |                                            | Song of Victory                                 |         |          |     |      |           |      |
+|           |                                            | Song of Defense                                 |         |          | ☑   |      |           |      |
+|           |                                            | Song of Victory                                 |         |          | ☑   |      |           |      |
 |           | Chronurgy Magic                            | Chronal Shift                                   |         |          |     |      |           |      |
 |           |                                            | Temporal Awareness                              |         |          |     |      |           |      |
 |           |                                            | Momentary Stasis                                |         |          |     |      |           |      |
@@ -886,7 +890,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Invocation: Gift of the Ever-Living Ones        |         |          |     |      |           |      |
 |           |                                            | Invocation: Gift of the Protectors              |         |          |     |      |           |      |
 |           |                                            | Invocation: Grasp of Hadar                      |         |          | ☑   |      |           |      |
-|           |                                            | Invocation: Improved Pact Weapon                |         |          |     |      |           |      |
+|           |                                            | Invocation: Improved Pact Weapon                |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Investment of the Chain Master      |         |          | ☑   |      |           |      |
 |           |                                            | Invocation: Lance of Lethargy                   |         |          |     |      |           |      |
 |           |                                            | Invocation: Lifedrinker                         |         |          |     |      |           |      |
@@ -1004,7 +1008,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Metamagic: Subtle Spell                         |         |          |     |      |           |      |
 |           |                                            | Metamagic: Transmuted Spell                     |         |          | ☑   |      |           |      |
 |           |                                            | Metamagic: Twinned Spell                        | ☑       |          | ☑   |      |           |      |
-|           | Pact Boons - Warlock                       | Pact Boon: Pact of the Blade                    |         |          |     |      |           |      |
+|           | Pact Boons - Warlock                       | Pact Boon: Pact of the Blade                    |         |          | ☑   |      |           |      |
 |           |                                            | Pact Boon: Pact of the Chain                    |         |          |     |      |           |      |
 |           |                                            | Pact Boon: Pact of the Talisman                 |         |          |     |      |           |      |
 |           |                                            | Pact Boon: Pact of the Tome                     |         |          |     |      |           |      |
@@ -1046,7 +1050,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Fighting Style: Blind Fighting                  |         |          |     |      |           |      |
 |           |                                            | Fighting Style: Defense                         |         | ☑        |     |      |           | ☑    |
 |           |                                            | Fighting Style: Dueling                         |         |          |     |      |           |      |
-|           |                                            | Fighting Style: Great Weapon Fighting           |         |          |     |      |           |      |
+|           |                                            | Fighting Style: Great Weapon Fighting           |         |          |     |      |           | ☑    |
 |           |                                            | Fighting Style: Interception                    |         |          |     |      |           | ☑    |
 |           |                                            | Fighting Style: Protection                      |         |          |     |      |           |      |
 |           |                                            | Fighting Style: Superior Technique              |         |          |     |      |           |      |
