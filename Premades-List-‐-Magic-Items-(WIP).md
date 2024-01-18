@@ -21,7 +21,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Item Name                                                   | MidiQOL | Midi SRD | CPR | DDBI | Dfreds CE | PISS |
 | ----------------------------------------------------------- | ------- | -------- | --- | ---- | --------- | ---- |
-| Total Counts --->                                           | 0       | 0        | 0   | 0    | 0         | 71   |
+| Total Counts --->                                           | 0       | 0        | 0   | 0    | 0         | 74   |
 | Abracadabrus                                                |         |          |     |      |           |      |
 | Absorbing Tattoo                                            |         |          |     |      |           |      |
 | Absorbing Tattoo, Acid                                      |         |          |     |      |           |      |
@@ -334,6 +334,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Blue Dragon Mask                                            |         |          |     |      |           |      |
 | Bobbing Lily Pad                                            |         |          |     |      |           |      |
 | Bolt of Humanoid Slaying                                    |         |          |     |      |           |      |
+| Bone Die(Legends of Barovia)                                |         |          |     |      |           | ☑    |
 | Bonecounter                                                 |         |          |     |      |           |      |
 | Book of Exalted Deeds                                       |         |          |     |      |           |      |
 | Book of Vile Darkness                                       |         |          |     |      |           |      |
@@ -608,7 +609,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Dragontooth Dagger                                          |         |          |     |      |           |      |
 | Dread Helm                                                  |         |          |     |      |           |      |
 | Dreamlily                                                   |         |          |     |      |           |      |
-| Driftglobe                                                  |         |          |     |      |           |      |
+| Driftglobe                                                  |         |          |     |      |           | ☑    |
 | Drow Poison (Injury)                                        |         |          |     |      |           |      |
 | Drow Shortsword, +1                                         |         |          |     |      |           |      |
 | Drown                                                       |         |          |     |      |           |      |
@@ -1584,6 +1585,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Simic Keyrune                                               |         |          |     |      |           |      |
 | Siren Song Lyre                                             |         |          |     |      |           |      |
 | Skyblinder Staff                                            |         |          |     |      |           |      |
+| Sleeping Dart(Legends of Barovia)                           |         |          |     |      |           | ☑    |
 | Sling Bullets of Althemone                                  |         |          |     |      |           |      |
 | Sling Bullets, +1                                           |         |          |     |      |           |      |
 | Sling Bullets, +2                                           |         |          |     |      |           |      |
