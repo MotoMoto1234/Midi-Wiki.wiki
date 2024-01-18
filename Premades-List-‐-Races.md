@@ -24,7 +24,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Race                              | MidiQOL | Midi SRD | CPR  | DDBI | DfredsCE | PISS |
 | --------------------------------- | ------- | -------- | ---- | ---- | -------- | ---- |
-|                                   | 33      | 0        | 54   | 197  | 4        | 11   |
+|                                   | 33      | 0        | 60   | 198  | 4        | 11   |
 | Generics                          |         |          |      |      |          |      |
 | \-Darkvision                      | ☑       |          |      | ☑    | ☑        |      |
 | \-Darkvision(120)                 |         |          |      | ☑    |          |      |
@@ -62,7 +62,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Bugbear(MotM)                     |         |          |      |      |          |      |
 | \-Darkvision                      | ☑       |          |      | ☑    |          |      |
 | \-Fey Ancestry                    |         |          | ☑    |      |          |      |
-| \-Long-Limbed                     |         |          |      |      |          | ☑    |
+| \-Long-Limbed                     |         |          | ☑    |      |          | ☑    |
 | \-Powerful Build                  |         |          |      | ☑    |          |      |
 | \-Sneaky                          |         |          |      | ☑    |          |      |
 | \-Surprise Attack                 |         |          |      |      |          |      |
@@ -90,7 +90,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Vengeful Assault                |         |          |      | ☑    |          |      |
 | \-Chromatic Warding               |         |          | ☑    |      |          |      |
 | \-Gem Flight                      |         |          | ☑    |      |          |      |
-| \-Metallic Breath Weapon          |         |          |      |      |          |      |
+| \-Metallic Breath Weapon          |         |          | ☑    |      |          |      |
 | Duergar                           |         |          |      |      |          |      |
 | \-Darkvision(120)                 |         |          |      | ☑    |          |      |
 | \-Duergar Magic                   |         |          |      | ☑    |          |      |
@@ -190,7 +190,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Tinker                          |         |          |      | ☑    |          |      |
 | Gnome, Mark of Scribing           |         |          |      |      |          |      |
 | \-Gnome Cunning                   |         |          | ☑    |      |          |      |
-| \-Gifted Scribe                   |         |          |      |      |          |      |
+| \-Gifted Scribe                   |         |          | ☑    |      |          |      |
 | \-Scribe's Insight                |         |          |      | ☑    |          |      |
 | \-Spells of the Mark              |         |          |      |      |          |      |
 | Gnome, Forest                     |         |          |      |      |          |      |
@@ -199,16 +199,16 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Speak with Small Beasts         |         |          |      |      |          |      |
 | Goblin                            |         |          |      |      |          |      |
 | \-Fey Ancestry                    |         |          | ☑    |      |          |      |
-| \-Fury of the Small               |         |          |      |      |          | ☑    |
+| \-Fury of the Small               |         |          |      | ☑    |          | ☑    |
 | \-Nimble Escape                   |         |          |      | ☑    |          |      |
 | Goliath                           |         |          |      |      |          |      |
 | \-Little Giant                    |         |          |      | ☑    |          |      |
 | \-Mountain Born                   |         |          |      | ☑    |          |      |
-| \-Stone's Endurance               |         |          |      | ☑    |          |      |
+| \-Stone's Endurance               |         |          | ☑    | ☑    |          |      |
 | Hadozee                           |         |          |      |      |          |      |
 | \-Dexterous Feet                  |         |          |      | ☑    |          |      |
 | \-Glide                           |         |          |      | ☑    |          |      |
-| \-Hadozee Dodge                   |         |          |      | ☑    |          | ☑    |
+| \-Hadozee Dodge                   |         |          | ☑    | ☑    |          | ☑    |
 | Half-Elf                          |         |          |      |      |          |      |
 | \-Darkvision                      | ☑       |          |      | ☑    |          |      |
 | \-Fey Ancestry                    | ☑       |          | ☑    |      |          |      |
@@ -224,7 +224,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | \-Darkvision                      | ☑       |          |      | ☑    |          |      |
 | \-Fey Ancestry                    | ☑       |          | ☑    |      |          |      |
 | \-Languages                       |         |          |      | ☑    |          |      |
-| \-Windwright’s Intuition          |         |          |      |      |          |      |
+| \-Windwright’s Intuition          |         |          | ☑    |      |          |      |
 | \-Storm’s Boon                    |         |          |      | ☑    |          |      |
 | \-Headwinds                       |         |          |      | ☑    |          |      |
 | Half-Elf, Aquatic                 |         |          |      |      |          |      |
