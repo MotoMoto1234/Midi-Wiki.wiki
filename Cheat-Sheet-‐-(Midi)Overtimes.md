@@ -100,4 +100,6 @@ macro="name of world macro",
 
 label=REPLACETHIS
 name=REPLACETHIS     //Optional replacement, using this will cause a hard requirement of 11.1.8 midiqol.
+
+chatFlavor=REPLACETHIS      //only valid for midi 11.3.17+
 ```
