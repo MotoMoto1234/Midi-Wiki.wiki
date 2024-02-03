@@ -1,5 +1,6 @@
 To find stuff to use select an actors token and type `_token.actor.getRollData()` in the console  
 
+You can also reference anything in midi's workflow too, but to get the workflow data you need to run a console.log(workflow) in an on use macro and study the output in console.  
 
 
 Key or legend:  
@@ -67,4 +68,8 @@ target.details.type?.value === "undead" || target.details.race.toLocaleLowerCase
 ```js
 workflow.actor.items.getName('Longsword')
 //true if this item is present
+```
+```js
+workflow.advantage
+//true if the workflow's attack had advantage
 ```
