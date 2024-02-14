@@ -23,7 +23,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Feat                                        | MidiQOL | MidiSRD | CPR | DDBI | Dfreds CE | PISS |
 | ------------------------------------------- | ------- | ------- | --- | ---- | --------- | ---- |
-|                                             | 1       | 0       | 26  | 14   | 2         | 7    |
+|                                             | 1       | 0       | 27  | 14   | 2         | 10   |
 | Aberrant Dragonmark                         |         |         |     |      |           |      |
 | Actor                                       |         |         |     |      |           |      |
 | Adept of the Black Robes                    |         |         |     |      |           |      |
@@ -45,7 +45,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Dragon Fear                                 |         |         |     |      |           |      |
 | Dragon Hide                                 |         |         |     | ☑    |           |      |
 | Drow High Magic                             |         |         |     |      |           |      |
-| Dual Wielder                                |         |         |     |      |           |      |
+| Dual Wielder                                |         |         | ☑   |      |           | ☑    |
 | Dungeon Delver                              |         |         |     |      |           | ☑    |
 | Durable                                     |         |         |     |      |           |      |
 | Dwarven Fortitude                           |         |         |     |      |           |      |
@@ -65,7 +65,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Fury of the Frost Giant: Frigid Retaliation |         |         | ☑   |      |           |      |
 | Gift of the Chromatic Dragon                |         |         | ☑   |      |           |      |
 | Gift of the Gem Dragon                      |         |         |     |      |           |      |
-| Gift of the Metallic Dragon                 |         |         |     |      |           |      |
+| Gift of the Metallic Dragon                 |         |         |     |      |           | ☑    |
 | Grappler                                    |         |         |     |      |           |      |
 | Great Weapon Master                         |         |         |     |      | ☑         | ☑    |
 | Guile of the Cloud Giant: Cloudy Escape     |         |         | ☑   |      |           |      |
@@ -117,7 +117,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Second Chance                               |         |         |     |      |           |      |
 | Sentinel                                    |         |         |     | ☑    |           |      |
 | Shadow Touched                              |         |         |     |      |           |      |
-| Sharpshooter                                |         |         |     | ☑    | ☑         |      |
+| Sharpshooter                                |         |         |     | ☑    | ☑         | ☑    |
 | Shield Master                               |         |         |     |      |           |      |
 | Skill Expert                                |         |         |     |      |           |      |
 | Skilled                                     |         |         |     |      |           |      |
