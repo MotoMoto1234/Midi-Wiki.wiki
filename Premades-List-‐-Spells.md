@@ -1,6 +1,6 @@
 *I am not grading the level of automation.  Some items simply just have a unique target setup for midi, or others just simply have the table to roll in the description to count as automated.   
 
-*Generally speaking, I recommend you install all of these modules.  It was hard to tell what was DDBI and what was from the other modules so it likely has false positives that are actually from CPR or Midi SRD.  
+*I recommend all midi users install Dndbeyond importer, even if just for the SRD, Chris' Premades, Gambit's Premades, and  Midi Item Showcase - Community.  
 
 **If you can't find your spell try searching without the proper noun**
 
@@ -25,10 +25,9 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	22	|	79	|	129	|	139	|	76	|	45	|
-|	A's Horrid Wilting	|		|		|		|		|		|		|
+|	SPELLS	|	23	|	77	|	128	|	138	|	74	|	48	|
+|	Abi-Dalzim's Horrid Wilting	|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|
-|	Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
 |	Acid Splash	|		|		|		|	☑	|		|		|
 |	Aganazzar's Scorcher	|		|		|		|	☑	|		|		|
 |	Aid	|		|	☑	|		|	☑	|	☑	|	☑	|
@@ -46,9 +45,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Antipathy/Sympathy	|		|		|		|		|		|		|
 |	Arcane Eye	|		|	☑	|		|		|		|		|
 |	Arcane Gate	|		|		|		|		|		|		|
-|	Arcane Hand	|		|	☑	|	☑	|		|	☑	|		|
 |	Arcane Lock	|		|		|		|		|		|		|
-|	Arcanist's Magic Aura	|		|		|		|		|		|		|
 |	Armor of Agathys	|		|		|	☑	|	☑	|		|	☑	|
 |	Arms of Hadar	|		|		|	☑	|		|		|		|
 |	Ashardalon's Stride	|		|		|		|		|		|		|
@@ -67,11 +64,10 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Beast Sense	|		|		|		|		|		|		|
 |	Bestow Curse	|		|		|	☑	|		|		|		|
 |	Bigby's Hand	|		|	☑	|	☑	|		|	☑	|		|
-|	Black Tentacles	|		|	☑	|		|	☑	|	☑	|	☑	|
 |	Blade Barrier	|		|		|		|		|		|		|
 |	Blade of Disaster	|		|		|		|		|		|		|
 |	Blade Ward	|		|		|	☑	|	☑	|		|		|
-|	Bless	|		|	☑	|		|	☑	|	☑	|		|
+|	Bless	|		|	☑	|		|	☑	|	☑	|	☑	|
 |	Blight	|		|		|	☑	|		|		|		|
 |	Blinding Smite	|		|		|		|		|		|	☑	|
 |	Blindness/Deafness	|		|	☑	|		|	☑	|	☑	|		|
@@ -95,7 +91,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Chill Touch	|	☑	|		|	☑	|	☑	|		|		|
 |	Chromatic Orb	|		|		|	☑	|	☑	|		|		|
 |	Circle of Death	|		|		|		|		|		|		|
-|	Circle of Power	|		|		|		|		|		|		|
+|	Circle of Power	|	☑	|		|		|		|		|		|
 |	Clairvoyance	|		|		|		|		|		|		|
 |	Clone	|		|		|		|		|		|		|
 |	Cloud of Daggers	|		|		|		|		|		|	☑	|
@@ -188,6 +184,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Enthrall	|		|		|		|		|		|		|
 |	Erupting Earth	|		|		|		|		|		|		|
 |	Etherealness	|		|		|		|		|		|		|
+|	Evard's Black Tentacles	|		|		|		|	☑	|	☑	|	☑	|
 |	Expeditious Retreat	|		|		|		|		|		|		|
 |	Eyebite	|		|	☑	|		|	☑	|		|		|
 |	Fabricate	|		|		|		|		|		|		|
@@ -233,7 +230,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Geas	|		|	☑	|		|	☑	|		|		|
 |	Gentle Repose	|		|		|		|		|		|		|
 |	Giant Insect	|		|	☑	|		|		|		|		|
-|	Gift of Alacrity	|		|		|		|		|		|		|
+|	Gift of Alacrity	|		|		|		|		|		|	☑	|
 |	Gift of Gab	|		|		|		|		|		|		|
 |	Glibness	|		|		|		|		|		|		|
 |	Globe of Invulnerability	|		|		|		|		|	☑	|		|
@@ -328,7 +325,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Magnificent Mansion	|		|		|		|		|		|		|
 |	Magnify Gravity	|		|		|		|		|		|		|
 |	Major Image	|		|		|		|		|		|		|
-|	Mass Cure Wounds	|		|		|	☑	|		|		|		|
+|	Mass Cure Wounds	|	☑	|		|	☑	|		|		|		|
 |	Mass Heal	|		|		|		|		|		|		|
 |	Mass Healing Word	|		|		|		|		|		|		|
 |	Mass Polymorph	|		|		|		|		|		|		|
@@ -336,8 +333,8 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	M's Earthen Grasp	|		|		|		|		|		|		|
 |	Maze	|		|		|		|		|		|		|
 |	Meld into Stone	|		|		|		|		|		|		|
-|	M's Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
-|	M's Minute Meteors	|	☑	|		|		|		|		|		|
+|	Melf's Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|
+|	Melf's Minute Meteors	|	☑	|		|		|		|		|		|
 |	Mending	|		|		|		|		|		|		|
 |	Mental Prison	|		|		|		|		|		|		|
 |	Message	|		|		|		|		|		|		|
@@ -423,7 +420,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Scatter	|		|		|		|		|		|	☑	|
 |	Scorching Ray	|		|		|	☑	|		|		|		|
 |	Scrying	|		|		|		|		|		|		|
-|	Searing Smite	|		|		|	☑	|		|		|		|
+|	Searing Smite	|		|		|	☑	|		|		|	☑	|
 |	Secret Chest	|		|		|		|		|		|		|
 |	See invisibility	|		|		|		|	☑	|		|		|
 |	Seeming	|		|		|		|		|		|		|
@@ -553,7 +550,3 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Wristpocket	|		|		|		|		|		|		|
 |	Zephyr Strike	|		|		|		|	☑	|		|		|
 |	Zone of Truth	|		|		|	☑	|		|		|		|
-
-
-
-
