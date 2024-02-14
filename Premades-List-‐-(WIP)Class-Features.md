@@ -35,7 +35,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Spell-Storing Item                              |         |          |     |      |           |      |
 |           |                                            | Magic Item Savant                               |         |          |     |      |           |      |
 |           |                                            | Magic Item Master                               |         |          |     |      |           |      |
-|           |                                            | Soul of Artifice                                |         |          |     |      |           |      |
+|           |                                            | Soul of Artifice                                |         |          |     |      |           | ☑    |
 |           | Alchemist                                  | Experimental Elixir                             |         |          | ☑   |      |           |      |
 |           |                                            | Tool Proficiency (Alchemist)                    |         |          |     |      |           |      |
 |           |                                            | Alchemist Spells                                |         |          |     |      |           |      |
@@ -204,7 +204,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Eyes of the Grave                               |         |          |     |      |           |      |
 |           |                                            | Domain Spells (Grave Domain)                    |         |          |     |      |           |      |
 |           |                                            | Channel Divinity: Path to the Grave             |         |          | ☑   |      |           |      |
-|           |                                            | Sentinel at Death’s Door                        |         |          |     |      |           |      |
+|           |                                            | Sentinel at Death’s Door                        |         |          |     |      |           | ☑    |
 |           |                                            | Potent Spellcasting (Grave Domain)              |         |          | ☑   |      |           |      |
 |           |                                            | Keeper of Souls                                 |         |          |     |      |           |      |
 |           | Knowledge Domain                           | Blessings of Knowledge                          |         |          |     |      |           |      |
@@ -268,7 +268,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Channel Divinity: Twilight Sanctuary            |         |          | ☑   |      |           |      |
 |           |                                            | Steps of Night                                  |         |          | ☑   |      |           |      |
 |           |                                            | Divine Strike (Twilight Domain)                 |         |          | ☑   |      |           |      |
-|           |                                            | Twilight Shroud                                 |         |          |     |      |           |      |
+|           |                                            | Twilight Shroud                                 |         |          | ☑   |      |           |      |
 |           | War Domain                                 | Bonus Proficiencies (War Domain)                |         |          |     |      |           |      |
 |           |                                            | War Priest                                      |         |          |     |      |           |      |
 |           |                                            | Domain Spells (War Domain)                      |         |          |     |      |           |      |
@@ -361,12 +361,12 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Additional Fighting Style                       |         |          |     |      |           |      |
 |           |                                            | Superior Critical                               |         | ☑        |     |      |           |      |
 |           |                                            | Survivor                                        |         |          |     |      |           |      |
-|           | Echo Knight                                | Manifest Echo                                   |         |          |     |      |           |      |
-|           |                                            | Unleash Incarnation                             |         |          |     |      |           |      |
-|           |                                            | Echo Avatar                                     |         |          |     |      |           |      |
+|           | Echo Knight                                | Manifest Echo                                   |         |          | ☑   |      |           |      |
+|           |                                            | Unleash Incarnation                             |         |          | ☑   |      |           |      |
+|           |                                            | Echo Avatar                                     |         |          | ☑   |      |           |      |
 |           |                                            | Shadow Martyr                                   |         |          |     |      |           |      |
-|           |                                            | Reclaim Potential                               |         |          |     |      |           |      |
-|           |                                            | Legion of One                                   |         |          |     |      |           |      |
+|           |                                            | Reclaim Potential                               |         |          | ☑   |      |           |      |
+|           |                                            | Legion of One                                   |         |          | ☑   |      |           |      |
 |           | Eldritch Knight                            | Spellcasting (Eldritch Knight)                  |         |          |     |      |           |      |
 |           |                                            | Weapon Bond                                     |         |          |     |      |           |      |
 |           |                                            | War Magic                                       |         |          |     |      |           |      |
@@ -526,7 +526,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           | Oath of the Crown                          | Channel Divinity: Champion Challenge            |         |          |     |      |           |      |
 |           |                                            | Channel Divinity: Turn the Tide                 |         |          |     |      |           |      |
 |           |                                            | Oath Spells (Oath of the Crown)                 |         |          |     |      |           |      |
-|           |                                            | Divine Allegiance                               |         |          |     |      |           |      |
+|           |                                            | Divine Allegiance                               |         |          |     |      |           | ☑    |
 |           |                                            | Unyielding Spirit                               |         |          |     |      |           |      |
 |           |                                            | Exalted Champion                                |         |          |     |      |           |      |
 |           | Oath of the Open Sea                       | Channel Divinity: Marine Layer                  |         |          |     |      |           |      |
@@ -547,12 +547,12 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Relentless Avenger                              |         |          |     |      |           |      |
 |           |                                            | Soul of Vengeance                               |         |          |     |      |           |      |
 |           |                                            | Avenging Angel                                  |         |          |     |      |           |      |
-|           | Oathbreaker                                | Channel Divinity: Control Undead                |         |          |     |      |           |      |
-|           |                                            | Channel Divinity: Dreadful Aspect               |         |          |     |      |           |      |
+|           | Oathbreaker                                | Channel Divinity: Control Undead                |         |          | ☑   |      |           |      |
+|           |                                            | Channel Divinity: Dreadful Aspect               |         |          | ☑   |      |           |      |
 |           |                                            | Oathbreaker Spells                              |         |          |     |      |           |      |
 |           |                                            | Aura of Hate                                    |         |          |     | ☑    |           |      |
 |           |                                            | Supernatural Resistance                         |         |          |     |      |           |      |
-|           |                                            | Dread Lord                                      |         |          |     |      |           |      |
+|           |                                            | Dread Lord                                      |         |          | ☑   |      |           |      |
 | Ranger    | Class Features                             | Favored Enemy                                   |         |          |     |      |           |      |
 |           |                                            | Natural Explorer                                |         |          |     |      |           | ☑    |
 |           |                                            | Deft Explorer                                   |         |          |     |      |           |      |
@@ -983,7 +983,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Piercing Shot                                   |         |          |     |      |           |      |
 |           |                                            | Violent Shot                                    |         |          |     |      |           |      |
 |           |                                            | Winging Shot                                    |         |          |     |      |           |      |
-|           | Psionic Powers (Psi Warrior) - Psi Warrior | Psionic Power: Protective Field                 |         |          |     |      |           |      |
+|           | Psionic Powers (Psi Warrior) - Psi Warrior | Psionic Power: Protective Field                 |         |          |     |      |           | ☑    |
 |           |                                            | Psionic Power: Psionic Strike                   |         |          |     |      |           |      |
 |           |                                            | Psionic Power: Telekinetic Movement             |         |          |     |      |           |      |
 |           |                                            | Telekinetic Adept: Psi-Powered Leap             |         |          |     |      |           |      |
