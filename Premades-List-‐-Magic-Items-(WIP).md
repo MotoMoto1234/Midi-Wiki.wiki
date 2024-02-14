@@ -21,7 +21,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Item Name                                                   | MidiQOL | Midi SRD | CPR | DDBI | Dfreds CE | PISS |
 | ----------------------------------------------------------- | ------- | -------- | --- | ---- | --------- | ---- |
-| Total Counts --->                                           | 0       | 0        | 0   | 0    | 0         | 74   |
+| Total Counts --->                                           | 0       | 0        | 1   | 0    | 0         | 75   |
 | Abracadabrus                                                |         |          |     |      |           |      |
 | Absorbing Tattoo                                            |         |          |     |      |           |      |
 | Absorbing Tattoo, Acid                                      |         |          |     |      |           |      |
@@ -257,6 +257,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Baba Yaga's Mortar and Pestle                               |         |          |     |      |           |      |
 | Baba Yaga's Pestle                                          |         |          |     |      |           |      |
 | Back Talker                                                 |         |          |     |      |           |      |
+| Bad News                                                    |         |          | ☑   |      |           |      |
 | Badge of the Watch                                          |         |          |     |      |           |      |
 | Bag of Beans                                                |         |          |     |      |           |      |
 | Bag of Bounty                                               |         |          |     |      |           |      |
@@ -771,7 +772,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Grovelthrash (Exalted)                                      |         |          |     |      |           |      |
 | Gruul Guild Signet                                          |         |          |     |      |           |      |
 | Gruul Keyrune                                               |         |          |     |      |           |      |
-| Guardian Emblem                                             |         |          |     |      |           |      |
+| Guardian Emblem                                             |         |          |     |      |           | ☑    |
 | Gulthias Staff                                              |         |          |     |      |           |      |
 | Gurt's Greataxe                                             |         |          |     |      |           |      |
 | Halberd of Warning                                          |         |          |     |      |           |      |
