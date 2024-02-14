@@ -20,9 +20,9 @@ MaxPat:  No link, if you see him thank him for his contributions!
 
 __***Changelog***__: 2/14/24
 
-**__Wiki Wednesday? Update__**
-(Bolded entries are first to make it)
-**Midi-Verse Highlights:**
+**__Wiki Wednesday? Update__**  
+(Bolded entries are first to make it)  
+**Midi-Verse Highlights:**  
 
 **MotoMoto**:  
 -Wiki: Sorry for the delayed update!  
