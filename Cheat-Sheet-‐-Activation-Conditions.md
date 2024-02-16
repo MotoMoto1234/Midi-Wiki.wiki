@@ -28,6 +28,8 @@ Any of the following can have "target." or "source."
 ```js
 !target.effects.some(eff=>eff.name.toLowerCase().includes('blind'))  
 //true if target does not have an effect with the word blind in it  
+!target.appliedEffects.some(eff=>eff.name.toLowerCase().includes('blind'))
+//For use in dnd5e 3.0+ or midiqol 11.4.0+
 ```
 ```js
 target.abilities.str.value >= 22  
@@ -52,6 +54,8 @@ target.attributes.hp.value !== target.attributes.hp.max
 ```js
 target.effects.some(e=>e.name == 'EffectNameHere' && !e.disabled)  
 //true if the target has the Blinded Status Effect, no matter which module you use to set it up. ~ I think it should work :D 
+target.appliedEffects.some((e) => e.name == effectName && !e.disabled)
+//only works in dnd5e 3.0+ and midiqol 11.4.0+
 ```
 ```js
 target.details.type?.value === "undead" || target.details.race.toLocaleLowerCase().includes("undead")
