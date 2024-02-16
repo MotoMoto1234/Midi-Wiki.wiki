@@ -54,8 +54,8 @@ target.attributes.hp.value !== target.attributes.hp.max
 ```js
 target.effects.some(e=>e.name == 'EffectNameHere' && !e.disabled)  
 //true if the target has the Blinded Status Effect, no matter which module you use to set it up. ~ I think it should work :D 
-target.appliedEffects.some((e) => e.name == effectName && !e.disabled)
-//only works in dnd5e 3.0+ and midiqol 11.4.0+
+target.appliedEffects.some((e) => e.name == effectName)
+//only works in dnd5e 3.0+ and midiqol 11.4.0+(also disabled doesn't need to be checked against in 3.0 dnd5e so its omitted)
 ```
 ```js
 target.details.type?.value === "undead" || target.details.race.toLocaleLowerCase().includes("undead")
