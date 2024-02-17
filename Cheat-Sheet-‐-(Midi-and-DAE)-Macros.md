@@ -27,7 +27,7 @@ _token.actor.items.getName('name of the Item')
 ```
 Effect on actor in midiqol 11.4.x+:
 ```
-_token.actor.appliedEffects.getName('name of the effect')
+_token.actor.appliedEffects.find(ef => ef.name === "name of the effect")
 ```
 Effect on actor in midiqol earlier than 11.4.x:
 ```
