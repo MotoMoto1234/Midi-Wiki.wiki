@@ -27,7 +27,7 @@ _token.actor.items.getName('name of the Item')
 ```
 Effect on actor:
 ```
-_token.actor.effects.getName('name of the effect')
+_token.actor.appliedEffects.getName('name of the effect')
 ```
 Console commands to get info:  
 
