@@ -25,9 +25,13 @@ Item:
 ```
 _token.actor.items.getName('name of the Item')
 ```
-Effect on actor:
+Effect on actor in midiqol 11.4.x+:
 ```
 _token.actor.appliedEffects.getName('name of the effect')
+```
+Effect on actor in midiqol earlier than 11.4.x:
+```
+_token.actor.effects.getName('name of the effect')
 ```
 Console commands to get info:  
 
