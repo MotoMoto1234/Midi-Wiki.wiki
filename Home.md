@@ -14,7 +14,9 @@ MotoMoto:  https://ko-fi.com/motomoto0295
 
 Gambit:  https://ko-fi.com/gambit07  
 
-MaxPat:  No link, if you see him thank him for his contributions!
+MaxPat:  No link, if you see him thank him for his contributions!  
+
+Tminz: https://ko-fi.com/tminz  
 
 
 
