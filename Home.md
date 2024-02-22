@@ -18,8 +18,137 @@ MaxPat:  No link, if you see him thank him for his contributions!
 
 Tminz: https://ko-fi.com/tminz  
 
+**__Wiki Wednesday? Update__**  
+(Bolded entries are first to make it)  
+**Midi-Verse Highlights:**  
 
+**MotoMoto**  
+*Wiki*  
+ - Update for week of 02/21/2024  
+ - Fixed overflow issue in spell checklist  
+ - added GPS Columns  
+ - Added Kinetic Jaunt to Spells  
+ - Fix for oddball apostrophe's 
 
+**Tposney**  
+*Midi*  
+ - Open Beta for dnd5e 3.0 Midiqol has started see this pin for instructions: https://discord.com/channels/915186263609454632/1207475243317338152/1208020173538328576  
+ 
+*Dae*  
+ - DAE is not split into two branches for the beta, stay up to date on it.  
+ - DAE is again system agnostic  
+ 
+*Scriptlets*  
+ - dnd5e 3.0 compatible released, some features only work with the legacy sheet however.  
+ 
+*Item Collection*  
+*Times Up*  
+ - Complete rewrite of Times up happened, alot better performance in dnd5e 3.0  
+
+**Aedif**  
+*TG*  
+ - TG now handles z axis measurements  
+ - Permanent range highlighter features  
+ - Combat only cover readouts feature added  
+ 
+*Mass Edit*  
+*TVA*  
+*SoT*  
+
+**Caewok**  
+*ATC*  
+*Elevation Ruler*  
+ - Lots of pathfinding improvements  
+ 
+*Terrain Mapper*  
+ - A fix for a bug interacting with elevation ruler  
+ 
+*ATV*  
+*Elevated Vision*  
+ - Tweaks to work with Elevation ruler  
+ 
+*Light/Sound Mask*  
+*Walled Templates*  
+
+**Chris**  
+*CPR*  
+ - CPR beta started for use in Midi beta for dnd5e 3.0, must install it manually via the link in all releases for the beta  
+ - Added Sidebar Macros and Temporary Effects as token statuses as optional settings(beta only and likely dnd5e 3.0 only as well)  
+  
+**MrPrimate**  
+*DDBI*  
+ - Tidy Official integration  
+ - Humblewood added  
+ - New option for adventure muncher so that you can keep the books stored in a compendium instead of sidebar.  
+ - Fix for phantasmal killer spell, remunch it with update existing things  
+ - Weapons no longer have uses prompt checked by default  
+ - Hound of Ill omen has been patched, re-import it to character sheets(character importer not muncher)  
+ 
+*Active-Auras*  
+*Link Item Resource*  
+
+**Saibot**  
+*LNK*  
+*Rideable*  
+*Perceptive*  
+ - Improved Wall Height and Levels integration  
+ - Fix for a glitch with midiqol and spotting  
+
+__*Spells*__  
+*MidiQOL*  
+*PISS*  
+*GPS*  
+ - Toll the Dead, **Infestation**, **Kinetic Jaunt**, **Cause Fear**, **Jim's Magic Missile**, Entangle, Tasha's Hideous Laughter, Vicious Mockery, Dissonant Whispers, Ray of Sickness, Enemies Abound, Evard's Black Tentacles, Motivational Speech, Identify, Stinking Cloud, Scatter, Enervation, Holy Aura, Confusion, Dragon's Breath, Circle of Power, Cloud of Daggers  
+ 
+*CPR*  
+ - Chaos Bolt  
+ 
+*DDBI*  
+
+__*Feats*__  
+*PISS*  
+*GPS*  
+ - **Mobile**, **Polearm Master**, **Sentinel**  
+ 
+*CPR*  
+*DDBI*  
+
+__*Classes & Subclasses*__ **Work in Progress...Progress**  
+*PISS*  
+ - Primal Champion, **Indomitable Might** by Muhammad2126, Lay on Hands, **Tomb of Levistus** by pospa4  
+ 
+*GPS*  
+ - **Fancy Footwork**, Perfected Armor, Hunter's Sense, Scornful Rebuke, Conquering Presence, Emboldening Bond, Protective Bond, Aura of Conquest, Portent, Greater Portent, Perfect Self, Defile Ground, **Divine Sense**, Stroke of Luck  
+ 
+*CPR*  
+ - Lay on Hands  
+ 
+*DDBI*  
+
+__*Races*__  
+*PISS*  
+*GPS*  
+*CPR*  
+*DDBI*  
+
+__*Items*__ **Work in Progress...Progress**  
+*PISS*  
+ - Mundane:  
+ - Rare:  **Scaled Ornament** by Muhammad2126  
+ - Third Party:   
+ - Homebrew:  
+ 
+*GPS*  
+ - Mundane:  Lantern, Bullseye, Torch, Lantern, Hooded  
+ - Rare:  **Staff of Rooted Hills**, Rod of the Pact Keeper(1, 2, 3), **Staff of Withering**  
+ - Third Party:  
+ - Homebrew:  
+ 
+*CPR*  
+ - Mundane:  
+ - Rare:  
+ - Third Party:  
+ - Homebrew:  
 __***Changelog***__: 2/14/24
 
 **__Wiki Wednesday? Update__**  
