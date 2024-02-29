@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|	GPS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	23	|	77	|	130	|	137	|	74	|	33	|	22	|
+|	SPELLS	|	23	|	77	|	130	|	137	|	74	|	33	|	23	|
 |	Abi-Dalzim's Horrid Wilting	|		|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|		|
 |	Acid Splash	|		|		|		|	☑	|		|		|		|
@@ -122,7 +122,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Control Weather	|		|		|		|		|		|		|		|
 |	Control Winds	|		|		|		|		|		|		|		|
 |	Cordon of Arrows	|		|		|		|		|		|		|		|
-|	Counterspell	|		|		|		|		|		|		|		|
+|	Counterspell	|		|		|		|		|		|		|	☑	|
 |	Create Bonfire	|		|		|		|	☑	|		|		|		|
 |	Create Food and Water	|		|		|		|		|		|		|		|
 |	Create Homunculus	|		|		|		|		|		|		|		|
@@ -550,3 +550,5 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Wristpocket	|		|		|		|		|		|		|		|
 |	Zephyr Strike	|		|		|		|	☑	|		|		|		|
 |	Zone of Truth	|		|		|	☑	|		|		|		|		|
+
+
