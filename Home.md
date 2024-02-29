@@ -18,7 +18,7 @@ MaxPat:  No link, if you see him thank him for his contributions!
 
 Tminz: https://ko-fi.com/tminz  
 
-``` ```
+``` ```  
 **__Wiki Wednesday? Update__**  
 (Bolded entries are first to make it)  
 **Midi-Verse Highlights:**  
@@ -131,7 +131,7 @@ __*Items*__ **Work in Progress...Progress**
  - Third Party:  
  - Homebrew:  
 
-``` ```
+``` ```  
 **__Wiki Wednesday? Update__**  
 (Bolded entries are first to make it)  
 **Midi-Verse Highlights:**  
