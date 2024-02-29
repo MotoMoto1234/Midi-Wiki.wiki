@@ -81,12 +81,13 @@ Tminz: https://ko-fi.com/tminz
 *LNK*  
 *Rideable*  
 *Perceptive*  
-
+  
 __*Spells*__  
 *MidiQOL*  
 *PISS*  
  - **Raise Dead** by SagaTympana, **Resurrection** by SagaTympana  
 *GPS*  
+ - **Counterspell**
 *CPR*  
  - Heroism  
 *DDBI*  
