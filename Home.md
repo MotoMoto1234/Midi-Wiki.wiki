@@ -114,14 +114,14 @@ __*Races*__
 
 __*Items*__ **Work in Progress...Progress**  
 *PISS*  
- - Mundane:  
- - Rare:  **Dust of Dryness** by Me!, 
- - Third Party:   **Lila's Famous Mushroom Tea(Legends of Barovia)** by Me!
+ - Mundane:  **Ryath Root** by Me!, **Wildroot** by Me!, **Wukka Nuts** By Me!  
+ - Rare:  **Dust of Dryness** by Me!  
+ - Third Party:   **Lila's Famous Mushroom Tea(Legends of Barovia)** by Me!  
  - Homebrew:  
  
 *GPS*  
- - Mundane:  Lantern, Bullseye, Torch, Lantern, Hooded  
- - Rare:  **Staff of Rooted Hills**, Rod of the Pact Keeper(1, 2, 3), **Staff of Withering**  
+ - Mundane:  
+ - Rare:  
  - Third Party:  
  - Homebrew:  
  
@@ -129,7 +129,7 @@ __*Items*__ **Work in Progress...Progress**
  - Mundane:  
  - Rare:  
  - Third Party:  
- - Homebrew:
+ - Homebrew:  
 
 ``` ```
 **__Wiki Wednesday? Update__**  
