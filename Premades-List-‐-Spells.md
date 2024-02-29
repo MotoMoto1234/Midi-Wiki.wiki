@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|	GPS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	23	|	77	|	129	|	137	|	74	|	49	|	22	|
+|	SPELLS	|	23	|	77	|	130	|	137	|	74	|	33	|	22	|
 |	Abi-Dalzim's Horrid Wilting	|		|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|		|
 |	Acid Splash	|		|		|		|	☑	|		|		|		|
@@ -91,10 +91,10 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Chill Touch	|	☑	|		|	☑	|	☑	|		|		|		|
 |	Chromatic Orb	|		|		|	☑	|	☑	|		|		|		|
 |	Circle of Death	|		|		|		|		|		|		|		|
-|	Circle of Power	|	☑	|		|		|		|		|	☑	|	☑	|
+|	Circle of Power	|	☑	|		|		|		|		|		|	☑	|
 |	Clairvoyance	|		|		|		|		|		|		|		|
 |	Clone	|		|		|		|		|		|		|		|
-|	Cloud of Daggers	|		|		|		|		|		|	☑	|	☑	|
+|	Cloud of Daggers	|		|		|		|		|		|		|	☑	|
 |	Cloudkill	|		|		|	☑	|		|		|		|		|
 |	Color Spray	|		|		|		|	☑	|		|		|		|
 |	Command	|		|	☑	|		|	☑	|	☑	|		|		|
@@ -104,7 +104,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Comprehend Languages	|		|		|		|	☑	|	☑	|		|		|
 |	Compulsion	|		|		|		|		|		|		|		|
 |	Cone of Cold	|		|		|		|		|		|		|		|
-|	Confusion	|		|	☑	|		|	☑	|		|	☑	|	☑	|
+|	Confusion	|		|	☑	|		|	☑	|		|		|	☑	|
 |	Conjure Animals	|		|		|	☑	|		|		|		|		|
 |	Conjure Barrage	|		|		|		|		|		|		|		|
 |	Conjure Celestial	|		|		|	☑	|		|		|		|		|
@@ -153,7 +153,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Disintegrate	|		|		|	☑	|		|		|		|		|
 |	Dispel Evil and Good	|		|		|		|		|		|		|		|
 |	Dispel Magic	|		|		|		|		|		|		|		|
-|	Dissonant Whispers	|		|		|		|		|		|	☑	|	☑	|
+|	Dissonant Whispers	|		|		|		|		|		|		|	☑	|
 |	Distort Value	|		|		|		|		|		|		|		|
 |	Divination	|		|		|		|		|		|		|		|
 |	Divine Favor	|		|	☑	|		|	☑	|	☑	|		|		|
@@ -161,7 +161,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Dominate Beast	|		|	☑	|		|	☑	|		|		|		|
 |	Dominate Monster	|		|	☑	|		|	☑	|		|		|		|
 |	Dominate Person	|		|	☑	|		|	☑	|		|		|		|
-|	Dragon's Breath	|		|		|	☑	|		|		|	☑	|	☑	|
+|	Dragon's Breath	|		|		|	☑	|		|		|		|	☑	|
 |	D's Instant Summons	|		|		|		|		|		|		|		|
 |	Dream	|		|		|		|		|		|		|		|
 |	Dream of the Blue Veil	|		|		|		|		|		|		|		|
@@ -175,16 +175,16 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Elemental Bane	|		|		|		|		|		|		|		|
 |	Elemental Weapon	|		|		|	☑	|	☑	|		|		|		|
 |	Encode Thoughts	|		|		|		|		|		|		|		|
-|	Enemies Abound	|		|		|		|		|		|	☑	|	☑	|
-|	Enervation	|		|		|		|		|		|	☑	|	☑	|
+|	Enemies Abound	|		|		|		|		|		|		|	☑	|
+|	Enervation	|		|		|		|		|		|		|	☑	|
 |	Enhance Ability	|		|	☑	|		|	☑	|	☑	|		|		|
 |	Enlarge/Reduce	|		|	☑	|	☑	|	☑	|	☑	|		|		|
 |	Ensnaring Strike	|		|		|		|	☑	|		|		|		|
-|	Entangle	|		|	☑	|		|	☑	|		|	☑	|	☑	|
+|	Entangle	|		|	☑	|		|	☑	|		|		|	☑	|
 |	Enthrall	|		|		|		|		|		|		|		|
 |	Erupting Earth	|		|		|		|		|		|		|		|
 |	Etherealness	|		|		|		|		|		|		|		|
-|	Evard's Black Tentacles	|		|		|		|	☑	|	☑	|	☑	|	☑	|
+|	Evard's Black Tentacles	|		|		|		|	☑	|	☑	|		|	☑	|
 |	Expeditious Retreat	|		|		|		|		|		|		|		|
 |	Eyebite	|		|	☑	|		|	☑	|		|		|		|
 |	Fabricate	|		|		|		|		|		|		|		|
@@ -261,11 +261,11 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Heat Metal	|		|		|	☑	|		|		|		|		|
 |	Hellish Rebuke	|		|		|		|	☑	|		|		|		|
 |	Heroes' Feast	|		|	☑	|		|	☑	|	☑	|		|		|
-|	Heroism	|		|	☑	|		|	☑	|	☑	|		|		|
+|	Heroism	|		|	☑	|	☑	|	☑	|	☑	|		|		|
 |	Hex	|		|		|	☑	|		|		|	☑	|		|
 |	Hold Monster	|		|	☑	|		|	☑	|	☑	|		|		|
 |	Hold Person	|	☑	|	☑	|	☑	|	☑	|	☑	|		|		|
-|	Holy Aura	|		|	☑	|		|	☑	|	☑	|	☑	|	☑	|
+|	Holy Aura	|		|	☑	|		|	☑	|	☑	|		|	☑	|
 |	Holy Weapon	|		|		|	☑	|		|		|		|		|
 |	Hunger of Hadar	|		|		|	☑	|		|		|	☑	|		|
 |	Hunter's Mark	|	☑	|		|	☑	|	☑	|	☑	|		|		|
@@ -273,7 +273,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Ice Knife	|		|		|		|	☑	|		|		|		|
 |	Ice Storm	|		|		|	☑	|	☑	|		|		|		|
 |	Id Insinuation	|		|		|		|		|		|	☑	|		|
-|	Identify	|		|		|		|		|		|	☑	|	☑	|
+|	Identify	|		|		|		|		|		|		|	☑	|
 |	Illusory Dragon	|		|		|		|		|		|		|		|
 |	Illusory Script	|		|		|		|		|		|		|		|
 |	Immolation	|		|		|		|		|		|	☑	|		|
@@ -355,7 +355,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	M's Magnificent Mansion	|		|		|		|		|		|		|		|
 |	M's Private Sanctum	|		|		|		|		|		|		|		|
 |	M's Sword	|		|		|		|	☑	|		|	☑	|		|
-|	Motivational Speech	|		|		|		|		|		|	☑	|	☑	|
+|	Motivational Speech	|		|		|		|		|		|		|	☑	|
 |	Move Earth	|		|		|		|		|		|		|		|
 |	Nathair's Mischief	|		|		|		|	☑	|		|		|		|
 |	Negative Energy Flood	|		|		|		|		|		|		|		|
@@ -396,13 +396,13 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Pulse Wave	|		|		|		|		|		|		|		|
 |	Purify Food and Drink	|		|		|		|		|		|		|		|
 |	Pyrotechnics	|		|		|		|		|		|		|		|
-|	Raise Dead	|		|		|		|		|		|		|		|
+|	Raise Dead	|		|		|		|		|		|	☑	|		|
 |	R's Telepathic Bond	|		|		|		|		|		|		|		|
 |	Raulothim's Psychic Lance	|		|		|	☑	|	☑	|		|		|		|
 |	Ravenous Void	|		|		|		|		|		|		|		|
 |	Ray of Enfeeblement	|		|	☑	|	☑	|	☑	|		|	☑	|		|
 |	Ray of Frost	|		|	☑	|		|	☑	|	☑	|		|		|
-|	Ray of Sickness	|		|		|		|		|		|	☑	|	☑	|
+|	Ray of Sickness	|		|		|		|		|		|		|	☑	|
 |	Reality Break	|		|		|		|	☑	|		|		|		|
 |	Regenerate	|	☑	|	☑	|		|	☑	|	☑	|		|		|
 |	Reincarnate	|		|		|		|	☑	|		|		|		|
@@ -417,7 +417,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Sacred Flame	|		|		|		|		|		|		|		|
 |	Sanctuary	|		|		|	☑	|	☑	|		|		|		|
 |	Sapping Sting	|		|		|	☑	|		|		|		|		|
-|	Scatter	|		|		|		|		|		|	☑	|	☑	|
+|	Scatter	|		|		|		|		|		|		|	☑	|
 |	Scorching Ray	|		|		|	☑	|		|		|		|		|
 |	Scrying	|		|		|		|		|		|		|		|
 |	Searing Smite	|		|		|	☑	|		|		|	☑	|		|
@@ -459,7 +459,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Spray of Cards	|		|		|		|		|		|		|		|
 |	Staggering Smite	|		|		|		|		|		|		|		|
 |	Steel Wind Strike	|		|		|		|		|		|		|		|
-|	Stinking Cloud	|		|		|		|		|		|	☑	|	☑	|
+|	Stinking Cloud	|		|		|		|		|		|		|	☑	|
 |	Stone Shape	|		|		|		|		|		|		|		|
 |	Stoneskin	|		|	☑	|		|	☑	|	☑	|		|		|
 |	Storm of Vengeance	|		|		|		|		|		|		|		|
@@ -484,7 +484,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Symbol	|		|		|		|		|		|		|		|
 |	Synaptic Static	|		|		|	☑	|		|		|		|		|
 |	T's Caustinc Brew	|		|		|		|	☑	|		|		|		|
-|	Tasha's Hideous Laughter	|		|	☑	|		|	☑	|	☑	|	☑	|	☑	|
+|	Tasha's Hideous Laughter	|		|	☑	|		|	☑	|	☑	|		|	☑	|
 |	T's Mind Whip	|		|		|		|		|		|		|		|
 |	T's Otherworldy Guise	|		|		|	☑	|		|		|		|		|
 |	Telekinesis	|		|		|		|		|	☑	|		|		|
@@ -520,7 +520,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Tsunami	|		|		|		|		|		|		|		|
 |	Unseen Servant	|		|	☑	|		|		|		|		|		|
 |	Vampiric Touch	|		|		|	☑	|		|		|		|		|
-|	Vicious Mockery	|		|	☑	|		|	☑	|	☑	|	☑	|	☑	|
+|	Vicious Mockery	|		|	☑	|		|	☑	|	☑	|		|	☑	|
 |	Vitriolic Sphere	|		|		|	☑	|		|		|		|		|
 |	Vortex Warp	|		|		|		|		|		|		|		|
 |	Wall of Fire	|		|		|		|		|		|		|		|
