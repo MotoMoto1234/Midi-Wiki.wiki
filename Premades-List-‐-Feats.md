@@ -23,7 +23,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Feat                                        | MidiQOL | MidiSRD | CPR | DDBI | Dfreds CE | PISS | GPS |
 | ------------------------------------------- | ------- | ------- | --- | ---- | --------- | ---- | --- |
-|                                             | 1       | 0       | 27  | 14   | 2         | 11   | 3   |
+|                                             | 1       | 0       | 28  | 14   | 2         | 12   | 3   |
 | Aberrant Dragonmark                         |         |         |     |      |           |      |     |
 | Actor                                       |         |         |     |      |           |      |     |
 | Adept of the Black Robes                    |         |         |     |      |           |      |     |
@@ -72,7 +72,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Gunner                                      |         |         |     |      |           |      |     |
 | Healer                                      |         |         |     |      |           | ☑    |     |
 | Heavily Armored                             |         |         |     |      |           |      |     |
-| Heavy Armor Master                          |         |         |     | ☑    |           | ☑    |     |
+| Heavy Armor Master                          |         |         | ☑   | ☑    |           | ☑    |     |
 | Infernal Constitution                       |         |         |     |      |           |      |     |
 | Initiate of High Sorcery                    |         |         |     |      |           |      |     |
 | Inspiring Leader                            |         |         |     |      |           |      |     |
@@ -92,7 +92,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Magic Initiate (Warlock)                    |         |         |     |      |           |      |     |
 | Magic Initiate (Wizard)                     |         |         |     |      |           |      |     |
 | Martial Adept                               |         |         |     | ☑    |           |      |     |
-| Medium Armor Master                         |         |         |     |      |           |      |     |
+| Medium Armor Master                         |         |         |     |      |           | ☑    |     |
 | Metamagic Adept                             |         |         |     |      |           |      |     |
 | Mobile                                      |         |         |     |      |           | ☑    | ☑   |
 | Moderately Armored                          |         |         |     |      |           |      |     |
