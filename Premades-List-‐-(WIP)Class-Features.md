@@ -289,9 +289,9 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Timeless Body (Druid)                           |         |          |     |      |           |      |     |
 |           |                                            | Beast Spells                                    |         |          |     |      |           |      |     |
 |           |                                            | Archdruid                                       |         |          |     |      |           |      |     |
-|           | Circle of Dreams                           | Balm of the Summer Court                        |         |          |     |      |           | ☑    |     |
-|           |                                            | Hearth of Moonlight and Shadow                  |         |          |     |      |           |      |     |
-|           |                                            | Hidden Paths                                    |         |          |     |      |           |      |     |
+|           | Circle of Dreams                           | Balm of the Summer Court                        |         |          | ☑   |      |           | ☑    |     |
+|           |                                            | Hearth of Moonlight and Shadow                  |         |          | ☑   |      |           |      |     |
+|           |                                            | Hidden Paths                                    |         |          | ☑   |      |           |      |     |
 |           |                                            | Walker in Dreams                                |         |          |     |      |           |      |     |
 |           | Circle of Spores                           | Halo of Spores                                  |         |          |     |      |           |      |     |
 |           |                                            | Symbiotic Entity                                |         |          |     |      |           |      |     |
@@ -519,8 +519,8 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Aura of the Guardian                            |         |          |     |      |           |      |     |
 |           |                                            | Protective Spirit                               |         |          |     |      |           |      |     |
 |           |                                            | Emissary of Redemption                          |         |          |     |      |           |      |     |
-|           | Oath of the Ancients                       | Channel Divinity: Nature's Wrath                |         |          |     |      |           |      |     |
-|           |                                            | Channel Divinity: Turn the Faithless            |         |          |     |      |           |      |     |
+|           | Oath of the Ancients                       | Channel Divinity: Nature's Wrath                |         |          | ☑   |      |           |      |     |
+|           |                                            | Channel Divinity: Turn the Faithless            |         |          | ☑   |      |           |      |     |
 |           |                                            | Oath Spells (Oath of the Ancients)              |         |          |     |      |           |      |     |
 |           |                                            | Aura of Warding                                 |         |          | ☑   |      |           |      |     |
 |           |                                            | Undying Sentinel                                |         |          |     |      |           |      |     |
