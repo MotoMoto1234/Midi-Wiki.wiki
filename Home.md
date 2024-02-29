@@ -18,6 +18,120 @@ MaxPat:  No link, if you see him thank him for his contributions!
 
 Tminz: https://ko-fi.com/tminz  
 
+``` ```
+**__Wiki Wednesday? Update__**  
+(Bolded entries are first to make it)  
+**Midi-Verse Highlights:**  
+
+**MotoMoto**  
+*Wiki*  
+ - Update for week of 02/28/2024  
+ - Fixed accidental duplicate credit for Gambit's PISS entries.  All of his work is now credited to GPS column.   
+
+**Tposney**  
+*Midi*  
+ - Open Beta for dnd5e 3.0 still ongoing, see here for instructions: https://discord.com/channels/915186263609454632/1207475243317338152/1208020173538328576  
+ - Beta Active Defence functional again  
+ - None damage type has been fixed in beta  
+ - Anonymous module support again in beta  
+ - Optional.names are functional again  
+ 
+*Dae*  
+ - Condition Lab and Triggler(CLT) support restored.  
+ - Breakage with hp.tempmax has been fixed  
+   
+*Scriptlets*  
+*Item Collection*  
+*Times Up*  
+ - In beta, fix for source special durations failing  
+  
+**Aedif**  
+*TG*  
+*Mass Edit*  
+*TVA*  
+ - Rebuild Cache button added to various forms  
+*SoT*  
+
+**Caewok**  
+*ATC*  
+*Elevation Ruler*  
+*Terrain Mapper*  
+*ATV*  
+*Elevated Vision*  
+*Light/Sound Mask*  
+*Walled Templates*  
+  
+**Chris**  
+*CPR*  
+ - CPR beta started for use in Midi beta for dnd5e 3.0, must install it manually via the link in all releases for the beta  
+ - Critical/fumble table settings added  
+ - Maximise and Double damage features  
+  
+**MrPrimate**  
+*DDBI*  
+ - Psychic Blades are weapons not features, remunch/import for fixed versions  
+ - Background munching limited support added  
+ - A bunch of consumables were being flagged as the wrong item type, a remunch will bring in corrected versions.  Bead of, Dust of, Elemental Gem are noteable ones.  
+ - The generic rare items of specific magic items will no longer be munched unless you turn on a hidden setting.  
+*Active-Auras*  
+ - effect origin fix in 3.0  
+*Link Item Resource*  
+
+**Saibot**  
+*LNK*  
+*Rideable*  
+*Perceptive*  
+
+__*Spells*__  
+*MidiQOL*  
+*PISS*  
+ - **Raise Dead** by SagaTympana, **Resurrection** by SagaTympana  
+*GPS*  
+*CPR*  
+ - Heroism  
+*DDBI*  
+  
+__*Feats*__  
+*PISS*  
+ - **Medium Armor Master** by Muhammad2126  
+*GPS*  
+*CPR*  
+ - Heavy Armor Master  
+*DDBI*  
+
+__*Classes & Subclasses*__ **Work in Progress...Progress**  
+*PISS*  
+*GPS*  
+*CPR*  
+ - **Balm of the Summer Court, Hearth of Moonlight and Shadow, Hidden Paths** all by SagaTympana, **Channel Divinity: Nature's Wrath**, **Channel Divinity: Turn the Faithless**  
+*DDBI*  
+  
+__*Races*__  
+*PISS*  
+*GPS*  
+*CPR*  
+*DDBI*  
+
+__*Items*__ **Work in Progress...Progress**  
+*PISS*  
+ - Mundane:  
+ - Rare:  **Dust of Dryness** by Me!, 
+ - Third Party:   **Lila's Famous Mushroom Tea(Legends of Barovia)** by Me!
+ - Homebrew:  
+ 
+*GPS*  
+ - Mundane:  Lantern, Bullseye, Torch, Lantern, Hooded  
+ - Rare:  **Staff of Rooted Hills**, Rod of the Pact Keeper(1, 2, 3), **Staff of Withering**  
+ - Third Party:  
+ - Homebrew:  
+ 
+*CPR*  
+ - Mundane:  
+ - Rare:  
+ - Third Party:  
+ - Homebrew:
+
+``` ```
 **__Wiki Wednesday? Update__**  
 (Bolded entries are first to make it)  
 **Midi-Verse Highlights:**  
