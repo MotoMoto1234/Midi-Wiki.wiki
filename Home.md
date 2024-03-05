@@ -1,6 +1,6 @@
-Welcome to the Midi-Wiki wiki!
-<blue> test </blue>
-
+Welcome to the Midi-Wiki wiki!  
+<blue> test </blue>  
+  
 Wiki is put together with the help of a bunch of folks:
 
 Tposney:  https://ko-fi.com/tposney  
