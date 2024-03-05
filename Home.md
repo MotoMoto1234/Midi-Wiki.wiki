@@ -1,5 +1,4 @@
 Welcome to the Midi-Wiki wiki!  
-<blue> test </blue>  
   
 Wiki is put together with the help of a bunch of folks:
 
