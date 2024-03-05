@@ -18,7 +18,7 @@ MaxPat:  No link, if you see him thank him for his contributions!
 
 Tminz: https://ko-fi.com/tminz  
 
-![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/973cff89-a782-4a31-ae8b-933d66b8958f)  
+![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/552a2c16-dda8-43fe-979b-4427f8370ef4)  
 **__Wiki Wednesday? Update__**  
 (Bolded entries are first to make it)  
 **Midi-Verse Highlights:**  
@@ -132,7 +132,7 @@ __*Items*__ **Work in Progress...Progress**
  - Third Party:  
  - Homebrew:  
 
-![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/1b1bbcc6-38ef-475f-bd4c-5225a25e2cd4)  
+![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/2230a669-242f-4980-bf64-c2e6574c3b7c)  
 **__Wiki Wednesday? Update__**  
 (Bolded entries are first to make it)  
 **Midi-Verse Highlights:**  
@@ -265,7 +265,7 @@ __*Items*__ **Work in Progress...Progress**
  - Third Party:  
  - Homebrew:  
 
-![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/7e5d6097-6a95-442b-9799-19df6223894f)  
+![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/7b2dff3c-ab85-4208-96ce-7b83d2bfb7b9)  
 
 __***Changelog***__: 2/14/24
 
