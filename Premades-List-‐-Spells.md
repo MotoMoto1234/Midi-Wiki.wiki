@@ -23,9 +23,9 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 
 
-|	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS	|	GPS	|
+|	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS/MISC	|	GPS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	23	|	77	|	130	|	137	|	74	|	33	|	23	|
+|	SPELLS	|	23	|	77	|	133	|	125	|	74	|	33	|	26	|
 |	Abi-Dalzim's Horrid Wilting	|		|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|		|
 |	Acid Splash	|		|		|		|	☑	|		|		|		|
@@ -66,12 +66,12 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Bigby's Hand	|		|	☑	|	☑	|		|	☑	|		|		|
 |	Blade Barrier	|		|		|		|		|		|		|		|
 |	Blade of Disaster	|		|		|		|		|		|		|		|
-|	Blade Ward	|		|		|	☑	|	☑	|		|		|		|
+|	Blade Ward	|		|		|	☑	|		|		|		|		|
 |	Bless	|		|	☑	|		|	☑	|	☑	|	☑	|		|
 |	Blight	|		|		|	☑	|		|		|		|		|
 |	Blinding Smite	|		|		|		|		|		|	☑	|		|
 |	Blindness/Deafness	|		|	☑	|		|	☑	|	☑	|		|		|
-|	Blink	|		|		|	☑	|	☑	|		|		|		|
+|	Blink	|		|		|	☑	|		|		|		|		|
 |	Blur	|		|		|		|	☑	|	☑	|		|		|
 |	Bones of the Earth	|		|		|		|		|		|		|		|
 |	Booming Blade	|		|		|	☑	|	☑	|		|		|		|
@@ -131,7 +131,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Creation	|		|		|		|		|		|		|		|
 |	Crown of Madness	|		|		|	☑	|	☑	|		|		|		|
 |	Crown of Stars	|		|		|		|	☑	|		|		|		|
-|	Crusader's Mantle	|		|		|	☑	|	☑	|		|		|		|
+|	Crusader's Mantle	|		|		|	☑	|		|		|		|		|
 |	Cure Wounds	|		|		|		|		|		|		|		|
 |	Dancing Lights	|		|		|		|	☑	|		|	☑	|		|
 |	Danse Macabre	|		|		|	☑	|		|		|		|		|
@@ -140,7 +140,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Darkvision	|		|	☑	|		|	☑	|	☑	|		|		|
 |	Dawn	|		|		|	☑	|		|		|		|		|
 |	Daylight	|		|		|		|		|		|		|		|
-|	Death Ward	|		|		|	☑	|	☑	|		|		|		|
+|	Death Ward	|		|		|	☑	|		|		|		|		|
 |	Delayed Blast Fireball	|		|		|		|		|		|		|		|
 |	Demiplane	|		|		|		|		|		|		|		|
 |	Destructive Wave	|		|		|	☑	|		|		|		|		|
@@ -168,7 +168,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Druid Grove	|		|		|		|		|		|		|		|
 |	Druidcraft	|		|		|		|		|		|		|		|
 |	Dust Devil	|		|		|		|		|		|		|		|
-|	Earth Tremor	|		|		|	☑	|	☑	|		|		|		|
+|	Earth Tremor	|		|		|	☑	|		|		|		|		|
 |	Earthbind	|		|		|		|		|		|		|		|
 |	Earthquake	|		|		|		|		|		|		|		|
 |	Eldritch Blast	|		|		|	☑	|		|		|		|		|
@@ -220,12 +220,12 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Forbiddance	|		|		|		|		|		|		|		|
 |	Forcecage	|		|		|		|		|		|	☑	|		|
 |	Foresight	|		|		|		|		|	☑	|		|		|
-|	Fortune's Favor	|		|		|		|		|		|		|		|
+|	Fortune's Favor	|		|		|		|		|		|		|	☑	|
 |	Freedom of Movement	|		|		|		|		|	☑	|		|		|
 |	Freezing Sphere	|		|		|		|		|		|		|		|
 |	Friends	|		|		|		|		|		|		|		|
 |	Frostbite	|		|		|	☑	|	☑	|		|		|		|
-|	Gaseous Form	|		|		|	☑	|	☑	|		|		|		|
+|	Gaseous Form	|		|		|	☑	|		|		|		|		|
 |	Gate	|		|		|		|		|		|		|		|
 |	Geas	|		|	☑	|		|	☑	|		|		|		|
 |	Gentle Repose	|		|		|		|		|		|		|		|
@@ -271,7 +271,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Hunter's Mark	|	☑	|		|	☑	|	☑	|	☑	|		|		|
 |	Hypnotic Pattern	|		|	☑	|	☑	|		|		|		|		|
 |	Ice Knife	|		|		|		|	☑	|		|		|		|
-|	Ice Storm	|		|		|	☑	|	☑	|		|		|		|
+|	Ice Storm	|		|		|	☑	|		|		|		|		|
 |	Id Insinuation	|		|		|		|		|		|	☑	|		|
 |	Identify	|		|		|		|		|		|		|	☑	|
 |	Illusory Dragon	|		|		|		|		|		|		|		|
@@ -286,7 +286,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Inflict Wounds	|		|		|		|		|		|		|		|
 |	Insect Plague	|		|		|	☑	|	☑	|		|		|		|
 |	Instant Summons	|		|		|		|		|		|		|		|
-|	Intellect Fortress	|		|		|		|		|		|		|		|
+|	Intellect Fortress	|		|		|		|		|		|		|	☑	|
 |	Investiture of Flame	|		|		|	☑	|		|		|		|		|
 |	Investiture of Ice	|		|		|	☑	|		|		|		|		|
 |	Investiture of Stone	|		|		|	☑	|		|		|		|		|
@@ -305,7 +305,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Levitate	|		|	☑	|		|		|		|		|		|
 |	Life Transference	|		|		|	☑	|		|		|		|		|
 |	Light	|		|		|		|	☑	|	☑	|	☑	|		|
-|	Lightning Arrow	|		|		|	☑	|	☑	|		|		|		|
+|	Lightning Arrow	|		|		|	☑	|		|		|		|		|
 |	Lightning Bolt	|		|		|		|		|		|		|		|
 |	Lightning Lure	|		|		|	☑	|		|		|		|		|
 |	Locate Animals or Plants	|		|		|		|		|		|		|		|
@@ -330,7 +330,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Mass Healing Word	|		|		|		|		|		|		|		|
 |	Mass Polymorph	|		|		|		|		|		|		|		|
 |	Mass Suggestion	|		|	☑	|		|	☑	|		|		|		|
-|	M's Earthen Grasp	|		|		|		|		|		|		|		|
+|	Maximilian's Earthen Grasp	|		|		|	☑	|		|		|		|		|
 |	Maze	|		|		|		|		|		|		|		|
 |	Meld into Stone	|		|		|		|		|		|		|		|
 |	Melf's Acid Arrow	|	☑	|		|		|	☑	|	☑	|		|		|
@@ -341,7 +341,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Meteor Swarm	|		|		|		|		|		|		|		|
 |	Mighty Fortress	|		|		|		|		|		|		|		|
 |	Mind Blank	|		|		|		|	☑	|	☑	|		|		|
-|	Mind Sliver	|		|		|	☑	|	☑	|		|		|		|
+|	Mind Sliver	|		|		|	☑	|		|		|		|		|
 |	Mind Spike	|		|		|		|		|		|		|		|
 |	Minor Illusion	|		|		|		|		|		|		|		|
 |	Mirage Arcane	|		|		|		|		|		|		|		|
@@ -398,7 +398,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Pyrotechnics	|		|		|		|		|		|		|		|
 |	Raise Dead	|		|		|		|		|		|	☑	|		|
 |	R's Telepathic Bond	|		|		|		|		|		|		|		|
-|	Raulothim's Psychic Lance	|		|		|	☑	|	☑	|		|		|		|
+|	Raulothim's Psychic Lance	|		|		|	☑	|		|		|		|		|
 |	Ravenous Void	|		|		|		|		|		|		|		|
 |	Ray of Enfeeblement	|		|	☑	|	☑	|	☑	|		|	☑	|		|
 |	Ray of Frost	|		|	☑	|		|	☑	|	☑	|		|		|
@@ -415,7 +415,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Rime's Binding Ice	|		|		|	☑	|		|		|		|		|
 |	Rope Trick	|		|		|		|		|		|		|		|
 |	Sacred Flame	|		|		|		|		|		|		|		|
-|	Sanctuary	|		|		|	☑	|	☑	|		|		|		|
+|	Sanctuary	|		|		|	☑	|		|		|		|		|
 |	Sapping Sting	|		|		|	☑	|		|		|		|		|
 |	Scatter	|		|		|		|		|		|		|	☑	|
 |	Scorching Ray	|		|		|	☑	|		|		|		|		|
@@ -438,6 +438,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Sickening Radiance	|		|		|	☑	|		|		|		|		|
 |	Silence	|		|		|		|	☑	|		|	☑	|		|
 |	Silent Image	|		|		|		|		|		|		|		|
+|	Silvery Barbs	|		|		|		|		|		|		|	☑	|
 |	Simulacrum	|		|		|		|		|		|		|		|
 |	Skill Empowerment	|		|		|	☑	|		|		|		|		|
 |	Skywrite	|		|		|		|		|		|		|		|
@@ -503,7 +504,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Thunderclap	|		|		|		|	☑	|		|		|		|
 |	Thunderous Smite	|		|		|	☑	|	☑	|		|		|		|
 |	Thunderwave	|		|		|	☑	|		|		|		|		|
-|	Tidal Wave	|		|		|	☑	|	☑	|		|		|		|
+|	Tidal Wave	|		|		|	☑	|		|		|		|		|
 |	Time Ravage	|		|		|		|		|		|		|		|
 |	Time Stop	|		|		|		|		|		|		|		|
 |	Tiny Hut	|		|		|		|		|		|		|		|
@@ -522,7 +523,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Vampiric Touch	|		|		|	☑	|		|		|		|		|
 |	Vicious Mockery	|		|	☑	|		|	☑	|	☑	|		|	☑	|
 |	Vitriolic Sphere	|		|		|	☑	|		|		|		|		|
-|	Vortex Warp	|		|		|		|		|		|		|		|
+|	Vortex Warp	|		|		|	☑	|		|		|		|		|
 |	Wall of Fire	|		|		|		|		|		|		|		|
 |	Wall of Force	|		|		|		|		|		|		|		|
 |	Wall of Ice	|		|		|		|		|		|		|		|
@@ -543,6 +544,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Wind Wall	|		|		|		|		|		|		|		|
 |	Wish	|		|		|		|		|		|		|		|
 |	Witch Bolt	|		|		|		|	☑	|		|		|		|
+|	Wither and Bloom	|		|		|	☑	|		|		|		|		|
 |	Word of Radiance	|		|		|		|		|		|		|		|
 |	Word of Recall	|		|		|		|		|		|		|		|
 |	Wrath of Nature	|		|		|		|		|		|		|		|
