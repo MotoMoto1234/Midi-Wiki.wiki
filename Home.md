@@ -49,7 +49,6 @@ Tminz: https://ko-fi.com/tminz
 **MrPrimate**  
 *DDBI*  
 * You should remunch Armor of Agathys spell, Autognome, unarmored defense, and Aid Spell  
-*Active-Auras*  
 
 __*Spells*__  
 *GPS*  
