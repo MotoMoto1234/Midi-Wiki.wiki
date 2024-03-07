@@ -37,7 +37,7 @@ Tminz: https://ko-fi.com/tminz
   
 **Aedif**  
 *Mass Edit*  
-* Select tool for more layers added(like select tool everywhere module)  
+* Select tool for more layers added(like select tool everywhere module)   
 *TVA*  
 * Support for dnd5e 3.0 temp effects  
 
