@@ -37,7 +37,8 @@ Tminz: https://ko-fi.com/tminz
   
 **Aedif**  
 *Mass Edit*  
-* Select tool for more layers added(like select tool everywhere module)   
+* Select tool for more layers added(like select tool everywhere module)  
+ 
 *TVA*  
 * Support for dnd5e 3.0 temp effects  
 
@@ -53,6 +54,7 @@ Tminz: https://ko-fi.com/tminz
 __*Spells*__  
 *GPS*  
 * Added Silvery Barbs, Intellect Fortress, Fortune's Favor  
+
 *CPR*  
 * Added Vortex Warp, Wither and Bloom, __Maximilian's Earthen Grasp__  
   
