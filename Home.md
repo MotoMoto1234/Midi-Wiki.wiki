@@ -20,6 +20,55 @@ Tminz: https://ko-fi.com/tminz
 
 ![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/552a2c16-dda8-43fe-979b-4427f8370ef4)  
 **__Wiki Wednesday? Update__**  
+(Underlined entries are first to make it)  
+**Midi-Verse Highlights:**  
+
+**MotoMoto**  
+*Wiki*  
+* Update for week of 03/07/2024  
+* Fixed incorrect spell entries for *various spells* thanks TreeDragon  
+* Added Strixhaven: A Curriculum of Chaos content to checklists per https://github.com/MotoMoto1234/Midi-Wiki/issues/4
+
+**Tposney**  
+*Midi*  
+* Midi for 3.0 is planned for live release sometime next week after 3/9  
+* Support for Epic Rolls module added  
+* DDB Battle Log support has been updated  
+  
+**Aedif**  
+*Mass Edit*  
+* Select tool for more layers added(like select tool everywhere module)  
+*TVA*  
+* Support for dnd5e 3.0 temp effects  
+
+**Chris**  
+*CPR*  
+* Added file browser to relevant configure menus  
+  
+**MrPrimate**  
+*DDBI*  
+* You should remunch Armor of Agathys spell, Autognome, unarmored defense, and Aid Spell  
+*Active-Auras*  
+
+__*Spells*__  
+*GPS*  
+* Added Silvery Barbs, Intellect Fortress, Fortune's Favor  
+*CPR*  
+* Added Vortex Warp, Wither and Bloom, __Maximilian's Earthen Grasp__  
+  
+__*Feats*__  
+  
+__*Classes & Subclasses*__ **Work in Progress...Progress**  
+  
+__*Races*__  
+  
+__*Items*__ **Work in Progress...Progress**  
+*PISS*  
+*  Rare:  __Moon-Touched Sword__ by me!  
+  
+
+![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/552a2c16-dda8-43fe-979b-4427f8370ef4)  
+**__Wiki Wednesday? Update__**  
 (Bolded entries are first to make it)  
 **Midi-Verse Highlights:**  
 
