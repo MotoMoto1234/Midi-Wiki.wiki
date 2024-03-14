@@ -21,7 +21,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Item Name                                                   | MidiQOL | Midi SRD | CPR | DDBI | Dfreds CE | PISS | GPS |
 | ----------------------------------------------------------- | ------- | -------- | --- | ---- | --------- | ---- | --- |
-| Total Counts --->                                           | 0       | 0        | 1   | 0    | 0         | 82   | 5   |
+| Total Counts --->                                           | 0       | 0        | 2   | 0    | 0         | 83   | 5   |
 | Abracadabrus                                                |         |          |     |      |           |      |     |
 | Absorbing Tattoo                                            |         |          |     |      |           |      |     |
 | Absorbing Tattoo, Acid                                      |         |          |     |      |           |      |     |
@@ -294,6 +294,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Berserker Battleaxe                                         |         |          |     |      |           |      |     |
 | Berserker Greataxe                                          |         |          |     |      |           |      |     |
 | Berserker Handaxe                                           |         |          |     |      |           |      |     |
+| Bigby's Beneficent Bracelet                                 |         |          | ☑   |      |           |      |     |
 | Black Chromatic Rose                                        |         |          |     |      |           |      |     |
 | Black Crystal Tablet                                        |         |          |     |      |           |      |     |
 | Black Dragon Mask                                           |         |          |     |      |           |      |     |
@@ -620,7 +621,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Dust of Deliciousness                                       |         |          |     |      |           |      |     |
 | Dust of Disappearance                                       |         |          |     |      |           |      |     |
 | Dust of Dryness                                             |         |          |     |      |           | ☑    |     |
-| Dust of Sneezing and Choking                                |         |          |     |      |           |      |     |
+| Dust of Sneezing and Choking                                |         |          |     |      |           | ☑    |     |
 | Dust of the Mummy (Inhaled)                                 |         |          |     |      |           |      |     |
 | Dwarven Plate                                               |         |          |     |      |           |      |     |
 | Dwarven Thrower                                             |         |          |     |      |           |      |     |
