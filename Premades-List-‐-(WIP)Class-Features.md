@@ -64,7 +64,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Improved Defender                               |         |          |     |      |           |      |     |
 | Barbarian | Class Features                             | Rage                                            | ☑       | ☑        | ☑   | ☑    | ☑         |      |     |
 |           |                                            | Unarmored Defense (Barbarian)                   |         | ☑        | ☑   | ☑    |           |      |     |
-|           |                                            | Reckless Attack                                 |         |          |     | ☑    | ☑         |      |     |
+|           |                                            | Reckless Attack                                 |         |          |     | ☑    | ☑         |      | ☑   |
 |           |                                            | Danger Sense                                    |         |          | ☑   |      |           |      |     |
 |           |                                            | Primal Path                                     |         |          |     |      |           |      |     |
 |           |                                            | Primal Knowledge                                |         |          |     | ☑    |           |      |     |
@@ -151,7 +151,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Mantle of Majesty                               |         |          |     |      |           | ☑    |     |
 |           |                                            | Unbreakable Majesty                             |         |          |     |      |           |      |     |
 |           | College of Lore                            | Bonus Proficiencies (College of Lore)           |         |          |     |      |           |      |     |
-|           |                                            | Cutting Words                                   |         |          |     |      |           |      |     |
+|           |                                            | Cutting Words                                   |         |          |     |      |           |      | ☑   |
 |           |                                            | Additional Magical Secrets                      |         |          |     |      |           |      |     |
 |           |                                            | Peerless Skill                                  |         |          |     |      |           |      |     |
 |           | College of Spirits                         | Guiding Whispers                                |         |          |     |      |           |      |     |
@@ -316,7 +316,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Nature’s Ward                                   | ☑       | ☑        |     |      |           |      |     |
 |           |                                            | Nature’s Sanctuary                              |         |          |     |      |           |      |     |
 |           | Circle of the Moon                         | Combat Wild Shape                               |         |          |     |      |           |      |     |
-|           |                                            | Circle Forms                                    |         |          |     |      |           |      |     |
+|           |                                            | Circle Forms                                    |         |          | ☑   |      |           |      |     |
 |           |                                            | Primal Strike                                   |         |          | ☑   |      |           |      |     |
 |           |                                            | Elemental Wild Shape                            |         |          |     |      |           |      |     |
 |           |                                            | Thousand Forms                                  |         |          |     |      |           |      |     |
@@ -653,11 +653,11 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Superior Mobility                               |         |          |     |      |           |      |     |
 |           |                                            | Ambush Master                                   |         |          |     |      |           |      |     |
 |           |                                            | Sudden Strike                                   |         |          |     |      |           |      |     |
-|           | Soulknife                                  | Psionic Power (Soulknife)                       |         |          |     |      |           |      |     |
-|           |                                            | Psychic Blades (Soulknife)                      |         |          |     |      |           |      |     |
-|           |                                            | Soul Blades                                     |         |          |     |      |           |      |     |
+|           | Soulknife                                  | Psionic Power (Soulknife)                       |         |          | ☑   |      |           |      |     |
+|           |                                            | Psychic Blades (Soulknife)                      |         |          | ☑   |      |           |      |     |
+|           |                                            | Soul Blades                                     |         |          | ☑   |      |           |      |     |
 |           |                                            | Psychic Veil                                    |         |          |     |      |           |      |     |
-|           |                                            | Rend Mind                                       |         |          |     |      |           |      |     |
+|           |                                            | Rend Mind                                       |         |          | ☑   |      |           |      |     |
 |           | Swashbuckler                               | Fancy Footwork                                  |         |          |     |      |           |      | ☑   |
 |           |                                            | Rakish Audacity                                 | ☑       |          | ☑   |      |           |      |     |
 |           |                                            | Panache                                         |         |          |     |      |           |      |     |
