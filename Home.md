@@ -20,6 +20,77 @@ Tminz: https://ko-fi.com/tminz
 
 ![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/552a2c16-dda8-43fe-979b-4427f8370ef4)  
 **__Wiki Wednesday? Update__**  
+**Midi-Verse Highlights:**  
+
+**MotoMoto**  
+*Wiki*  
+* Update for week of 03/13/2024  
+* Ongoing fixing of proper noun spells continued  
+  
+**Tposney**  
+*Midi*  
+* Item details activation condition field is now ignored by midiqol as a breaking change, use the midi tab's boxes now  
+* Reverting back to Core dnd5e appearance on hit/save cards  
+* Legacy damage buttons have returned to cards  
+* New monster automation for multiattack has been added to midi sample items compendium  
+* Breaking change for concentrating condition, midi will now prefer to use core condition if its possible to be more compatible with dnd5e core  
+* It is strongly advised that every 2.4.1 midiqol user lock their version till they are prepared for the shift from 2.4.1 to 3.0 dnd5e.  
+* A new sneak attack is available in midi sample items compendium  
+
+*Times Up*  
+* It is strongly advised to lock times up if you are in dnd5e 2.4.1, as the beta for it is about to go live within a few days, unlock and update when you are ready for the shift to the new dnd5e.  
+
+*DAE*  
+* DAE is not affected by the beta and its changeover to live.  This module has been fully functional in both versions of dnd5e the whole time you should not need to lock it nor worry about it during any future updates with dnd5e 2.4.1 and 3.0  
+      
+**Aedif**  
+*Mass Edit*  
+* Now included in Baileywiki projects and has had its name renamed  
+
+*Tactical Grid*  
+* Fix for weapon properties changes in dnd5e 3.0  
+  
+**Chris**  
+*CPR*  
+* Can now configure an item to have a flat attack bonus, accessed by using the medkit  
+* Added epic rolls integration  
+* Wildshape no longer uses quick insert  
+* Added a midiqol overtime effect creator, accessed via medkit on an active effect on an item, on an actor.  
+  
+**MrPrimate**  
+*DDBI*  
+* You should re-munch self aoe spells like sword burst, word of radiance, thunderclap  
+* You should re-import sneak attack for player characters  
+  
+**New additional content added this week**  
+(Underlined entries are first to make it)  
+__*Spells*__  
+  
+__*Feats*__  
+  
+__*Classes & Subclasses*__ **Work in Progress...Progress**  
+*GPS*  
+* __Cutting Words__, Reckless Attack  
+
+*CPR*  
+* __Circle Forms__, __Psychic Blades__, __Psionic Power: Psionic Energy__, __Soul Blades: Homing Strikes__, __Rend Mind__, __Psionic Power: Recovery__  
+    
+__*Races*__  
+  
+__*Items*__ **Work in Progress...Progress**  
+*PISS*  
+*  Rare:  __Dust of Sneezing and Choking__ by Salty J  
+  
+*CPR*  
+* __Bigby's Beneficent Bracelet__  
+  
+__*Monster Features*__  
+*GPS*  
+* Various, __Reckless__  
+
+
+![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/552a2c16-dda8-43fe-979b-4427f8370ef4)  
+**__Wiki Wednesday? Update__**  
 (Underlined entries are first to make it)  
 **Midi-Verse Highlights:**  
 
