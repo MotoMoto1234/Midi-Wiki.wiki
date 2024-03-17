@@ -36,7 +36,7 @@ target.abilities.str.value >= 22
 //true if strength value is higher than or equal to 22
 ```
 ```js
-target.attributes.hp.value < attributes.hp.max/2
+target.attributes.hp.value < target.attributes.hp.max/2
 //true if current hp is lower than 1/2 max
 ```
 ```js
