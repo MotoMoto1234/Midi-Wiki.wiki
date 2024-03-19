@@ -63,3 +63,8 @@ Delete all active combats in a world:
 ```js
 Combat.deleteDocuments([],{deleteAll:true})
 ```
+
+View all combats made in world currently:
+```js
+game.combats
+```
