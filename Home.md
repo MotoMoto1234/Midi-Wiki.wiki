@@ -1,4 +1,4 @@
-**Welcome to the Midi-Wiki wiki!**  
+__Welcome to the Midi-Wiki wiki!__  
   
 Wiki is put together with the help of a bunch of folks:
 
