@@ -24,6 +24,53 @@ Tminz: https://ko-fi.com/tminz
 
 **MotoMoto**  
 *Wiki*  
+* Update for week of 03/27/2024   
+* Fixed more imposter apostrophee's so searching is easier.  
+  
+**Tposney**  
+*Midi*  
+
+*Times Up*  
+
+*DAE*  
+      
+**Aedif**  
+*Mass Edit*  
+
+*Tactical Grid*  
+  
+**Chris**  
+*CPR*   
+* Added automatic character backup feature  
+* Vampiric Bite renamed to Fanged Bite to line up with DDBI, beware  
+* Critical Role Firearms had a tweak to base items, be sure to update them  
+* Updated Character Medkit support via DDBI  
+  
+**MrPrimate**  
+*DDBI*  
+  
+**New additional content added this week**  
+(Underlined entries are first to make it)  
+*DDBI*  
+
+*PISS*  
+* Shield Guardian: Spell Storing by n3veruary, **Feature: Hero Points** by Me!, **Spell: Slow** by Me!, **Rare Item: Oathbow** by Christopher, World Script: Elwin Helpers by Elwin, **Channel Divinity: Turn the Tide** by Christopher  
+  
+*CPR*  
+* **College of Swords: Master's Flourish**, **Shadow Demon: Light Sensitivity and Shadow Stealth**, **Darkling: Light Sensitivity**, **Cloaker: Light Sensitivity**, **Meenlock: Light Sensitivity**, Gloomstalker Ranger: Umbral Sight, 
+
+*GPS*  
+* **Mundane Item: Caltrops**, **Rare Item: Fey Glass Caltrops**, Fighter: Indomitable, **Homebrew: Duskfall Greatsword**, **Homebrew: Triumph**  
+
+
+
+
+![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/552a2c16-dda8-43fe-979b-4427f8370ef4)  
+**__Wiki Wednesday? Update__**  
+**Midi-Verse Highlights:**  
+
+**MotoMoto**  
+*Wiki*  
 * Update for week of 03/13/2024  
 * Ongoing fixing of proper noun spells continued  
   
