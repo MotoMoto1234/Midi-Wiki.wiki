@@ -99,21 +99,29 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Elemental Cleaver                               |         |          | ☑   |      |           |      |     |
 |           |                                            | Mighty Impel                                    |         |          | ☑   |      |           |      |     |
 |           |                                            | Demiurgic Collosus                              |         |          | ☑   |      |           |      |     |
-|           | Path of the Storm Herald                   | Storm Aura                                      |         |          |     |      |           | ☑    |     |
+|           | Path of the Storm Herald                   | Storm Aura                                      |         |          |     | ☑    |           | ☑    |     |
 |           |
-|           |                                            | Storm Soul                                      |         |          |     |      |           | ☑    |     |
-|           |                                            | Shielding Storm                                 |         |          |     |      |           | ☑    |     |
-|           |                                            | Raging Storm                                    |         |          |     |      |           | ☑    |     |
-|           | Path of the Totem Warrior                  | Spirit Seeker                                   |         |          |     |      |           |      |     |
+|           |                                            | Storm Soul                                      |         |          |     | ☑    |           | ☑    |     |
+|           |                                            | Shielding Storm                                 |         |          |     | ☑    |           | ☑    |     |
+|           |                                            | Raging Storm                                    |         |          |     | ☑    |           | ☑    |     |
+|           | Path of the Totem Warrior                  | Spirit Seeker                                   |         |          |     | ☑    |           |      |     |
 |           |
-|           |                                            | Totem Spirit: Bear                              |         |          |     |      |           |      |     |
+|           |                                            | Totem Spirit: Bear                              |         |          | ☑   |      |           |      |     |
 |           |                                            | Totem Spirit: Eagle                             |         |          |     |      |           |      |     |
 |           |                                            | Totem Spirit: Elk                               |         |          |     |      |           |      |     |
 |           |                                            | Totem Spirit: Tiger                             |         |          |     |      |           |      |     |
 |           |                                            | Totem Spirit: Wolf                              |         |          |     |      |           |      |     |
-|           |                                            | Aspect of the Beast                             |         |          |     |      |           |      |     |
-|           |                                            | Spirit Walker                                   |         |          |     |      |           |      |     |
-|           |                                            | Totemic Attunement                              |         |          |     |      |           |      |     |
+|           |                                            | Aspect of the Beast: Bear                       |         |          |     |      |           | ☑    |     |
+|           |                                            | Aspect of the Beast: Eagle                      |         |          |     |      |           |      |     |
+|           |                                            | Aspect of the Beast: Elk                        |         |          |     |      |           |      |     |
+|           |                                            | Aspect of the Beast: Tiger                      |         |          |     |      |           |      |     |
+|           |                                            | Aspect of the Beast: Wolf                       |         |          |     |      |           |      |     |
+|           |                                            | Spirit Walker                                   |         |          |     | ☑    |           |      |     |
+|           |                                            | Totemic Attunement: Bear                        |         |          |     |      |           |      |     |
+|           |                                            | Totemic Attunement: Eagle                       |         |          |     |      |           |      |     |
+|           |                                            | Totemic Attunement: Elk                         |         |          |     |      |           |      |     |
+|           |                                            | Totemic Attunement: Tiger                       |         |          |     |      |           |      |     |
+|           |                                            | Totemic Attunement: Wolf                        |         |          |     |      |           |      |     |
 |           | Path of the Zealot                         | Divine Fury                                     |         |          | ☑   |      |           |      |     |
 |           |                                            | Warrior of the Gods                             |         |          |     |      |           |      |     |
 |           |                                            | Fanatical Focus                                 |         |          |     |      |           |      |     |
@@ -163,7 +171,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Fighting Style (College of Swords)              |         |          |     |      |           |      |     |
 |           |                                            | Blade Flourish                                  |         |          | ☑   |      |           |      |     |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |     |
-|           |                                            | Master’s Flourish                               |         |          |     |      |           |      |     |
+|           |                                            | Master's Flourish                               |         |          | ☑   |      |           |      |     |
 |           | College of Valor                           | Bonus Proficiencies (College of Valor)          |         |          |     |      |           |      |     |
 |           |                                            | Combat Inspiration                              | ☑       |          |     |      |           |      |     |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |     |
@@ -337,7 +345,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Action Surge                                    |         |          |     |      |           |      |     |
 |           |                                            | Martial Archetype                               |         |          |     |      |           |      |     |
 |           |                                            | Extra Attack                                    |         |          |     |      |           |      |     |
-|           |                                            | Indomitable                                     | ☑       |          |     |      |           |      |     |
+|           |                                            | Indomitable                                     | ☑       |          |     |      |           |      | ☑   |
 |           | Arcane Archer                              | Arcane Archer Lore                              |         |          |     |      |           |      |     |
 |           |                                            | Arcane Shot                                     |         |          |     |      |           |      |     |
 |           |                                            | Arcane Shot Options                             |         |          |     |      |           |      |     |
@@ -526,7 +534,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Undying Sentinel                                |         |          |     |      |           |      |     |
 |           |                                            | Elder Champion                                  |         |          |     |      |           |      |     |
 |           | Oath of the Crown                          | Channel Divinity: Champion Challenge            |         |          |     |      |           |      |     |
-|           |                                            | Channel Divinity: Turn the Tide                 |         |          |     |      |           |      |     |
+|           |                                            | Channel Divinity: Turn the Tide                 |         |          |     |      |           | ☑    |     |
 |           |                                            | Oath Spells (Oath of the Crown)                 |         |          |     |      |           |      |     |
 |           |                                            | Divine Allegiance                               |         |          |     |      |           | ☑    |     |
 |           |                                            | Unyielding Spirit                               |         |          |     |      |           |      |     |
@@ -588,7 +596,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |           |                                            | Fey Reinforcements                              |         |          |     |      |           |      |     |
 |           |                                            | Misty Wanderer                                  |         |          |     |      |           |      |     |
 |           | Gloom Stalker                              | Dread Ambusher                                  |         |          | ☑   |      |           |      |     |
-|           |                                            | Umbral Sight                                    |         |          |     |      |           |      |     |
+|           |                                            | Umbral Sight                                    |         |          | ☑   |      |           |      |     |
 |           |                                            | Gloom Stalker Magic                             |         |          |     |      |           |      |     |
 |           |                                            | Iron Mind                                       |         |          |     |      |           |      |     |
 |           |                                            | Stalker’s Flurry                                |         |          |     |      |           |      |     |
