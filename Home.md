@@ -26,6 +26,8 @@ Tminz: https://ko-fi.com/tminz
 *Wiki*  
 * Update for week of 03/27/2024   
 * Fixed more imposter apostrophee's so searching is easier.  
+* Fixed six strike of giant feat names so they line up with how DDBI imports them for DDBI/CPR synergy, also forgot to add 3 of them in.  
+* Contributors to Wiki data entry this week:  TreeDragon and Chris, please thank them!
   
 **Tposney**  
 *Midi*  
@@ -52,15 +54,16 @@ Tminz: https://ko-fi.com/tminz
 **New additional content added this week**  
 (Underlined entries are first to make it)  
 *DDBI*  
+* **Feat: Eldritch Adept**, Feat: Dual Wielder, **Feat: Fey Touched**, Feat: Great Weapon Master, **Feat: Healer**, **Feat: Magic Initiate: Bard**, **Feat: Magic Initiate: Cleric**, **Feat: Magic Initiate: Druid**, **Feat: Magic Initiate: Sorcerer**, **Feat: Magic Initiate: Warlock**, **Feat: Magic Initiate: Wizard**, **Feat: Observant**, Feat: Polearm Master, **Feat: Resilient**, **Feat: Shadow Touched**, **Feat: Ritual Caster: Bard**, **Feat: Ritual Caster: Cleric**, **Feat: Ritual Caster: Druid**, **Feat: Ritual Caster: Sorcerer**, **Feat: Ritual Caster: Warlock**, **Feat: Ritual Caster: Wizard**, **Feat: Skill Expert**, **Feat: Spell Sniper**, **Feat: Skilled**, **Feat: Tavern Brawler**, **Feat: Svirfneblin Magic**
 
 *PISS*  
 * Shield Guardian: Spell Storing by n3veruary, **Feature: Hero Points** by Me!, **Spell: Slow** by Me!, **Rare Item: Oathbow** by Christopher, World Script: Elwin Helpers by Elwin, **Channel Divinity: Turn the Tide** by Christopher  
   
 *CPR*  
-* **College of Swords: Master's Flourish**, **Shadow Demon: Light Sensitivity and Shadow Stealth**, **Darkling: Light Sensitivity**, **Cloaker: Light Sensitivity**, **Meenlock: Light Sensitivity**, Gloomstalker Ranger: Umbral Sight, 
+* **College of Swords: Master's Flourish**, **Shadow Demon: Light Sensitivity and Shadow Stealth**, **Darkling: Light Sensitivity**, **Cloaker: Light Sensitivity**, **Meenlock: Light Sensitivity**, Gloomstalker Ranger: Umbral Sight, **Feat: Strike of the Giants: Cloud Strike**, **Feat: Strike of the Giants: Frost Strike**, **Feat: Strike of the Giants: Storm Strike**  
 
 *GPS*  
-* **Mundane Item: Caltrops**, **Rare Item: Fey Glass Caltrops**, Fighter: Indomitable, **Homebrew: Duskfall Greatsword**, **Homebrew: Triumph**  
+* **Mundane Item: Caltrops**, **Rare Item: Fey Glass Caltrops**, Fighter: Indomitable, **Homebrew: Duskfall Greatsword**, **Homebrew: Triumph**, Feat: War Caster  
 
 
 
