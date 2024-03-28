@@ -23,7 +23,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Feat                                        | MidiQOL | MidiSRD | CPR | DDBI | Dfreds CE | PISS | GPS |
 | ------------------------------------------- | ------- | ------- | --- | ---- | --------- | ---- | --- |
-|                                             | 1       | 0       | 28  | 14   | 2         | 12   | 3   |
+|                                             | 1       | 0       | 31  | 39   | 2         | 11   | 4   |
 | Aberrant Dragonmark                         |         |         |     |      |           |      |     |
 | Actor                                       |         |         |     |      |           |      |     |
 | Adept of the Black Robes                    |         |         |     |      |           |      |     |
@@ -45,11 +45,11 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Dragon Fear                                 |         |         |     |      |           |      |     |
 | Dragon Hide                                 |         |         |     | ☑    |           |      |     |
 | Drow High Magic                             |         |         |     |      |           |      |     |
-| Dual Wielder                                |         |         | ☑   |      |           | ☑    |     |
+| Dual Wielder                                |         |         | ☑   | ☑    |           | ☑    |     |
 | Dungeon Delver                              |         |         |     |      |           | ☑    |     |
 | Durable                                     |         |         |     |      |           |      |     |
 | Dwarven Fortitude                           |         |         |     |      |           |      |     |
-| Eldritch Adept                              |         |         |     |      |           |      |     |
+| Eldritch Adept                              |         |         |     | ☑    |           |      |     |
 | Elemental Adept (Acid)                      |         |         | ☑   |      |           |      |     |
 | Elemental Adept (Cold)                      |         |         | ☑   |      |           |      |     |
 | Elemental Adept (Fire)                      |         |         | ☑   |      |           |      |     |
@@ -59,7 +59,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Ember of the Fire Giant: Searing Ignition   |         |         | ☑   |      |           |      |     |
 | Fade Away                                   |         |         |     |      |           |      |     |
 | Fey Teleportation                           |         |         |     |      |           |      |     |
-| Fey Touched                                 |         |         |     |      |           |      |     |
+| Fey Touched                                 |         |         |     | ☑    |           |      |     |
 | Fighting Initiate                           |         |         |     |      |           |      |     |
 | Flames of Phlegethos                        |         |         |     |      |           | ☑    |     |
 | Fury of the Frost Giant: Frigid Retaliation |         |         | ☑   |      |           |      |     |
@@ -67,10 +67,10 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Gift of the Gem Dragon                      |         |         |     |      |           |      |     |
 | Gift of the Metallic Dragon                 |         |         |     |      |           | ☑    |     |
 | Grappler                                    |         |         |     |      |           |      |     |
-| Great Weapon Master                         |         |         |     |      | ☑         | ☑    |     |
+| Great Weapon Master                         |         |         |     | ☑    | ☑         | ☑    |     |
 | Guile of the Cloud Giant: Cloudy Escape     |         |         | ☑   |      |           |      |     |
 | Gunner                                      |         |         |     |      |           |      |     |
-| Healer                                      |         |         |     |      |           | ☑    |     |
+| Healer                                      |         |         |     | ☑    |           | ☑    |     |
 | Heavily Armored                             |         |         |     |      |           |      |     |
 | Heavy Armor Master                          |         |         | ☑   | ☑    |           | ☑    |     |
 | Infernal Constitution                       |         |         |     |      |           |      |     |
@@ -85,63 +85,66 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Linguist                                    |         |         |     |      |           |      |     |
 | Lucky                                       | ☑       |         |     |      |           |      |     |
 | Mage Slayer                                 |         |         |     |      |           |      |     |
-| Magic Initiate (Bard)                       |         |         |     |      |           |      |     |
-| Magic Initiate (Cleric)                     |         |         |     |      |           |      |     |
-| Magic Initiate (Druid)                      |         |         |     |      |           |      |     |
-| Magic Initiate (Sorcerer)                   |         |         |     |      |           |      |     |
-| Magic Initiate (Warlock)                    |         |         |     |      |           |      |     |
-| Magic Initiate (Wizard)                     |         |         |     |      |           |      |     |
+| Magic Initiate (Bard)                       |         |         |     | ☑    |           |      |     |
+| Magic Initiate (Cleric)                     |         |         |     | ☑    |           |      |     |
+| Magic Initiate (Druid)                      |         |         |     | ☑    |           |      |     |
+| Magic Initiate (Sorcerer)                   |         |         |     | ☑    |           |      |     |
+| Magic Initiate (Warlock)                    |         |         |     | ☑    |           |      |     |
+| Magic Initiate (Wizard)                     |         |         |     | ☑    |           |      |     |
 | Martial Adept                               |         |         |     | ☑    |           |      |     |
 | Medium Armor Master                         |         |         |     |      |           | ☑    |     |
 | Metamagic Adept                             |         |         |     |      |           |      |     |
-| Mobile                                      |         |         |     |      |           | ☑    | ☑   |
+| Mobile                                      |         |         |     |      |           |      | ☑   |
 | Moderately Armored                          |         |         |     |      |           |      |     |
 | Mounted Combatant                           |         |         |     |      |           |      |     |
-| Observant                                   |         |         |     |      |           |      |     |
+| Observant                                   |         |         |     | ☑    |           |      |     |
 | Orcish Fury                                 |         |         | ☑   |      |           |      |     |
 | Piercer                                     |         |         | ☑   | ☑    |           |      |     |
 | Planar Wanderer                             |         |         | ☑   |      |           |      |     |
 | Poisoner                                    |         |         |     |      |           | ☑    |     |
-| Polearm Master                              |         |         |     |      |           |      | ☑   |
+| Polearm Master                              |         |         |     | ☑    |           |      | ☑   |
 | Prodigy                                     |         |         |     |      |           |      |     |
-| Resilient                                   |         |         |     |      |           |      |     |
+| Resilient                                   |         |         |     | ☑    |           |      |     |
 | Revenant Blade                              |         |         |     |      |           |      |     |
 | Righteous Heritor                           |         |         | ☑   |      |           |      |     |
-| Ritual Caster (Bard)                        |         |         |     |      |           |      |     |
-| Ritual Caster (Cleric)                      |         |         |     |      |           |      |     |
-| Ritual Caster (Druid)                       |         |         |     |      |           |      |     |
-| Ritual Caster (Sorcerer)                    |         |         |     |      |           |      |     |
-| Ritual Caster (Warlock)                     |         |         |     |      |           |      |     |
-| Ritual Caster (Wizard)                      |         |         |     |      |           |      |     |
+| Ritual Caster (Bard)                        |         |         |     | ☑    |           |      |     |
+| Ritual Caster (Cleric)                      |         |         |     | ☑    |           |      |     |
+| Ritual Caster (Druid)                       |         |         |     | ☑    |           |      |     |
+| Ritual Caster (Sorcerer)                    |         |         |     | ☑    |           |      |     |
+| Ritual Caster (Warlock)                     |         |         |     | ☑    |           |      |     |
+| Ritual Caster (Wizard)                      |         |         |     | ☑    |           |      |     |
 | Savage Attacker                             |         |         | ☑   | ☑    |           |      |     |
 | Second Chance                               |         |         |     |      |           |      |     |
 | Sentinel                                    |         |         |     | ☑    |           |      | ☑   |
-| Shadow Touched                              |         |         |     |      |           |      |     |
+| Shadow Touched                              |         |         |     | ☑    |           |      |     |
 | Sharpshooter                                |         |         |     | ☑    | ☑         | ☑    |     |
 | Shield Master                               |         |         |     |      |           |      |     |
-| Skill Expert                                |         |         |     |      |           |      |     |
-| Skilled                                     |         |         |     |      |           |      |     |
+| Skill Expert                                |         |         |     | ☑    |           |      |     |
+| Skilled                                     |         |         |     | ☑    |           |      |     |
 | Skulker                                     |         |         |     |      |           |      |     |
 | Slasher                                     |         |         | ☑   | ☑    |           |      |     |
 | Soul of the Storm Giant                     |         |         | ☑   |      |           |      |     |
 | Spell Sniper                                |         |         |     |      |           |      |     |
 | Squat Nimbleness                            |         |         |     |      |           |      |     |
 | Squire of Solamnia                          |         |         |     | ☑    |           |      |     |
-| Strike of the Giants (Fire)                 |         |         | ☑   |      |           |      |     |
-| Strike of the Giants (Hill)                 |         |         | ☑   |      |           |      |     |
-| Strike of the Giants (Stone)                |         |         | ☑   |      |           |      |     |
+| Strike of the Giants: Cloud Strike          |         |         | ☑   |      |           |      |     |
+| Strike of the Giants: Fire Strike           |         |         | ☑   |      |           |      |     |
+| Strike of the Giants: Frost Strike          |         |         | ☑   |      |           |      |     |
+| Strike of the Giants: Hill Strike           |         |         | ☑   |      |           |      |     |
+| Strike of the Giants: Stone Strike          |         |         | ☑   |      |           |      |     |
+| Strike of the Giants: Storm Strike          |         |         | ☑   |      |           |      |     |
 | Strixhaven Initiate (Lorehold)              |         |         |     |      |           |      |     |
 | Strixhaven Initiate (Prismari)              |         |         |     |      |           |      |     |
 | Strixhaven Initiate (Quandrix)              |         |         |     |      |           |      |     |
 | Strixhaven Initiate (Silverquill)           |         |         |     |      |           |      |     |
 | Strixhaven Initiate (Witherbloom)           |         |         |     |      |           |      |     |
 | Strixhaven Mascot                           |         |         |     |      |           |      |     |
-| Svirfneblin Magic                           |         |         |     |      |           |      |     |
-| Tavern Brawler                              |         |         |     |      |           |      |     |
+| Svirfneblin Magic                           |         |         |     | ☑    |           |      |     |
+| Tavern Brawler                              |         |         |     | ☑    |           |      |     |
 | Telekinetic                                 |         |         | ☑   |      |           |      |     |
 | Telepathic                                  |         |         |     |      |           |      |     |
 | Tough                                       |         |         |     |      |           |      |     |
 | Vigor of the Hill Giant: Bulwark            |         |         | ☑   |      |           |      |     |
-| War Caster                                  |         |         |     | ☑    |           |      |     |
+| War Caster                                  |         |         |     | ☑    |           |      | ☑   |
 | Weapon Master                               |         |         |     |      |           |      |     |
 | Wood Elf Magic                              |         |         |     |      |           |      |
