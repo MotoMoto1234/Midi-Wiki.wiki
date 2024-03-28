@@ -21,7 +21,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 | Item Name                                                   | MidiQOL | Midi SRD | CPR | DDBI | Dfreds CE | PISS | GPS |
 | ----------------------------------------------------------- | ------- | -------- | --- | ---- | --------- | ---- | --- |
-| Total Counts --->                                           | 0       | 0        | 2   | 0    | 0         | 83   | 5   |
+| Total Counts --->                                           | 0       | 0        | 2   | 0    | 0         | 84   | 5   |
 | Abracadabrus                                                |         |          |     |      |           |      |     |
 | Absorbing Tattoo                                            |         |          |     |      |           |      |     |
 | Absorbing Tattoo, Acid                                      |         |          |     |      |           |      |     |
@@ -1177,7 +1177,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 | Nine Lives Stealer Scimitar                                 |         |          |     |      |           | ☑    |     |
 | Nine Lives Stealer Shortsword                               |         |          |     |      |           | ☑    |     |
 | Nolzur's Marvelous Pigments                                 |         |          |     |      |           |      |     |
-| Oathbow                                                     |         |          |     |      |           |      |     |
+| Oathbow                                                     |         |          |     |      |           | ☑    |     |
 | Obsidian Flint Dragon Plate                                 |         |          |     |      |           |      |     |
 | Obviator's Lenses                                           |         |          |     |      |           |      |     |
 | Occultant Abacus                                            |         |          |     |      |           |      |     |
