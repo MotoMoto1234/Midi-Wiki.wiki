@@ -25,7 +25,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 
 |	Feature	|	MidiQOL	|	Midi SRD	|	CPR	|	DDBI	|	Dfreds CE	|	PISS/MISC	|	GPS	|
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|	---	|
-|	SPELLS	|	23	|	77	|	133	|	125	|	74	|	33	|	26	|
+|	SPELLS	|	23	|	76	|	133	|	124	|	73	|	34	|	26	|
 |	Abi-Dalzim's Horrid Wilting	|		|		|		|		|		|		|		|
 |	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|		|
 |	Acid Splash	|		|		|		|	☑	|		|		|		|
@@ -444,7 +444,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	Skywrite	|		|		|		|		|		|		|		|
 |	Sleep	|		|		|		|	☑	|		|	☑	|		|
 |	Sleet Storm	|		|		|		|		|		|	☑	|		|
-|	Slow	|		|	☑	|		|	☑	|	☑	|		|		|
+|	Slow	|		|		|		|		|		|	☑	|		|
 |	Snare	|		|		|		|		|		|	☑	|		|
 |	S's Snowball Swarm	|		|		|		|		|		|		|		|
 |	Soul Cage	|		|		|		|		|		|		|		|
