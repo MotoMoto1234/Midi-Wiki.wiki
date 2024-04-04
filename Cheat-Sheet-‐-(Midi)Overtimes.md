@@ -67,6 +67,10 @@ damageBeforeSave=true,
 
 damageRoll=##,
 
+condition=@attributes.hp.value > 0 && @attributes.hp.value < @attributes.hp.max    //Heal when above 0 and below max
+condition=@attributes.hp.value < @attributes.hp.max    //Heal when not max(basically like trolls
+//Feel free to ping me with more examples of conditions to use
+
 damageType=none,
 damageType=acid,
 damageType=bludgeoning,
