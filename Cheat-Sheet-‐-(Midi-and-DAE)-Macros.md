@@ -1,3 +1,15 @@
+CPR helpers master macro, paste this at the top when converting a function to macro and you don't need to replace anything:
+```
+const chris = chrisPremades.helpers;
+const queue = chrisPremades.queue;
+const tashaSummon = chrisPremades.tashaSummon;
+const tokenMove = chrisPremades.tokenMove;
+const constants = chrisPremades.constants;
+const translate = chrisPremades.translate;
+const effectAuras = chrisPremades.effectAuras;
+const summons = chrisPremades.summons;
+```
+
 Macropass  
 ```
     preItemRoll: Called before the item is rolled (*)
