@@ -24,6 +24,33 @@ Tminz: https://ko-fi.com/tminz
 
 **MotoMoto**  
 *Wiki*  
+* Update for week of 04/24/2024   
+  
+
+**New additional content added this week**  
+(Underlined entries are first to make it)  
+*DDBI*  
+* Feature: Aspect of the Beast: Beast  
+
+*PISS*  
+* **Feature: Aspect of the Beast: Bear** by Me!, Spell: Protection from Poison by Me!, **Spell: Meteor Swarm** by Xenophes, **Homebrew Feature: Bloodlust(Dark Gift)** by Me!, **Homebrew Monster Feature: Crush and Throw(Wicker Man from Legends of Barovia)** by Me!, **Homebrew Monster Feature: Wicker Man Attack(Wicker Man from Legends of Barovia)** by Me!, **Homebrew Spell: Sorcerous Burst** by Sagatympana, **Rare Item: Staff of Striking** by thatlonelybugbear,
+  
+*CPR*  
+* **College of Swords: Master's Flourish**, **Shadow Demon: Light Sensitivity and Shadow Stealth**, **Darkling: Light Sensitivity**, **Cloaker: Light Sensitivity**, **Meenlock: Light Sensitivity**, Gloomstalker Ranger: Umbral Sight, **Feat: Strike of the Giants: Cloud Strike**, **Feat: Strike of the Giants: Frost Strike**, **Feat: Strike of the Giants: Storm Strike**  
+
+*GPS*  
+* **Mundane Item: Caltrops**, **Rare Item: Fey Glass Caltrops**, Fighter: Indomitable, **Homebrew: Duskfall Greatsword**, **Homebrew: Triumph**, Feat: War Caster  
+
+
+
+
+
+![image](https://github.com/MotoMoto1234/Midi-Wiki/assets/116308065/552a2c16-dda8-43fe-979b-4427f8370ef4)  
+**__Wiki Wednesday? Update__**  
+**Midi-Verse Highlights:**  
+
+**MotoMoto**  
+*Wiki*  
 * Update for week of 03/27/2024   
 * Fixed more imposter apostrophee's so searching is easier.  
 * Fixed six strike of giant feat names so they line up with how DDBI imports them for DDBI/CPR synergy, also forgot to add 3 of them in.  
