@@ -59,7 +59,9 @@ saveRemove=false,
 saveMagic=true,
 //saveMagic=false,
 
-actionSave=true,    //requires turn=end to function
+actionSave=true,    //actionSave=true is deprecated, and requires turn=end to really properly work
+actionSave=roll,    //Requires MidiQOL 11.4.27.2+
+actionSave=dialog,  //Requires MidiQOL 11.4.27.2+ and is aesthetically and overall the best/most reliable action save method
 //actionSave=false,
 
 damageBeforeSave=true,
