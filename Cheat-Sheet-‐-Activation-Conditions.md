@@ -70,8 +70,9 @@ target.details.type?.value === "undead" || target.details.race.toLocaleLowerCase
 //true if large, medium, small, or tiny
 ```
 ```js
-workflow.actor.items.getName('Longsword')
-//true if this item is present
+item.name == 'something'
+//true if this item is present  
+//its better to try to use base weapon or type/subtype because of localization issues with name matching fyi
 ```
 ```js
 workflow.advantage
