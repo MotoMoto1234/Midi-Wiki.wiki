@@ -18,6 +18,8 @@ Key or legend:
 >=  //equal to or greater than
 ```
 
+If you are using it in a reaction effect condition box, they must lead with `reaction === ...`  
+
 Examples:  
 ```js
 raceOrType.includes("undead")  
