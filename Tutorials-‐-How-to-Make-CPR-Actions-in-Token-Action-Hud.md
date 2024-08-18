@@ -11,7 +11,7 @@ Optional: Toggle edit unlock CPR's action compendium for a future optional step
 3. Create a new macro using the macro button on the folders bar:  
 ![image](https://user-images.githubusercontent.com/116308065/236975079-6ba2a85b-5a6f-4952-81ce-9608c38cdc88.png)  
 
-4. Copy and Paste the following code and edit the first line of the code to match the name of the generic action:  
+4(v11 CPR only). Copy and Paste the following code and edit the first line of the code to match the name of the generic action:  
 ```js
 let featureName = 'Dash';
 let feature = token.actor.items.getName(featureName);
@@ -44,6 +44,13 @@ if (!feature) {
 }
 ```  
 ![image](https://user-images.githubusercontent.com/116308065/236975246-4da5e5d6-9721-496e-a562-94a9139a355a.png)  
+
+4(V12 CPR only) Copy and Paste the following code and edit the first line of the code to match the name of the generic action:  
+```js
+let featureData = await chrisPremades.utils.compendiumUtils.getItemFromCompendium('chris-premades.CPR Actions', 'Item Name', {object: true});
+await chrisPremades.utils.workflowUtils.syntheticItemDataRoll(featureData, actor, [game.user.targets.first()])
+```
+OPTIONAL: You can duplicate a generic action item, and change it, then store it in a compendium of your own, then pass that compendiums pack ID in place of `chris-premades.CPR Actions` in either v11 or v12 versions of the macro.  
 
 OPTIONAL: Copy and paste the filepath of the generic action in the now unlocked CPR actions compendium and then paste the same path into the macros icon path  
 ![image](https://user-images.githubusercontent.com/116308065/236975532-24ac7ad6-ff35-435a-b083-8a0db493d568.png)  
