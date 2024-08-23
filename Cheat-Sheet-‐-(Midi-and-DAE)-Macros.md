@@ -80,3 +80,24 @@ View all combats made in world currently:
 ```js
 game.combats
 ```
+
+The perfect damageBonusMacro....macro
+```js
+const rollOptions = args[0].damageRolls[0].options;
+const isCritical = !args[0].isCritical
+    ? rollOptions.critical
+    : args[0].isCritical;
+const damageBonusFormula = new CONFIG.Dice.DamageRoll(
+    '2d6',
+    actor.getRollData(),
+    {
+        critical: isCritical,
+        criticalBonusDamage: rollOptions.criticalBonusDamage,
+        criticalBonusDice: rollOptions.criticalBonusDice,
+        criticalMultiplier: rollOptions.criticalMultiplier,
+        multiplyNumeric: rollOptions.multiplyNumeric,
+        powerfulCritical: rollOptions.powerfulCritical,
+    }
+).formula;
+return { damageRoll: damageBonusFormula, flavor: 'Surprise Attack' };
+```
