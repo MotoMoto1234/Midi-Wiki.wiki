@@ -101,3 +101,18 @@ const damageBonusFormula = new CONFIG.Dice.DamageRoll(
 ).formula;
 return { damageRoll: damageBonusFormula, flavor: 'Surprise Attack' };
 ```
+
+Replacement for Reverse DR keys in 11.6+ midi(meant to be an onUseMacroName, macropass isDamaged or isHealed
+```js
+let damageType = 'piercing';
+let extraDamage = '1d4';
+for (let [idx, detail] of workflow.damageItem.rawDamageDetail.entries()) {
+    if (detail.type === damageType) {
+        let extraRoll = await new Roll(extraDamage).evaluate();
+        detail.value += extraRoll.total;
+        let modifiedTotal = extraRoll.total * (workflow.damageItem.damageDetail[idx].active.multiplier ?? 1)
+        workflow.damageItem.damageDetail[idx].value += modifiedTotal;
+        workflow.damageItem.hpDamage += modifiedTotal;
+    }
+}
+```
