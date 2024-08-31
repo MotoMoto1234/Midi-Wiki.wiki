@@ -106,7 +106,7 @@ fastForwardDamage=false,              //if not used, default is module default s
 
 macro="name of world macro",
 
-label=REPLACETHIS
+label=REPLACETHIS    //this option should now throw halting red errors in v12 foundry vtt/dnd5e 3.3
 name=REPLACETHIS     //Optional replacement, using this will cause a hard requirement of 11.1.8 midiqol.
 
 chatFlavor=REPLACETHIS      //only valid for midi 11.3.17+
