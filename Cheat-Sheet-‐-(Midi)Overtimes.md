@@ -47,8 +47,9 @@ saveDC=@abilities.int.dc,
 saveDC=@abilities.cha.dc,
 saveDC=@abilities.hon.dc,
 saveDC=@abilities.san.dc,
+saveDC=@item.save.dc, 
 saveDC=$chris.itemDC,                //Requires CPR v11
-saveDC=@item.save.dc,               //Requires CPR v12
+
 
 saveDamage=halfdamage,
 //saveDamage=nodamage,
