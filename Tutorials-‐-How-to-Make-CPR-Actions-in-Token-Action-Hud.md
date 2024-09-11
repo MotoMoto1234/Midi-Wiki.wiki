@@ -46,8 +46,8 @@ if (!feature) {
 
 4(V12 CPR only) Copy and Paste the following code and edit the first line of the code to match the name of the generic action:  
 ```js
-let featureData = await chrisPremades.utils.compendiumUtils.getItemFromCompendium('chris-premades.CPR Actions', 'Item Name', {object: true});
-await chrisPremades.utils.workflowUtils.syntheticItemDataRoll(featureData, actor, [game.user.targets.first()])
+let featureData = await chrisPremades.utils.compendiumUtils.getItemFromCompendium('chris-premades.CPRActions', 'Check Cover', {object: true});
+await chrisPremades.utils.workflowUtils.syntheticItemDataRoll(featureData, actor, [game.user.targets.first() ?? _token])
 ```
 
 ![image](https://user-images.githubusercontent.com/116308065/236975246-4da5e5d6-9721-496e-a562-94a9139a355a.png)  
