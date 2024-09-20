@@ -82,3 +82,22 @@ item.name == 'something'
 workflow.advantage
 //true if the workflow's attack had advantage
 ```
+
+Reaction conditions.
+if present the reaction condition will trigger if the reaction fires or not.
+If a reaction condition is NOT present on an item then the existing reaction action type will be used to determine triggering.
+If a reaction condition is present the condition returning true will cause the item to be prompted as a reaction option. (this also works for magic-itms-2 items).
+There are now many options for triggering reactions:
+reactionTargeted - not yet
+reaction pre attack (preAttack)
+reactionAttacked (isAttacked)
+reactionMissed - (isMissed)
+reactionHit (isHit)
+reactionDamaged (isDamaged)
+reactionNotDamaged - not yet
+reactionSave (isSave)
+reactionSaveSuccess (isSaveSuccess)
+reactionSaveFailure (isSaveFailure)
+reactionMoved - not yet (will be after 3rd party reactions)
+reactionItemRolled - not yet
+When evaluating a reaction condition you can test reaction === "isHit" for example to present the reaction option during the isHit reaction phase.
