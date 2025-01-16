@@ -1,4 +1,4 @@
-CPR helpers master macro, paste this at the top when converting a function to macro and you don't need to replace anything:
+CPR v11 top of macro helpers:
 ```
 const chris = chrisPremades.helpers;
 const queue = chrisPremades.queue;
@@ -9,6 +9,13 @@ const translate = chrisPremades.translate;
 const effectAuras = chrisPremades.effectAuras;
 const summons = chrisPremades.summons;
 ```
+  
+CPR v12 3.3.1 top of macro helpers:  
+```
+const {DialogApp, Crosshairs, Summons, Teleport} = chrisPremades;
+const {actorUtils, animationUtils, combatUtils, compendiumUtils, constants, crosshairUtils, dialogUtils, effectUtils, errors, genericUtils, itemUtils, rollUtils, socketUtils, templateUtils, tokenUtils, workflowUtils, spellUtils} = chrisPremades.utils;
+```
+  
 
 Macropass  
 ```
