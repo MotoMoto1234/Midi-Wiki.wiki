@@ -27,7 +27,7 @@ PISS= Posney's Items and Scripts Showcase.  This isn't a module, its the channel
 |	---	|	---	|	---	|	---	|	---	|	---	|	---	|	---	|
 |	SPELLS	|	23	|	76	|	133	|	124	|	73	|	34	|	26	|
 |	Abi-Dalzim's Horrid Wilting	|		|		|		|		|		|		|		|
-|	Absorb Elements	|	☑	|		|		|	☑	|		|	☑	|		|
+|	Absorb Elements	|	☑	|		|		|	☑	|		|		|		|
 |	Acid Splash	|		|		|		|	☑	|		|		|		|
 |	Aganazzar's Scorcher	|		|		|		|	☑	|		|		|		|
 |	Aid	|		|	☑	|		|	☑	|	☑	|	☑	|		|
