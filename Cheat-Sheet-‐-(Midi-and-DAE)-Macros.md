@@ -123,3 +123,6 @@ for (let [idx, detail] of workflow.damageItem.rawDamageDetail.entries()) {
     }
 }
 ```
+
+CONFIG.DND5E.damageTypes
+CONFIG.DND5E.healingTypes
