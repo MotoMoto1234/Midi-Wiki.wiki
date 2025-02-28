@@ -39,6 +39,7 @@ saveAbility=sur,
 
 saveDC=##,  //flat
 saveDC=@attributes.spelldc,
+saveDC=@attributes.spell.dc,        //MidiQOL 12.x or higher due to breaking change in dnd5e 4.x
 saveDC=@abilities.str.dc,
 saveDC=@abilities.dex.dc,
 saveDC=@abilities.con.dc,
