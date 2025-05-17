@@ -9,6 +9,10 @@ const translate = chrisPremades.translate;
 const effectAuras = chrisPremades.effectAuras;
 const summons = chrisPremades.summons;
 ```
+OMFG .force and .activation help:
+```
+https://gitlab.com/tposney/midi-qol/-/blob/v12dnd4/src/module/utils.ts?ref_type=heads#L4644  
+```
   
 CPR v12 3.3.1 top of macro helpers:  
 ```
