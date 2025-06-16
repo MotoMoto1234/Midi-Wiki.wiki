@@ -33,7 +33,9 @@ Any of the following can have "target." or "source."
 !target.appliedEffects.some(eff=>eff.name.toLowerCase().includes('inspiration'))
 //For use in dnd5e 3.0+ or midiqol 11.4.0+, NEVER USE THIS FOR CONDITIONS
 !target.statuses.has('incapacitated')
-//on dae version 11.3.46+ this should be the only proper way to check a condition due to a nuanced change to statuses in dnd5e
+//on dae version 11.3.46+ this should be the only proper way to check a condition due to a nuanced change to statuses in dnd5e  
+!target.statuses.frightened
+//this is the v4 version of checking statuses now
 ```
 ```js
 target.abilities.str.value >= 22  
