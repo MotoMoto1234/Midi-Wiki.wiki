@@ -28,6 +28,8 @@ raceOrType.includes("undead")
 Any of the following can have "target." or "source."  
 
 ```js
+!target.effects.some(eff => eff.name === "Inspiration")
+//exact spelling
 !target.effects.some(eff=>eff.name.toLowerCase().includes('inspiration'))  
 //true if target does not have an effect with the word inspiration in it, NEVER USE THIS FOR CONDITIONS
 !target.appliedEffects.some(eff=>eff.name.toLowerCase().includes('inspiration'))
