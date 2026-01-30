@@ -56,8 +56,8 @@ saveDamage=halfdamage,
 //saveDamage=nodamage,
 saveDamage=fulldamage,
 
-//saveRemove=true,
-saveRemove=false,
+saveRemove=true,
+//saveRemove=false,
 
 saveMagic=true,
 //saveMagic=false,
