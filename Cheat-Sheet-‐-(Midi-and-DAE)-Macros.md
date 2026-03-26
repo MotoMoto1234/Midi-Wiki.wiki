@@ -1,6 +1,9 @@
 Optional.name debugger:
 `MidiQOL.logEvaluationData = true`
 
+Confirm dialog for a trigger or other activity:
+`confirm("Advantage because of a reason")`
+
 
 CPR v11 top of macro helpers:
 ```
