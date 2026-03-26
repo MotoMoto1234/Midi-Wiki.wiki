@@ -1,3 +1,7 @@
+Optional.name debugger:
+`MidiQOL.logEvaluationData = true`
+
+
 CPR v11 top of macro helpers:
 ```
 const chris = chrisPremades.helpers;
