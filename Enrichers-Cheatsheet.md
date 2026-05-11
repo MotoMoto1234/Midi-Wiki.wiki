@@ -1,6 +1,7 @@
- [[lookup @name]]
+```
+[[lookup @name]]
 [[lookup @item.name]]
-
+```
 
 
 skill and check
