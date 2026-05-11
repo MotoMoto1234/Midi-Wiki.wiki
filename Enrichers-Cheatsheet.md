@@ -1,3 +1,8 @@
+ [[lookup @name]]
+[[lookup @item.name]]
+
+
+
 skill and check
 ```
 // Example: Make a dexterity check
