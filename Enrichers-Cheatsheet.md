@@ -1,6 +1,7 @@
 ```
 [[lookup @name]]
 [[lookup @item.name]]
+[[/damage 3d6 + 9 type=cold average=true]]
 ```
 
 
